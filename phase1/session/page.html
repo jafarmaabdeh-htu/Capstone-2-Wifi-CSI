@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSI Session</title>
+<style>
+  :root { color-scheme: dark; --hi: #00e05a; --bad: #ff5a4f; --warn: #ffc542; --line: #333; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: #000; color: #bdbdbd; font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  #bar { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .chip { white-space: nowrap; } .chip b { color: #eee; } .bad { color: var(--bad); } .warn { color: var(--warn); } .ok { color: var(--hi); }
+  #warnings div { background: #3a2a00; color: var(--warn); padding: 6px 14px; font-size: 13px; }
+  #warnings div.info { background: #0f2238; color: #9cc9ff; }
+  #main { display: grid; grid-template-columns: minmax(320px, 1.2fr) minmax(360px, 1fr); gap: 14px; padding: 12px 14px; height: calc(100% - 40px); }
+  @media (max-width: 900px) { #main { grid-template-columns: 1fr; height: auto; } }
+  #live { border-radius: 10px; padding: 14px; background: #0b0b0b; display: flex; flex-direction: column; min-height: 420px; transition: background-color 120ms linear; }
+  #live.motion { background: var(--hi); color: #003d18; }
+  #top { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 30px; }
+  #badge { font-size: 15px; font-weight: 750; font-variant-numeric: tabular-nums; border-radius: 6px; padding: 2px 8px; }
+  #badge.rec { background: var(--bad); color: #fff; } #badge.wait { background: var(--warn); color: #000; } #badge.review { background: #1d4f8f; color: #fff; }
+  #state { font-size: clamp(26px, 4vw, 54px); font-weight: 800; color: #e8e8e8; line-height: 1.1; }
+  #live.motion #state { color: #001a09; }
+  #live.motion #resp button { color: #001a09; border-color: #003d18; background: transparent; }
+  #live.motion #resp button.on { background: #001a09; color: var(--hi); }
+  #place { font-size: clamp(34px, 6vw, 90px); font-weight: 800; color: #fff; line-height: 1.05; min-height: 1.1em; }
+  #live.motion #place { color: #001a09; }
+  #sub { font-size: 15px; min-height: 1.4em; }
+  #plan { flex: 1 1 auto; min-height: 200px; width: 100%; margin-top: 8px; }
+  #plan rect.space { fill: #151515; stroke: #555; stroke-width: 1.5; }
+  #plan rect.space.seen { fill: #0d3a1f; } #plan rect.space.now { fill: var(--hi); }
+  #live.motion #plan rect.space { fill: #0b9e43; stroke: #003d18; } #live.motion #plan rect.space.now { fill: #001a09; }
+  #plan text { fill: #888; font-size: 11px; } #live.motion #plan text { fill: #003d18; }
+  #plan circle { fill: #ffd400; stroke: #000; } #plan text.board { fill: #ccc; font-size: 9px; }
+  #side { overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-bottom: 20px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .card h3 { margin: 0 0 8px; font-size: 13px; color: #eee; font-weight: 650; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+  label { font-size: 12px; }
+  select, input[type=text], input[type=number], button { background: #111; color: #ddd; border: 1px solid #555; border-radius: 6px; padding: 5px 8px; font: inherit; font-size: 13px; }
+  input[type=number] { width: 64px; }
+  button { cursor: pointer; } button:disabled { opacity: .4; cursor: default; }
+  .seg button.on { background: #ddd; color: #000; }
+  #go { font-size: 18px; font-weight: 700; padding: 10px 26px; border: 0; }
+  #go.start { background: var(--hi); color: #002b10; } #go.stop { background: var(--bad); color: #fff; } #go.wait { background: var(--warn); color: #000; }
+  #count { font-size: 44px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: #eee; }
+  #count small { font-size: 14px; font-weight: 600; color: #aaa; margin-left: 6px; }
+  #count.wait { color: var(--warn); } #count.rec { color: var(--bad); }
+  #rec { font-size: 13px; color: #eee; min-height: 1.4em; font-variant-numeric: tabular-nums; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+  td, th { text-align: left; padding: 3px 4px; border-bottom: 1px solid #222; vertical-align: top; }
+  tr.deleted td { opacity: .5; } tr.deleted td.what { text-decoration: line-through; }
+  td button { padding: 1px 6px; font-size: 11px; margin: 1px 0; }
+  #msg { position: fixed; right: 14px; bottom: 14px; background: #222; color: #fff; padding: 8px 12px; border-radius: 8px; max-width: 60vw; display: none; }
+  #events div { font-size: 12px; border-bottom: 1px solid #1a1a1a; padding: 2px 0; }
+  .small { font-size: 12px; color: #999; }
+  #summary div { font-size: 12px; padding: 2px 0; border-bottom: 1px solid #1a1a1a; }
+  /* the step guide (2026-12-24): only with --guide */
+  #guidecard { border-color: #2f6f4a; background: #050d08; }
+  #guidecard .g-pos { font-size: 12px; color: #9a9a9a; }
+  #guidecard .g-block { font-size: 16px; color: #eee; font-weight: 750; margin-top: 2px; }
+  #guidecard .g-why { font-size: 12px; color: #9a9a9a; margin-bottom: 4px; }
+  #guidecard .g-head { font-size: 24px; font-weight: 800; color: #fff; line-height: 1.2; margin: 8px 0 4px; }
+  #guidecard .g-sub { font-size: 14px; color: #ddd; margin-bottom: 6px; }
+  #guidecard .g-cues { font-size: 13px; color: #cfe; margin: 6px 0; line-height: 1.6; }
+  #guidecard .g-cues span.now { color: #000; background: var(--hi); border-radius: 4px; padding: 0 4px; font-weight: 700; }
+  #guidecard .g-x { font-size: 13px; margin: 8px 0; padding: 6px 8px; border: 1px solid #2a2a2a; border-radius: 8px; }
+  #guidecard .g-set, #guidecard .g-res { font-size: 13px; margin: 6px 0; }
+  #guidecard button.primary { background: var(--hi); color: #002b10; border: 0; font-weight: 700; }
+  #guidecard button.big { font-size: 18px; font-weight: 700; padding: 10px 22px; }
+  #guidecard button.big.stop { background: var(--bad); color: #fff; border: 0; } #guidecard button.big.wait { background: var(--warn); color: #000; border: 0; }
+  #guidecard .g-tick { display: block; margin: 3px 0; }
+  #guidecard .g-meas td { border: 0; padding: 2px 4px; }
+  #guidecard .g-how { font-size: 12px; color: #aaa; } #guidecard .g-how ul { margin: 4px 0; padding-left: 18px; }
+  #guidecard details { margin-top: 6px; } #guidecard summary { cursor: pointer; font-size: 12px; color: #aaa; }
+  #g-list { max-height: 340px; overflow-y: auto; font-size: 12px; }
+  #g-list div { padding: 2px 4px; cursor: pointer; border-bottom: 1px solid #161616; }
+  #g-list div.cur { background: #13361f; color: #fff; } #g-list div.stop { color: #ffc542; } #g-list div.g-part { color: #eee; font-weight: 700; cursor: default; padding-top: 6px; }
+  #g-list .tick { color: var(--hi); display: inline-block; width: 1em; }
+  #plan .gmark { fill: #666; } #plan text.gm { fill: #777; font-size: 7px; } #plan .gring { fill: none; stroke: #00e05a; stroke-width: 2.5; }
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="warnings"></div>
+<div id="main">
+  <div id="live">
+    <div id="top">
+      <span id="badge"></span>
+      <span class="row seg" id="resp" style="margin:0"><span class="small">Motion:</span><button data-d="acf" title="autocorrelation over the three links, plus the old rule for strong motion">Sensitive</button><button data-d="rule" title="the old amplitude-spread rule only">Rule only</button><button id="guard" title="pause room naming while a link loses many packets (radio interference, D-036)">Guard</button>
+        <span class="small" style="margin-left:8px">Response:</span><button data-r="fast">Fast</button><button data-r="balanced">Balanced</button><button data-r="steady">Steady</button></span>
+    </div>
+    <div id="state">Starting…</div>
+    <div id="place"></div>
+    <div id="sub"></div>
+    <svg id="plan" viewBox="0 0 300 250" aria-label="floor plan">
+      <rect class="space" id="sp-Room C" x="10" y="10" width="110" height="100"/><text x="65" y="60" text-anchor="middle">Room C</text>
+      <rect class="space" id="sp-Room B" x="10" y="110" width="110" height="90"/><text x="65" y="158" text-anchor="middle">Room B</text>
+      <rect class="space" id="sp-Hallway" x="120" y="80" width="60" height="120"/><text x="150" y="140" text-anchor="middle">Hallway</text>
+      <rect class="space" id="sp-Room A" x="180" y="80" width="110" height="120"/><text x="235" y="140" text-anchor="middle">Room A</text>
+      <rect class="space" id="sp-Entrance" x="10" y="200" width="170" height="40"/><text x="80" y="224" text-anchor="middle">Entrance</text>
+      <circle cx="126" cy="96" r="4"/><text class="board" x="132" y="99">TX1</text>
+      <circle cx="126" cy="186" r="4"/><text class="board" x="132" y="189">TX2</text>
+      <circle cx="174" cy="186" r="4"/><text class="board" x="184" y="189">TX3</text>
+      <circle cx="166" cy="208" r="4"/><text class="board" x="140" y="220">RX</text>
+    </svg>
+  </div>
+  <div id="side">
+    <div class="card" id="guidecard" style="display:none">
+      <div id="g-static"></div>
+      <div id="g-dyn"></div>
+      <div class="row" style="margin-top:8px">
+        <button id="g-start" class="big primary">START</button>
+        <button id="g-truth" style="display:none"></button>
+        <button id="g-next">Next step ▶</button>
+        <button id="g-redo" style="display:none">Record again: redo</button>
+        <button id="g-lossredo" style="display:none">Record again: loss redo</button>
+        <button id="g-skip" style="display:none">Skip this step</button>
+        <button id="g-back">◀ Back</button>
+      </div>
+      <details id="g-listbox"><summary id="g-listsum">All steps</summary><div id="g-list"></div></details>
+      <details><summary>Guide settings and sound check</summary>
+        <div class="row small" style="margin-top:6px"><label>Sounds at timed actions: <select id="g-cuemode"><option value="words">a tone, then the words</option><option value="tone">the tone only</option></select></label>
+          <button id="g-soundcheck">Sound check: every action once, starting in 20 s</button></div>
+        <div class="small">The tone is unlike the START and END sounds. "Tone only" keeps the timing; then follow the order shown on the step's card.
+          Sound cues must not be "off" in the step settings below.</div></details>
+    </div>
+    <div class="card" id="reviewcard" style="display:none">
+      <h3>Review of a recorded session</h3>
+      <div class="small" id="reviewinfo"></div>
+      <div id="summary"></div>
+    </div>
+    <div class="card" id="reccard">
+      <h3>Record a step</h3>
+      <div class="row seg" id="kinds">
+        <button data-k="baseline">Baseline</button><button data-k="teach">Teach</button><button data-k="test">Blind test</button>
+      </div>
+      <div id="f-baseline" class="row"><label><input type="checkbox" id="empty"> house empty (nobody inside); otherwise everyone keeps still</label></div>
+      <div id="f-teach">
+        <div class="row">
+          <label>Place <select id="place-sel"></select></label>
+          <label>Activity <select id="act-sel"></select></label>
+          <label>People <select id="people-sel"></select></label>
+        </div>
+        <div class="row">
+          <label>Person <input type="text" id="person" size="6"></label>
+          <label>Floor mark <input type="text" id="mark" size="7" list="marklist" placeholder="e.g. A-door"></label><datalist id="marklist"></datalist>
+          <label>Note <input type="text" id="snote" size="22" placeholder="optional"></label>
+        </div>
+      </div>
+      <div class="row">
+        <label>Record for <select id="dur">
+          <option value="30">30 s</option><option value="60">1 min</option><option value="120" selected>2 min</option>
+          <option value="180">3 min</option><option value="300">5 min</option><option value="custom">other…</option>
+          <option value="0">manual (STOP)</option></select></label>
+        <label id="dur-c" style="display:none"><input type="number" id="dur-custom" min="10" max="3600" step="5" value="90"> s</label>
+        <label>Start delay <select id="delay"><option>0</option><option>5</option><option>10</option><option selected>20</option><option>30</option><option>45</option><option>60</option><option>90</option></select> s</label>
+      </div>
+      <div class="row">
+        <label>Sound cues <select id="cues"><option value="loud" selected>loud: beep + voice</option><option value="voice">voice only</option><option value="off">off</option></select></label>
+        <button id="testsound">Test sound</button><span id="vol" class="small"></span>
+      </div>
+      <div class="row small">
+        <label>Ignore for training: first <input type="number" id="trim0" min="0" max="600" value="0"> s, last <input type="number" id="trim1" min="0" max="600" value="0"> s</label>
+      </div>
+      <div class="row"><button id="go" class="start">START</button><div id="count"></div></div>
+      <div id="rec"></div>
+      <div class="small" id="hint"></div>
+    </div>
+    <div class="card" id="markcard"><h3>Floor marks</h3>
+      <div class="small">Measure each mark's distance to the boards once; then pick the mark in a Teach step. Nearest board and far / close / very close follow (under 1 m, 1 to 2.5 m, over 2.5 m).</div>
+      <div id="marks" class="small" style="margin:6px 0"></div>
+      <div class="row small"><input type="text" id="mk-name" size="7" placeholder="name"><select id="mk-room"><option value="">room</option><option>Room A</option><option>Room B</option><option>Room C</option><option>Hallway</option><option>Entrance</option></select>
+        m to TX1 <input type="number" id="mk-TX1" step="0.05" min="0" style="width:58px"> TX2 <input type="number" id="mk-TX2" step="0.05" min="0" style="width:58px"> TX3 <input type="number" id="mk-TX3" step="0.05" min="0" style="width:58px"> RX <input type="number" id="mk-RX" step="0.05" min="0" style="width:58px"> <button id="mk-save">Save mark</button></div>
+    </div>
+    <div class="card"><h3>Segments</h3><table id="segs"><thead><tr><th>#</th><th>time</th><th>what</th><th>length</th><th>used for training</th><th>result / checks</th><th></th></tr></thead><tbody></tbody></table></div>
+    <div class="card">
+      <h3>Model</h3>
+      <div class="row"><button id="train">Train on the taught segments</button><button id="clear">Clear model</button><button id="uselive" style="display:none">Use this model on the live page</button></div>
+      <div id="model" class="small"></div>
+    </div>
+    <div class="card"><h3>Blind tests</h3><div id="score" class="small"></div></div>
+    <div class="card"><h3>Metrics</h3><div id="metrics" class="small"></div>
+      <div class="row small" style="margin:6px 0 0"><a href="/metrics.md" download style="color:#9cc9ff">Report (Markdown)</a><a href="/metrics.csv" download style="color:#9cc9ff">Table (CSV)</a></div></div>
+    <div class="card">
+      <h3>Notes and events</h3>
+      <div class="row"><input type="text" id="note" size="34" placeholder="note, e.g. 'helper now in Room C'"><button id="addnote">Add note</button></div>
+      <div id="events"></div>
+    </div>
+  </div>
+</div>
+<div id="msg"></div>
+<script>
+const $ = id => document.getElementById(id);
+let S = null, kind = 'baseline', lastTable = '', lastSummary = '';
+const SPACES = ['Room A', 'Room B', 'Room C', 'Hallway', 'Entrance'];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const mmss = s => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+function toast(t) { const m = $('msg'); m.textContent = t; m.style.display = 'block'; clearTimeout(toast.h); toast.h = setTimeout(() => m.style.display = 'none', 6000); }
+async function post(path, body) {
+  const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
+  const j = await r.json().catch(() => ({ message: 'no answer' }));
+  toast(j.message);
+}
+function fill(sel, items, val) { $(sel).innerHTML = items.map(i => `<option${i === val ? ' selected' : ''}>${esc(i)}</option>`).join(''); }
+function setKind(k) {
+  kind = k;
+  document.querySelectorAll('#kinds button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+  $('f-baseline').style.display = k === 'baseline' ? '' : 'none';
+  $('f-teach').style.display = k === 'teach' ? '' : 'none';
+}
+function recordFor() { const v = $('dur').value; return v === 'custom' ? +$('dur-custom').value || 0 : +v; }
+document.querySelectorAll('#kinds button').forEach(b => b.onclick = () => setKind(b.dataset.k));
+document.querySelectorAll('#resp button[data-r]').forEach(b => b.onclick = () => post('/response', { mode: b.dataset.r }));
+document.querySelectorAll('#resp button[data-d]').forEach(b => b.onclick = () => post('/detector', { mode: b.dataset.d }));
+$('guard').onclick = () => post('/loss_guard', { on: !(S && S.loss_guard) });
+$('dur').onchange = () => { $('dur-c').style.display = $('dur').value === 'custom' ? '' : 'none'; };
+$('testsound').onclick = () => post('/test_sound', { cues: $('cues').value });
+$('mk-save').onclick = () => post('/mark', { name: $('mk-name').value, room: $('mk-room').value,
+  dist: { TX1: $('mk-TX1').value, TX2: $('mk-TX2').value, TX3: $('mk-TX3').value, RX: $('mk-RX').value } });
+$('go').onclick = () => {
+  if (S && S.review) return;
+  if (S && (S.active || S.pending)) return post('/stop');
+  post('/start', { kind, place: $('place-sel').value, activity: $('act-sel').value, people: $('people-sel').value,
+    mark: $('mark').value, note: $('snote').value, person: $('person').value, delay: +$('delay').value, record_for: recordFor(),
+    cues: $('cues').value, trim_start: +$('trim0').value || 0, trim_end: +$('trim1').value || 0, empty: $('empty').checked,
+    ...(window.guideExtras ? window.guideExtras() : {}) });
+};
+$('train').onclick = () => post('/train');
+$('uselive').onclick = () => { if (confirm('Copy this model to the live page? (Its current model is kept as model.prev.json.)')) post('/use_model_live'); };
+$('clear').onclick = () => { if (confirm('Clear the trained model?')) post('/clear_model'); };
+$('addnote').onclick = () => { const t = $('note').value.trim(); if (t) post('/note', { text: t }).then(() => $('note').value = ''); };
+$('note').onkeydown = e => { if (e.key === 'Enter') $('addnote').click(); };
+document.addEventListener('keydown', e => { if (e.code === 'Space' && !['INPUT', 'SELECT', 'BUTTON'].includes(document.activeElement.tagName)) { e.preventDefault(); $('go').click(); } });
+window.truth = (id, place) => post('/truth', { id, place });
+window.del = id => { if (confirm('Delete segment #' + id + '? It stays in the recording and can be restored, but is ignored for training.')) post('/delete', { id }); };
+window.restore = id => post('/restore', { id });
+window.usetrim = id => post('/use_trim', { id });
+window.edittrim = (id, a, b) => {
+  const v = prompt('Seconds to ignore at the START and at the END of segment #' + id + ' (two numbers, e.g. "5, 15"):', a + ', ' + b);
+  if (v === null) return;
+  const m = v.split(/[\s,;]+/).filter(Boolean).map(Number);
+  if (m.length !== 2 || m.some(x => isNaN(x) || x < 0)) return toast('Two numbers please, e.g. 5, 15');
+  post('/trim', { id, start: m[0], end: m[1] });
+};
+
+function spacesOf(p) { if (!p) return []; if (p.startsWith('Hallway / entrance')) return ['Hallway', 'Entrance']; return SPACES.filter(s => s === p); }
+function segWhat(g) {
+  let what = g.kind === 'baseline' ? `baseline (${g.activity === 'empty' ? 'empty' : 'still'})` : g.kind === 'test' ? 'blind test'
+    : [g.place, g.activity, g.people ? g.people + ' p' : '', g.mark ? 'mark ' + g.mark + (g.proximity ? ` (${g.nearest_board} ${g.proximity})` : '') : ''].filter(Boolean).join(', ');
+  return g.note ? what + ` · ${g.note}` : what;
+}
+function segUsed(g) {
+  const t = g.trim || [0, 0], sug = g.trim_suggested;
+  let out = (t[0] || t[1]) ? `skip first ${t[0]} s, last ${t[1]} s → <b>${g.used ?? ''} s</b>` : 'all';
+  if (sug && (t[0] < sug.start || t[1] < sug.end))
+    out += `<div class="warn">walking seen (${esc(sug.why)}): skip first ${sug.start} s, last ${sug.end} s? <button onclick="usetrim(${g.id})">use</button></div>`;
+  return out + ` <button onclick="edittrim(${g.id}, ${t[0]}, ${t[1]})">trim…</button>`;
+}
+function render(s) {
+  S = s;
+  const R = s.review;
+  if (!$('place-sel').options.length) {
+    fill('place-sel', s.places, 'Room A'); fill('act-sel', s.activities, 'walking'); fill('people-sel', s.people, '1');
+    setKind(s.baseline ? 'teach' : 'baseline');
+    if (s.defaults && s.defaults.cues === 'off') $('cues').value = 'off';
+    $('person').value = s.person || '';
+  }
+  // status bar
+  let bar;
+  if (R) bar = `<span class="chip">reviewing <b>${esc(R.file)}</b></span><span class="chip">edits → ${esc(R.edits)}</span><span class="chip">model → ${esc(R.model_file)}</span>`;
+  else {
+    const links = s.links.map(l => {
+      const cls = l.rate < 5 ? 'bad' : (l.loss > 5 ? 'warn' : 'ok');
+      return `<span class="chip">TX${l.tx} ${esc(l.board)} (${esc(l.room)}): <b class="${cls}">${Math.round(l.rate)}/s</b> · ${l.loss} % lost · ${l.rssi === null ? '–' : l.rssi + ' dBm'}${l.z === null ? '' : ' · ' + l.z.toFixed(2) + '× thr'}</span>`;
+    }).join('');
+    bar = `<span class="chip ${s.rx_alive ? 'ok' : 'bad'}">RX ${s.rx_alive ? 'on' : 'NOT seen'}${s.board ? ' · fw ' + esc(s.board) : ''}</span>${links}`;
+  }
+  const base = s.baseline ? `<span class="chip ok">baseline #${s.baseline.id} (segment ${s.baseline.segment})</span>` : '<span class="chip warn">no baseline yet: record one first</span>';
+  $('bar').innerHTML = bar + base + `<span class="chip">doors ${esc(s.doors)}</span><span class="chip">site <b>${esc(s.site)}</b> · person ${esc(s.person)}</span><span class="chip"><a href="/heatmap" target="_blank" style="color:#9cc9ff">heatmap</a></span>`;
+  const warn = s.warnings.map(w => `<div>${esc(w)}</div>`);
+  if (s.replay) warn.unshift(`<div class="info"><b>REPLAY of a recording</b> (${esc(s.replay)}): not live. Nobody is walking now; this is how the page saw a recorded walk.</div>`);
+  if (R) warn.unshift(`<div class="info">${R.done ? 'Recording read.' : `Reading the recording… ${R.progress} %`} Nothing is recorded here. Trims, deletions and restores are saved to ${esc(R.edits)}; the recording and its sidecar are never changed.</div>`);
+  if (!R && s.volume && (s.volume.muted || s.volume.level < 60) && $('cues').value !== 'off')
+    warn.push(`<div>The Mac's sound is ${s.volume.muted ? 'MUTED' : 'at ' + s.volume.level + ' %'}: turn it up so you can hear the start and finish cues through a closed door.</div>`);
+  $('warnings').innerHTML = warn.join('');
+  document.querySelectorAll('#resp button[data-r]').forEach(b => b.classList.toggle('on', b.dataset.r === s.response));
+  document.querySelectorAll('#resp button[data-d]').forEach(b => b.classList.toggle('on', b.dataset.d === s.detector));
+  $('guard').classList.toggle('on', !!s.loss_guard); $('guard').textContent = 'Guard ' + (s.loss_guard ? 'on' : 'off');
+  $('vol').textContent = s.volume ? `Mac volume ${s.volume.muted ? 'muted' : s.volume.level + ' %'}` : (s.mute ? 'sounds off (--mute)' : '');
+  // live view
+  const L = s.live || {};
+  $('live').classList.toggle('motion', !R && !!L.motion);
+  const badge = $('badge');
+  if (R) { badge.className = 'review'; badge.textContent = 'REVIEW'; }
+  else if (s.replay && !s.active) { badge.className = 'review'; badge.textContent = 'REPLAY'; }
+  else if (s.active) { badge.className = 'rec'; badge.textContent = '● REC ' + (s.active.left !== null ? mmss(s.active.left) + ' left' : mmss(s.active.elapsed)); }
+  else if (s.pending) { badge.className = 'wait'; badge.textContent = 'starts in ' + mmss(s.pending.in); }
+  else { badge.className = ''; badge.textContent = ''; }
+  if (R) {
+    $('state').textContent = 'Review';
+    $('place').textContent = R.file.replace('_session.json', '');
+    $('sub').textContent = R.done ? `${s.segments.length} segments rebuilt from the recording` : `reading the recording: ${R.progress} %`;
+  } else {
+    $('state').textContent = !s.rx_alive ? 'No data from the RX' : !s.baseline ? 'Record a baseline' : L.paused ? 'INTERFERENCE: paused' : (L.motion ? 'MOTION' : 'STILL');
+    $('place').textContent = L.shown_place || (L.motion ? '?' : '');
+    let sub = '';
+    if (L.method === 'model') {
+      sub = `model: ${esc(L.place || '–')}${L.place_p ? ' (' + Math.round(100 * L.place_p) + ' %)' : ''}`;
+      if (L.activity) sub += ` · ${esc(L.activity)}${L.activity_p ? ' (' + Math.round(100 * L.activity_p) + ' %)' : ''}`;
+    } else if (s.baseline) sub = L.motion ? 'room by nearest door (rules only: not trained)' : '';
+    if (s.baseline && L.detector) sub += (sub ? ' · ' : '') + `motion: ${esc(L.detector === 'acf' ? 'autocorrelation ' + (L.z_acf ?? 0).toFixed(2) + '× · rule ' + (L.z_rule ?? 0).toFixed(2) + '×' : L.detector)}`;
+    if (!L.motion && s.last_seen) sub += (sub ? ' · ' : '') + `last motion: ${esc(s.last_seen.place)} at ${esc(s.last_seen.time)}`;
+    $('sub').textContent = sub;
+  }
+  const now = R ? [] : spacesOf(L.shown_place), seen = !R && s.last_seen ? spacesOf(s.last_seen.place) : [];
+  for (const sp of SPACES) { const el = document.getElementById('sp-' + sp); el.classList.toggle('now', now.includes(sp)); el.classList.toggle('seen', !L.motion && !now.length && seen.includes(sp)); }
+  // recorder card / review card
+  $('reccard').style.display = (R || s.replay) ? 'none' : '';
+  $('reviewcard').style.display = R ? '' : 'none';
+  if (R) {
+    $('reviewinfo').textContent = R.done ? 'What each segment looks like, and the trims suggested where someone walked in or out. Use them in the Segments table, restore what you want back, then Train.'
+      : `Reading the recording (${R.progress} %)…`;
+    const sm = (R.summary || []).map(l => `<div>${esc(l)}</div>`).join('');
+    if (sm !== lastSummary) { $('summary').innerHTML = sm; lastSummary = sm; }
+  } else {
+    const go = $('go'), count = $('count');
+    if (s.active) {
+      go.textContent = 'STOP'; go.className = 'stop'; count.className = 'rec';
+      count.innerHTML = s.active.left !== null ? `${mmss(s.active.left)}<small>left</small>` : `${mmss(s.active.elapsed)}<small>recording</small>`;
+      $('rec').textContent = `Recording ${s.active.what}` + (s.active.kind === 'teach' ? `: ${s.active.windows} windows` : '') + (s.active.left !== null ? '. Stops by itself; STOP ends it early.' : '. Press STOP when done.');
+    } else if (s.pending) {
+      go.textContent = 'CANCEL'; go.className = 'wait'; count.className = 'wait';
+      count.innerHTML = `${mmss(s.pending.in)}<small>to start</small>`;
+      $('rec').textContent = `${s.pending.what} starts soon` + (s.pending.record_for ? `, then records for ${mmss(s.pending.record_for)}` : '');
+    } else { go.textContent = 'START'; go.className = 'start'; count.className = ''; count.innerHTML = ''; $('rec').textContent = ''; }
+    const solo = recordFor() > 0;
+    $('hint').textContent = !s.baseline ? (solo ? 'First a Baseline: press START, then leave the house (tick "house empty") or keep still, until the finish sound.' : 'First record a Baseline: everyone keeps still (or nobody inside) for 1 to 2 min, then press STOP.')
+      : kind === 'teach' ? (solo ? 'Alone: press START, walk to the place and close the door before the start sound, do the activity until the finish sound, then come back. STOP ends it early (then trim the walk back).'
+                                 : 'Press START when the person is in place, STOP when done. Your own walk back will be in the recording: trim it afterwards.')
+      : kind === 'test' ? 'START, go somewhere during the delay, stay until the finish sound; then click where you really were.' : 'Redo the baseline whenever a board moves.';
+  }
+  // segments table (only re-render when it changes)
+  const rows = s.segments.map(g => {
+    let res = (g.quality || []).map(q => `<div class="warn">${esc(q)}</div>`).join('');
+    const act = g.deleted ? `<button onclick="restore(${g.id})">restore</button>` : `<button onclick="del(${g.id})">delete</button>`;
+    if (g.kind === 'test' && !g.deleted) {
+      res = `said <b>${esc(g.predicted || 'nothing')}</b>` + (g.truth ? ` · truth ${esc(g.truth)} ${g.truth === g.predicted ? '<span class="ok">✓</span>' : '<span class="bad">✗</span>'}`
+        : '<div>truth: ' + [...SPACES, 'Empty'].map(p => `<button onclick="truth(${g.id}, '${p}')">${p}</button>`).join(' ') + '</div>') + res;
+    } else if (g.kind === 'teach' && g.moving_share !== null && g.moving_share !== undefined) res = `motion ${Math.round(100 * g.moving_share)} %` + res;
+    if (g.baseline_id !== s.base_id && g.kind !== 'baseline') res += '<div class="small">older baseline: not used for training</div>';
+    if (g.deleted) res += '<div class="small">deleted: not used (restore brings it back)</div>';
+    const len = (g.duration ?? '') + ' s' + (g.stopped_by === 'auto' ? ' <span class="small">timer</span>' : '');
+    return `<tr class="${g.deleted ? 'deleted' : ''}"><td>${g.id}</td><td>${esc(g.start_wall)}</td><td class="what">${esc(segWhat(g))}</td><td>${len}</td><td>${segUsed(g)}</td><td>${res}</td><td>${act}</td></tr>`;
+  }).join('');
+  if (rows !== lastTable) { $('segs').tBodies[0].innerHTML = rows; lastTable = rows; }
+  // model
+  $('uselive').style.display = R && s.model ? '' : 'none';
+  if (s.model) {
+    const i = s.model.info, parts = [];
+    const pc = (i.place || {}).check || {}, rec = pc.recall ? ' · ' + esc(Object.entries(pc.recall).map(([k, v]) => k + ' ' + Math.round(100 * v) + '%').join(', ')) : '';
+    if (i.place_features !== 'slow3') parts.push('<span class="warn">an older room model (drifting features): train again</span>');
+    else if (pc.method === 'leave one segment out') parts.push(`<b style="font-size:15px">Rooms: ${Math.round(100 * ((pc.pairs_summary || {}).accuracy ?? pc.accuracy))} % right on walks it never saw</b> (honest check)${rec}` + (i.place.kept_from ? `<br><span class="small">Room model kept from ${esc(i.place.kept_from)}: no walking steps here to retrain it.</span>` : ''));
+    else if (pc.method && pc.method.startsWith('time split')) parts.push(`<b style="font-size:15px">Rooms: no honest score yet.</b> Record a second walk in each place, then Train again. <span class="small">(Testing inside the same walks gives ${Math.round(100 * pc.accuracy)} %, which overstates it.)</span>`);
+    else if (i.place) parts.push(`<b>Rooms</b>: ${esc(pc.note || 'not trained')}`);
+    parts.push(`<span class="small">trained ${esc(i.trained_at)}${i.reviewed ? ' on ' + esc(i.reviewed) : ''} on segments ${esc((i.segments || []).join(', '))}` +
+      (i.place ? ` · walks per place: ${esc(Object.entries(i.place.labels || {}).map(([k, v]) => k + ' ' + Math.round(v / 2) + ' s').join(', '))}` : '') + '</span>');
+    if (i.activity) {
+      const c = i.activity.check || {}, acc = (c.pairs_summary || {}).accuracy ?? c.accuracy;
+      const arec = c.recall ? ' · ' + esc(Object.entries(c.recall).map(([k, v]) => k + ' ' + Math.round(100 * v) + '%').join(', ')) : '';
+      if (c.method === 'leave one segment out') parts.push(`<b style="font-size:15px">Activity: ${Math.round(100 * acc)} % right on steps it never saw</b> (honest check)${arec}`);
+      else if (c.method && c.method.startsWith('time split')) parts.push(`<b>Activity: no honest score yet.</b> Record each activity twice, then Train again. <span class="small">(Inside the same steps: ${Math.round(100 * acc)} %, overstated.)</span>`);
+      else parts.push(`<span class="small">Activity: ${esc(c.note || 'not trained')} (labels: ${esc(Object.entries(i.activity.labels || {}).map(([k, v]) => k + ' ' + Math.round(v / 2) + ' s').join(', '))})</span>`);
+    }
+    if (s.model_site && s.model_site !== s.site) parts.push(`<span class="warn">Trained at ${esc(s.model_site)}, not here (${esc(s.site)}): its rooms are ${esc(s.model_site)}'s. Blind tests now count as cross-site.</span>`);
+    parts.push(`<span class="small">Trained at ${esc(s.model_site || 'home-downstairs')} on ${esc(i.reviewed ? i.reviewed.replace('_session.json', '') : 'this session')}. In a different place (other rooms or board positions)? Press Clear model and teach there: 2 walks per place in mixed order, Train, check this honest score, then blind tests.</span>`);
+    if (s.model.stale) parts.push('<span class="small">trained with another baseline: rooms still work (they use each link\'s still level), check with blind tests; activity needs retraining</span>');
+    $('model').innerHTML = parts.join('<br>');
+  } else $('model').innerHTML = '<b>Not trained: rules only.</b> MOTION comes from the ' + (s.detector === 'acf' ? 'autocorrelation detector (and the spread rule)' : 'spread rule') + ', the room from the nearest door. Teach two or more places, then Train.' + (s.last_train ? `<div class="warn">${esc(s.last_train)}</div>` : '');
+  const mt = s.metrics || {}, pct = v => v === null || v === undefined ? '–' : Math.round(100 * v) + ' %';
+  const pcls = pc => Object.entries(pc || {}).filter(([, v]) => v.support).map(([k, v]) => `${esc(k)}: P ${pct(v.precision)} R ${pct(v.recall)} F1 ${v.f1 === null ? '–' : v.f1.toFixed(2)}`).join(' · ');
+  let mh = '';
+  if (mt.tests) mh += `<div><b>Blind tests</b> (${mt.tests.n}): accuracy ${pct(mt.tests.accuracy)}, macro-F1 ${mt.tests.macro_f1 === null ? '–' : mt.tests.macro_f1.toFixed(2)}<br>${pcls(mt.tests.per_class)}</div>`;
+  else mh += '<div>Blind tests: none with a truth yet.</div>';
+  if (mt.honest) mh += `<div style="margin-top:6px"><b>Room model, honest check</b>${mt.honest.method && mt.honest.method.startsWith('time split') ? ' <span class="warn">(inside the same walks: overstated)</span>' : ''}: accuracy ${pct(mt.honest.accuracy)}, macro-F1 ${mt.honest.macro_f1 === null ? '–' : mt.honest.macro_f1.toFixed(2)}${mt.honest.walks_right ? `, walks named right ${mt.honest.walks_right[0]} of ${mt.honest.walks_right[1]}` : ''}<br>${pcls(mt.honest.per_class)}</div>`;
+  $('metrics').innerHTML = mh;
+  const mk = s.marks || {}, mkNames = Object.keys(mk).sort();
+  const dl = mkNames.map(n => `<option value="${esc(n)}">`).join('');
+  if ($('marklist').innerHTML !== dl) $('marklist').innerHTML = dl;
+  $('marks').innerHTML = mkNames.length ? mkNames.map(n => `<div><b>${esc(n)}</b> ${esc(mk[n].room || '')}: ${esc(Object.entries(mk[n].dist_m || {}).map(([b, v]) => b + ' ' + v + ' m').join(', '))} → nearest ${esc(mk[n].nearest || '–')}, ${esc(mk[n].proximity || '–')}</div>`).join('') : 'No marks yet.';
+  $('markcard').style.display = R || s.replay ? 'none' : '';
+  const sc = s.score;
+  $('score').innerHTML = sc.tests ? `${sc.tests} tests, ${sc.scored} with truth: <b>${sc.right} right</b>` + (sc.scored ? ` (${Math.round(100 * sc.right / sc.scored)} %)` : '') : 'No blind tests yet.';
+  $('events').innerHTML = s.events.map(e => `<div>${esc(e.time)} ${esc(e.kind)}: ${esc(e.text)}</div>`).join('');
+}
+const es = new EventSource('/events');
+es.onmessage = e => { const s = JSON.parse(e.data); render(s); if (window.guideRender) window.guideRender(s); };
+es.onerror = () => { $('state').textContent = 'Session server not reachable'; };
+</script>
+<script>
+// ---------------------------------------------------------------- the step guide (2026-12-24)
+// Shown only when the server runs with --guide: a step list made from the step sheet (phase1/session/guide_plan.py).
+// For each step it fills in this page's own fields (button, place, activity, People, floor mark, note, record for, start
+// delay); you press START yourself. A recording is saved exactly as if typed by hand, plus the sheet's step code
+// (plan_step) and its timed actions. Where you are in the list and the ticks are kept in this browser (localStorage).
+const G = { plan: null, items: [], blocks: {}, pos: 0, st: null, key: '', trial: false, savedIn: '', drawn: -1, need: false,
+            dyn: '', btn: '', list: '', rs: {}, p3: null, lastS: null, redo: null };
+const MARK_XY = { C1: [108, 101], C2: [79, 101], C3: [33, 101], B1: [108, 191], B2: [79, 191], B3: [33, 191],
+                  A1: [200, 174], A2: [200, 144], A3: [200, 97] };     // from the user's floor plan (24 December), not to scale
+const KIND_NAME = { baseline: 'Baseline', teach: 'Teach', test: 'Blind test' };
+const gIt = () => G.items[G.pos];
+const gSave = () => { try { localStorage.setItem(G.key, JSON.stringify(G.st)); } catch (e) { /* private mode: no memory */ } };
+const gDur = s => (s >= 60 && s % 60 === 0) ? (s / 60) + ' min' : s + ' s';
+const gClock = s => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
+const gBlock = it => G.blocks[it.block] || {};
+const gHow = (it, re) => (gBlock(it).how || []).filter(x => re.test(x)).join(' ');      // the sheet's bullets that say re
+const gSegs = (it, s) => (s.segments || []).filter(g => g.plan_step === it.code && !g.deleted);    // newest first
+const gRunning = s => !!(s && (s.active || s.pending));
+
+function gLoad(j) {
+  const p = j.plan;
+  G.plan = p; G.items = p.items; G.trial = !!j.trial; G.savedIn = j.saved_in || '';
+  p.blocks.forEach(b => { G.blocks[b.id] = b; });
+  G.key = 'csi-guide:' + p.plan + ':' + String(p.sheet_sha256 || '').slice(0, 12) + (G.trial ? ':trial' : '');
+  let st = null;
+  try { st = JSON.parse(localStorage.getItem(G.key) || 'null'); } catch (e) { st = null; }
+  G.st = Object.assign({ pos: 0, done: {}, ticks: {}, measure: {}, w0: null, pmPlace: null, fills: {}, cueMode: 'words' }, st || {});
+  G.pos = Math.min(Math.max(0, G.st.pos | 0), G.items.length - 1);
+  $('g-cuemode').value = G.st.cueMode === 'tone' ? 'tone' : 'words';
+  $('guidecard').style.display = '';
+  let gm = '';
+  for (const [m, [x, y]] of Object.entries(MARK_XY)) gm += `<circle class="gmark" cx="${x}" cy="${y}" r="2.6"/><text class="gm" x="${m === 'C1' || m === 'B1' ? x - 11 : x + 3}" y="${y - 3}">${m}</text>`;
+  $('plan').insertAdjacentHTML('beforeend', `<g id="g-marks">${gm}<circle class="gring" id="g-ring" r="7" cx="-50" cy="-50"/></g>`);
+  G.need = true;
+  if (S) window.guideRender(S);
+}
+
+function gGo(i) {
+  if (gRunning(G.lastS)) return toast('A step is running: wait for the end sound (or press STOP / CANCEL) before moving on.');
+  G.pos = Math.min(Math.max(0, i), G.items.length - 1); G.st.pos = G.pos; gSave();
+  G.need = true; G.drawn = -1; G.p3 = null; G.redo = null;
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // so that Space is START, not Next again
+  if (G.lastS) window.guideRender(G.lastS);
+  $('guidecard').scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
+function gDoneNext() { G.st.done['#' + G.pos] = true; gSave(); gGo(G.pos + 1); }
+
+// ---- the page's own fields, set for a step
+function gPlace(it) { return (it.places || []).length > 1 && it.places.includes(G.st.pmPlace) ? G.st.pmPlace : it.place; }
+function gBaseNote(it) {
+  if (it.note_fill) return G.st.fills[it.code] || it.note;
+  const pl = gPlace(it);
+  return pl !== it.place ? (it.note ? it.note + ' ' : '') + pl : (it.note || '');     // the sheet: "write which room in the note"
+}
+function gApply(it, extra) {
+  if (!it || it.type !== 'record') return;
+  setKind(it.kind);
+  if (it.kind === 'teach') { $('place-sel').value = gPlace(it); $('act-sel').value = it.activity; $('people-sel').value = it.people || '1'; }
+  else $('empty').checked = !!it.empty;
+  $('mark').value = it.mark || '';
+  const b = gBaseNote(it);
+  $('snote').value = extra ? (b ? b + ' ' : '') + extra : b;
+  const o = [...$('dur').options].find(x => x.value === String(it.record_for));
+  if (o) $('dur').value = o.value; else { $('dur').value = 'custom'; $('dur-custom').value = it.record_for; }
+  $('dur').onchange();
+  $('delay').value = String(it.delay);
+}
+function gCheck(it) {          // the page's fields against the step: hard = not this step; soft = worth a look
+  const hard = [], soft = [];
+  if (kind !== it.kind) hard.push(`the button is ${KIND_NAME[kind]}; the step needs ${KIND_NAME[it.kind]}`);
+  if (it.kind === 'teach') {
+    const ok = (it.places || []).length ? it.places : [it.place];
+    if (!ok.includes($('place-sel').value)) hard.push(`place ${$('place-sel').value}; the step needs ${it.place}`);
+    if ($('act-sel').value !== it.activity) hard.push(`activity ${$('act-sel').value}; the step needs ${it.activity}`);
+    if ($('people-sel').value !== (it.people || '1')) hard.push(`People ${$('people-sel').value}; the step needs ${it.people || '1'}`);
+  } else if ($('empty').checked !== !!it.empty) hard.push(it.empty ? '"house empty" is not ticked' : '"house empty" is ticked');
+  const mk = $('mark').value.trim();
+  if (mk !== (it.mark || '')) hard.push(it.mark ? `floor mark "${mk}"; the step needs ${it.mark}` : `floor mark "${mk}": this step has none`);
+  if (recordFor() !== it.record_for) hard.push(`records ${gDur(recordFor())}; the step needs ${gDur(it.record_for)}`);
+  const note = $('snote').value.trim();
+  const want = (it.note || '').replace(/\W/g, '');
+  const hasNote = /\W/.test(it.note || '') ? note.replace(/\W/g, '').toLowerCase().includes(want.toLowerCase())   // a note of several words (2026-12-26)
+    : new RegExp('\\b' + want + '\\b', 'i').test(note);
+  if (it.note && !it.note_fill && !hasNote) hard.push(`the note lacks "${it.note}"`);
+  if (it.note_fill && note.includes('___')) soft.push('fill in the blanks (___) in the note');
+  if (!it.note && note && !/^(loss redo|redo)$/i.test(note)) soft.push(`the note says "${note}" (fine if you meant it)`);
+  if (+$('delay').value !== it.delay) soft.push(`start delay ${$('delay').value} s; the sheet says ${it.delay} s`);
+  return { hard, soft };
+}
+window.guideExtras = () => {           // added to START's request: the step's code and its timed actions
+  const it = G.plan && gIt();
+  if (!it || it.type !== 'record' || gCheck(it).hard.length) return {};
+  return { plan_step: it.code, timed_cues: (it.cues || []).map(c => [c[0], c[1]]), timed_cue_mode: G.st.cueMode === 'tone' ? 'tone' : 'words' };
+};
+
+// ---- live numbers for the checks (10-s means)
+function gFeed(s) {
+  const t = s.data_time || 0;
+  for (const l of s.links || []) {
+    const a = (G.rs[l.tx] = G.rs[l.tx] || []);
+    if (l.rssi !== null && l.rssi !== undefined) a.push([t, l.rssi]);
+    while (a.length && a[0][0] < t - 10) a.shift();
+  }
+  if (G.p3 && G.p3.until) {
+    if (t <= G.p3.until) for (const l of s.links || []) {
+      const w = (G.p3.w[l.tx] = G.p3.w[l.tx] || { rate: 1e9, loss: 0, rssi: 0, n: 0 });
+      w.rate = Math.min(w.rate, l.rate); w.loss = Math.max(w.loss, l.loss); w.rssi = Math.min(w.rssi, l.rssi ?? -999); w.n++;
+    }
+    else G.p3.done = true;
+  }
+}
+const gMean = tx => { const a = G.rs[tx] || []; return a.length ? a.reduce((x, y) => x + y[1], 0) / a.length : null; };
+const gDb = v => v === null || v === undefined ? '–' : v.toFixed(1) + ' dBm';
+
+// ---- the card
+function gHead(it) {
+  if (it.type !== 'record') return it.text || '';
+  if (it.kind === 'test' && !it.empty) return it.where;          // a numbered blind trial: what it is stays on the tester's list
+  if (it.kind !== 'teach') return it.kind === 'baseline' ? 'Empty house: leave the building (the reference recording)' : 'Empty house: leave the building';
+  return it.where.replace(/Room ([ABC]) \(or ([ABC])\)/, gPlace(it));
+}
+function gHowToStart(it) {
+  if (it.kind === 'test' && !it.empty) return `Press START, then go to the place on that line of your list during the ${it.delay} s start delay ` +
+    `and close the door behind you. Do what the line says from the START sound to the end sound (${gDur(it.record_for)}), then come back. Do not enter where you were; it stays on your list.`;
+  if (it.kind !== 'teach') return `Press START, then leave the building during the ${it.delay} s start delay. Come back after the end sound. ` +
+    'Only if you cannot leave: go upstairs, sit still at one spot, and add "upstairs" to the Note before START.';
+  return `Press START, go to ${gPlace(it)} during the ${it.delay} s start delay and close the door behind you. ` +
+    `Do the step from the START sound to the end sound (${gDur(it.record_for)}), then come back.`;
+}
+function gCuesHtml(it, el) {
+  if (!(it.cues || []).length) return '';
+  const nxt = el === null ? -1 : it.cues.findIndex(c => c[0] > el);
+  return `<b>Sounds during this step</b> (${G.st.cueMode === 'tone' ? 'a tone' : 'a tone, then the words'}, counted from the START sound): ` +
+    it.cues.map((c, k) => `<span class="${k === nxt ? 'now' : ''}" title="${esc(c[2])}">${gClock(c[0])} ${esc(c[1])}</span>`).join(' · ');
+}
+function gFillHtml(it) {
+  const parts = it.note.split('___'), vals = (G.st.measure['fill:' + it.code] || []);
+  let h = '<div class="g-x"><b>Fill in for the note:</b> ';
+  parts.forEach((p, k) => { h += esc(p); if (k < parts.length - 1) h += `<input type="text" class="g-fill" data-k="${k}" size="4" value="${esc(vals[k] || '')}">`; });
+  const sk = ((gBlock(it).how || []).join(' ').match(/type "([^"]+)" instead/) || [])[1];
+  if (sk && it.kind === 'baseline') h += `<div class="row" style="margin-top:4px"><button id="g-sketch">I cannot measure: use "${esc(sk)}"</button></div>`;
+  return h + '</div>';
+}
+function gStatic(it) {
+  const b = gBlock(it), nrec = G.items.filter(x => x.type === 'record').length;
+  const recNo = G.items.slice(0, G.pos + 1).filter(x => x.type === 'record').length;
+  let h = `<div class="g-pos">${esc(it.part || '')}${G.trial ? ' · <b class="warn">TRIAL</b>' : ''}</div>`;
+  h += `<div class="g-block">${esc(b.title || '')}</div><div class="g-why">${esc(b.why || '')}</div>`;
+  h += `<div class="g-pos">card ${G.pos + 1} of ${G.items.length}` + (it.type === 'record' ? ` · recording ${recNo} of ${nrec}` : '') +
+       (it.code ? ` · <span title="the sheet's step">sheet: ${esc(it.num)} ${esc(it.code)}</span>` : '') + '</div>';
+  if (it.type === 'record') {
+    h += `<div class="g-head">${esc(gHead(it))}</div><div class="g-sub">${esc(gHowToStart(it))}</div>`;
+    if ((it.cues || []).length) h += `<div class="g-cues" id="g-cues">${gCuesHtml(it, null)}</div>`;
+    if ((it.places || []).length > 1) {
+      h += `<div class="g-x"><b>Which bed?</b> The sheet: "${esc(gHow(it, /within 3 dB/))}"<div id="g-pmnums" class="small"></div>` +
+           `<div class="row" style="margin-top:4px">${it.places.map(p => `<button class="g-pm" data-p="${esc(p)}">${esc(p)}'s bed</button>`).join(' ')}</div></div>`;
+    }
+    if (it.note_fill) h += gFillHtml(it);
+    if (it.code === 'check') h += `<div class="g-x">Only if a board moved in Part 2 (pink next to Room B, the high board, or pink 3.3 m back). If none moved, press "Skip this step". The sheet: "${esc(gHow(it, /within 3 dB/))}"<div id="g-chk" class="small"></div></div>`;
+    if ((b.how || []).length) h += `<details class="g-how"${it.block === 'DM' || it.block === 'DW' ? ' open' : ''}><summary>From the sheet</summary><ul>${b.how.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+  } else if (it.type === 'stop') {
+    const nx = G.items.slice(G.pos + 1).find(x => x.type === 'record');
+    h += `<div class="g-head">${esc(it.text)}</div><div class="g-sub">You can stop here for tonight: everything recorded so far counts. ` +
+         (nx ? `Next: ${esc(gBlock(nx).title || '')}.` : 'This was the last step.') + '</div>';
+    if (nx && nx.block !== it.block) h += `<div class="row"><button id="g-skipblock">Skip the next part (${esc(gBlock(nx).title || '')}) ▷▷</button></div>`;
+  } else if (it.type === 'move') {
+    h += `<div class="g-head">Board move: ${esc(it.text)}</div><div class="g-sub">Do it now, then press "Done, next". ` +
+         `Battery rules: wires first, then the cell; never USB into a transmitter with its cell in; pink never gets a cell.</div>`;
+    const bat = (G.plan.setup.battery || []).find(x => /before P3/.test(x));
+    if (it.check === 'P3' && bat) h += `<div class="g-x warn">Batteries, from the sheet: "${esc(bat)}"</div>`;
+    if (it.check) h += `<div class="g-x"><b>The 1-minute check</b> from the sheet: "${esc(gHow(it, /check on the page|fails/))}"` +
+         `<div class="row" style="margin-top:4px"><button id="g-p3start">Start the 1-minute check</button>` +
+         `<button id="g-p3skip">${it.check === 'P3' ? 'Not possible here (the Entrance is not about 3.5 m deep): skip this block' : 'Skip this block (put the boards back first)'}</button></div></div>`;
+    if (it.fill) {      // a board move with blanks to fill (where the boards went): saved as a note in the session
+      const parts = it.text.split('___'), vals = G.st.measure['move:' + it.i] || [];
+      h += '<div class="g-x"><b>Where the boards went</b> (saved as a note): ';
+      parts.forEach((pt, k) => { h += esc(pt); if (k < parts.length - 1) h += `<input type="text" class="g-mfill" data-k="${k}" size="4" value="${esc(vals[k] || '')}">`; });
+      h += '<div class="row" style="margin-top:4px"><button id="g-msave2">Save as a note</button></div></div>';
+    }
+    if ((b.how || []).length) h += `<details class="g-how" open><summary>From the sheet</summary><ul>${b.how.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+  } else if (it.code === 'set-up') {
+    const su = G.plan.setup;
+    h += `<div class="g-head">Before you start</div><div class="g-sub">Tick each item as it is done (the ticks stay in this browser).</div>`;
+    h += '<div class="g-x">' + su.ticks.map((t, k) => `<label class="g-tick"><input type="checkbox" data-t="${k}"${G.st.ticks[k] ? ' checked' : ''}> ${esc(t === 'fill-in table above' ? 'the measurements below' : t)}</label>`).join('') +
+         `<label class="g-tick"><input type="checkbox" data-t="tx"${G.st.ticks.tx ? ' checked' : ''}> TX1, TX2 and TX3 each show about 100/s (now: <span id="g-rates"></span>)</label>` +
+         `<label class="g-tick"><input type="checkbox" data-t="snd"${G.st.ticks.snd ? ' checked' : ''}> I heard the sounds from inside a room with the door shut ` +
+         `<button id="g-sc2">Sound check (starts in 20 s)</button></label></div>`;
+    h += '<div class="g-x"><b>Measurements</b> (tape measure; saved as a note in the session when you press Save)<table class="g-meas">' +
+         su.measure.filter(m => m.tag !== 'W0').map((m, k) => `<tr><td>${esc(m.what)}</td><td><input type="text" class="g-m" data-k="${k}" size="16" value="${esc(G.st.measure[k] || '')}" placeholder="${esc(m.value.replace(/_+/g, '…'))}"></td></tr>`).join('') +
+         '</table><div class="row" style="margin-top:4px"><button id="g-msave">Save the measurements as a note</button></div></div>';
+    h += `<details class="g-how"><summary>The rules (from the sheet)</summary><ul>${su.rules.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+    h += `<details class="g-how"><summary>Battery rules (from the sheet)</summary><ul>${su.battery.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+    h += `<details class="g-how"><summary>On the page (from the sheet)</summary><ul>${su.page.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+  } else if (it.code === 'W0') {
+    h += `<div class="g-head">White's level after the empty-house recording</div><div class="g-sub">The sheet: "${esc(it.text)}". ` +
+         `The guide saves it as a note in the session; later it is compared with white's level before the sitting and lying steps.</div>` +
+         `<div class="g-x">TX2 (white) now: <b id="g-w0now">–</b> (10-s mean) · <label>Level to save: <input type="text" id="g-w0" size="7" value="${esc(G.st.w0 ?? '')}"> dBm</label> ` +
+         `<button id="g-w0use">Use the level now</button></div>`;
+  } else h += `<div class="g-head">${esc(it.text || '')}</div>`;
+  return h;
+}
+
+function gDyn(it, s) {          // the part that follows the live state
+  let h = '';
+  const run = s.active || s.pending, mine = run && run.plan_step === it.code;
+  if (it.type === 'record') {
+    if (run) {
+      if (s.pending) h += `<div class="g-res"><b class="warn">${mine ? 'This step' : 'A step'} starts in ${mmss(s.pending.in)}</b>${mine ? ': go to your place now.' : '.'}</div>`;
+      else {
+        const a = s.active, el = a.elapsed, tc = a.timed_cues || [];
+        const nx = tc.find(c => c[0] > el);
+        h += `<div class="g-res"><b class="bad">Recording${mine ? ' this step' : ''}: ${a.left !== null ? mmss(a.left) + ' left' : mmss(el)}</b>` +
+             (nx ? ` · next sound in ${mmss(nx[0] - el)}: "${esc(nx[1])}"` : '') + '</div>';
+      }
+    } else {
+      const c = gCheck(it);
+      h += c.hard.length ? `<div class="g-set bad">The page is NOT set for this step: ${esc(c.hard.join('; '))}. <button onclick="gApply(gIt())">Set the page for this step</button></div>`
+        : `<div class="g-set ok">The page is set for this step: ${esc(KIND_NAME[it.kind])}${it.kind === 'teach' ? ' · ' + esc($('place-sel').value) + ' · ' + esc(it.activity) : (it.empty ? ' · house empty' : '')}` +
+          ` · floor mark ${esc($('mark').value || 'none')} · note ${esc($('snote').value ? '"' + $('snote').value + '"' : 'none')} · ${gDur(recordFor())} · start delay ${esc($('delay').value)} s</div>`;
+      if (c.soft.length) h += `<div class="g-set warn">${esc(c.soft.join('; '))}</div>`;
+      const segs = gSegs(it, s), g = segs[0];
+      if (g) {
+        const lk = g.links || {}, lost = Object.entries(lk).map(([tx, v]) => `TX${tx} ${v.loss} %`).join(', ');
+        const bad = Object.entries(lk).filter(([, v]) => v.loss > 10).map(([tx, v]) => `TX${tx} lost ${v.loss} %`);
+        const other = (g.quality || []).filter(q => !/lost \d+ % of packets/.test(q));
+        h += `<div class="g-res">${segs.length > 1 ? `Recorded ${segs.length} times (#${segs.map(x => x.id).reverse().join(', #')}); the last: ` : 'Recorded: '}` +
+             `#${g.id}, ${g.duration} s${g.stopped_by === 'auto' ? '' : ' (stopped early)'}${G.trial ? ' (trial)' : ''}. Packets lost: ${esc(lost || '–')}` +
+             (bad.length ? ` <b class="bad">${esc(bad.join(', '))}: the sheet says record it again once ("Record again: loss redo").</b>` : ' <span class="ok">✓</span>') +
+             (other.length ? `<div class="warn">${esc(other.join('; '))}</div>` : '') +
+             (it.kind === 'test' ? `<div>The page said: <b>${esc(g.predicted || 'nothing')}</b>. ` + (it.truth || g.truth ?
+               `Truth: ${g.truth ? '<b>' + esc(g.truth) + '</b> ✓' : '<b class="warn">not given yet</b>'}` : 'The truth stays on your list (not given to the page).') + '</div>' : '') +
+             (segs.length > 1 ? '<div class="small">The sheet allows one more recording per step: go on with Next.</div>' : '') + '</div>';
+      }
+    }
+    if ((it.places || []).length > 1) {
+      const now = gMean(2), w0 = G.st.w0 !== null && G.st.w0 !== '' ? +G.st.w0 : null, bl = ((s.baseline || {}).links || {})['2'];
+      const d = now !== null && w0 !== null ? Math.abs(now - w0) : null;
+      h += `<div class="small">TX2 (white) now ${gDb(now)} (10-s mean) · after the baseline: ${w0 !== null ? gDb(w0) + ' (your W0)' : 'no W0 saved'}` +
+           (bl ? ` · the baseline's own mean ${gDb(bl.rssi)}` : '') + (d !== null ? ` · difference ${d.toFixed(1)} dB: ${d <= 3 ? 'within 3 dB (Room B by the sheet)' : 'more than 3 dB (Room C by the sheet)'}` : '') +
+           ` · chosen: <b>${esc(gPlace(it))}</b>. You decide.</div>`;
+    }
+    if (it.code === 'check') {
+      const bl = (s.baseline || {}).links || {};
+      h += '<div class="small">Each link now (10-s mean) against the baseline in use: ' + ['1', '2', '3'].map(tx => {
+        const n = gMean(+tx), b = (bl[tx] || {}).rssi, d = n !== null && b !== undefined ? n - b : null;
+        return `TX${tx} ${gDb(n)} vs ${gDb(b)}${d !== null ? ` (${d >= 0 ? '+' : ''}${d.toFixed(1)} dB ${Math.abs(d) <= 3 ? '✓' : '✗'})` : ''}`;
+      }).join(' · ') + '. Within 3 dB on every link passes; if not, record anyway and write the difference in the note.</div>';
+    }
+  } else if (it.code === 'set-up') {
+    h += '';
+  } else if (it.code === 'W0') {
+    h += '';
+  } else if (it.type === 'stop') {
+    h += gSince(s);
+  }
+  if (it.check && G.p3) {
+    const w = G.p3.w, left = Math.max(0, G.p3.until - (s.data_time || 0));
+    const rows = ['1', '2', '3'].map(tx => {
+      const v = w[tx]; if (!v) return `TX${tx}: no data`;
+      const ok = [v.rate >= 90, v.loss < 5, v.rssi >= -69];
+      return `TX${tx}: lowest rate ${Math.round(v.rate)}/s ${ok[0] ? '✓' : '✗'} · highest loss ${v.loss} % ${ok[1] ? '✓' : '✗'} · weakest level ${v.rssi} dBm ${ok[2] ? '✓' : '✗'}`;
+    });
+    h += `<div class="g-res">${G.p3.done ? '<b>The minute is over.</b>' : `Watching: ${mmss(left)} left.`}<br>${rows.join('<br>')}` +
+         `<div class="small">"About 100/s" is read here as 90/s or more. You decide.</div>` +
+         (G.p3.done ? `<div class="row" style="margin-top:4px"><button class="primary" id="g-p3ok">Passed: go on</button><button id="g-p3no">Failed: move them back, skip this block</button></div>` : '') + '</div>';
+  }
+  return h;
+}
+
+function gSince(s) {           // stop cards (2026-12-26): when tonight's first recording started, and the time since then
+  const all = (s.segments || []).filter(g => g.start_wall), first = all.length ? all[all.length - 1].start_wall : null;
+  if (!first) return '';
+  const [hh, mm, ss] = String(first).split(':').map(Number), now = new Date(), t0 = new Date(now);
+  t0.setHours(hh, mm, ss || 0, 0);
+  let d = Math.round((now - t0) / 60000); if (d < 0) d += 1440;
+  return `<div class="g-res small">Tonight's first recording started at ${esc(String(first).slice(0, 5))}: ${Math.floor(d / 60)} h ` +
+    `${String(d % 60).padStart(2, '0')} min since then (the set-up before it not counted).</div>`;
+}
+
+function gButtons(it, s) {     // which buttons show, and how they read
+  const run = gRunning(s), rec = it.type === 'record';
+  const segs = rec ? gSegs(it, s) : [], g = segs[0];
+  const recorded = rec && g && !(G.redo && G.redo.code === it.code && segs.length <= G.redo.n);
+  const lossy = g && Object.values(g.links || {}).some(v => v.loss > 10);
+  const needTruth = recorded && it.kind === 'test' && !!it.truth && !g.truth;     // a truth-less blind trial needs none (2026-12-26)
+  const show = {
+    'g-start': rec && (run || !recorded), 'g-next': !run && !needTruth && (!rec || !!g), 'g-truth': !run && needTruth,
+    'g-redo': !run && recorded, 'g-lossredo': !run && recorded, 'g-skip': !run && rec && !g, 'g-back': !run && G.pos > 0,
+  };
+  for (const [id, v] of Object.entries(show)) $(id).style.display = v ? '' : 'none';
+  $('g-start').textContent = run ? $('go').textContent : 'START';
+  $('g-start').className = 'big ' + (run ? $('go').className : 'primary');
+  $('g-next').textContent = rec ? 'Next step ▶' : (it.type === 'stop' ? 'Continue ▶' : 'Done, next ▶');
+  $('g-next').className = (!rec || (recorded && !lossy)) ? 'primary' : '';
+  if (needTruth) $('g-truth').textContent = `Truth: ${it.truth} (I was out of the building), then next ▶`;
+  $('g-truth').className = 'primary';
+  const again = segs.length >= 2;
+  $('g-redo').disabled = $('g-lossredo').disabled = again;
+  $('g-lossredo').className = lossy && !again ? 'primary' : '';
+  if (it.check && !(G.p3 && G.p3.done)) $('g-next').style.display = 'none';
+  if (G.pos >= G.items.length - 1 && !rec) $('g-next').textContent = 'Done';
+}
+
+function gList(s) {
+  const done = it => it.type === 'record' ? !!G.st.done[it.code] : !!G.st.done['#' + it.i];
+  let h = '', part = null, nrec = 0, ndone = 0;
+  for (const it of G.items) {
+    if (it.part !== part) { part = it.part; h += `<div class="g-part">${esc(part || '')}</div>`; }
+    if (it.type === 'record') { nrec++; if (done(it)) ndone++; }
+    const label = it.type === 'record' ? `${gHead(it)} · ${gDur(it.record_for)}` : it.type === 'stop' ? it.text : it.type === 'move' ? 'Board move: ' + it.text : it.code === 'W0' ? "White's level" : 'Before you start';
+    h += `<div class="${it.i === G.pos ? 'cur' : ''}${it.type === 'stop' ? ' stop' : ''}" data-i="${it.i}"><span class="tick">${done(it) ? '✓' : '&nbsp;&nbsp;'}</span> ` +
+         `${it.type === 'record' ? esc(it.num) + '. ' : ''}${esc(label)}${it.type === 'record' ? ` <span class="small">${esc(it.code)}</span>` : ''}</div>`;
+  }
+  if (h !== G.list) { $('g-list').innerHTML = h; G.list = h; }
+  $('g-listsum').textContent = `All steps: ${ndone} of ${nrec} recordings done (click a line to go there)`;
+}
+
+window.guideRender = s => {
+  if (!G.plan) return;
+  G.lastS = s;
+  gFeed(s);
+  if (s.trial) $('warnings').insertAdjacentHTML('afterbegin', `<div class="info"><b>TRIAL</b>: every step records 10 s after a 5 s delay; a step with sounds plays its first two, ` +
+    `8 s and about 28 s after the start. Saved in ${esc(G.savedIn || 'phase1/trial')}, never in phase1/data. Click through the steps and listen.</div>`);
+  let ch = false;
+  for (const g of s.segments || []) if (g.plan_step && !g.deleted && !G.st.done[g.plan_step]) { G.st.done[g.plan_step] = true; ch = true; }
+  if (ch) gSave();
+  const it = gIt();
+  if (G.need && $('place-sel').options.length && !gRunning(s)) { G.need = false; gApply(it); }
+  if (G.drawn !== G.pos) { $('g-static').innerHTML = gStatic(it); G.drawn = G.pos; G.dyn = ''; gBind(it); }
+  if (it.type === 'record' && (it.cues || []).length && $('g-cues')) {
+    const el = s.active && s.active.plan_step === it.code ? s.active.elapsed : null, c = gCuesHtml(it, el);
+    if ($('g-cues').innerHTML !== c) $('g-cues').innerHTML = c;
+  }
+  if (it.code === 'set-up' && $('g-rates')) $('g-rates').textContent = (s.links || []).map(l => `TX${l.tx} ${Math.round(l.rate)}/s`).join(', ') || 'no data';
+  if (it.code === 'W0' && $('g-w0now')) $('g-w0now').textContent = gDb(gMean(2));
+  const d = gDyn(it, s);
+  if (d !== G.dyn) { $('g-dyn').innerHTML = d; G.dyn = d; gBindDyn(); }
+  gButtons(it, s);
+  gList(s);
+  const ring = $('g-ring'), xy = it.type === 'record' && MARK_XY[it.mark];
+  if (ring) { ring.setAttribute('cx', xy ? xy[0] : -50); ring.setAttribute('cy', xy ? xy[1] : -50); }
+};
+
+function gBind(it) {           // the handlers of the static part of a card
+  document.querySelectorAll('#g-static .g-pm').forEach(b => b.onclick = () => { G.st.pmPlace = b.dataset.p; gSave(); gApply(gIt()); G.drawn = -1; });
+  document.querySelectorAll('#g-static .g-fill').forEach(inp => inp.oninput = () => {
+    const vals = [...document.querySelectorAll('#g-static .g-fill')].map(x => x.value.trim());
+    G.st.measure['fill:' + it.code] = vals;
+    const parts = it.note.split('___');
+    G.st.fills[it.code] = parts.map((p, k) => p + (k < vals.length ? (vals[k] || '___') : '')).join('');
+    gSave(); $('snote').value = G.st.fills[it.code];
+  });
+  if ($('g-sketch')) $('g-sketch').onclick = () => {
+    G.st.fills[it.code] = (((gBlock(it).how || []).join(' ').match(/type "([^"]+)" instead/) || [])[1]) || it.note;
+    gSave(); $('snote').value = G.st.fills[it.code];
+  };
+  document.querySelectorAll('#g-static input[data-t]').forEach(c => c.onchange = () => { G.st.ticks[c.dataset.t] = c.checked; gSave(); });
+  document.querySelectorAll('#g-static .g-m').forEach(inp => inp.oninput = () => { G.st.measure[inp.dataset.k] = inp.value; gSave(); });
+  if ($('g-msave')) $('g-msave').onclick = () => {
+    const ms = G.plan.setup.measure.filter(m => m.tag !== 'W0');
+    const txt = ms.map((m, k) => (G.st.measure[k] || '').trim() ? `${m.what}: ${G.st.measure[k].trim()}` : '').filter(Boolean).join(' | ');
+    if (!txt) return toast('Nothing filled in yet.');
+    post('/note', { text: ('Set-up measurements: ' + txt).slice(0, 300) });
+  };
+  if ($('g-sc2')) $('g-sc2').onclick = e => { e.preventDefault(); gSoundCheck(); };
+  if ($('g-w0use')) $('g-w0use').onclick = () => { const v = gMean(2); if (v !== null) $('g-w0').value = v.toFixed(1); };
+  if ($('g-w0')) $('g-w0').oninput = () => { G.st.w0 = $('g-w0').value.trim(); gSave(); };
+  if ($('g-p3start')) $('g-p3start').onclick = () => { G.p3 = { until: (G.lastS.data_time || 0) + 60, w: {}, done: false }; G.dyn = ''; };
+  if ($('g-p3skip')) $('g-p3skip').onclick = () => { if (confirm(it.check === 'P3' ? 'Skip this block? Pink and the Mac stay on their marked spots.' : 'Skip this block? Put the boards back on their usual spots first.')) gSkipBlock(it.block); };
+  document.querySelectorAll('#g-static .g-mfill').forEach(inp => inp.oninput = () => {
+    G.st.measure['move:' + it.i] = [...document.querySelectorAll('#g-static .g-mfill')].map(x => x.value.trim()); gSave();
+  });
+  if ($('g-msave2')) $('g-msave2').onclick = () => {
+    const vals = G.st.measure['move:' + it.i] || [], parts = it.text.split('___');
+    if (!vals.some(Boolean)) return toast('Nothing filled in yet.');
+    post('/note', { text: ((it.code || 'move') + ': ' + parts.map((pt, k) => pt + (k < parts.length - 1 ? (vals[k] || '___') : '')).join('')).slice(0, 300) });
+  };
+  if ($('g-skipblock')) $('g-skipblock').onclick = () => {
+    const nx = G.items.slice(G.pos + 1).find(x => x.type === 'record');
+    if (nx && confirm(`Skip "${gBlock(nx).title}"?`)) { G.st.done['#' + G.pos] = true; gSave(); gSkipBlock(nx.block); }
+  };
+}
+function gSkipBlock(block) {    // to the card after the block's own STOP POINT (or after its last card)
+  const own = G.items.filter(x => x.block === block), stop = own.filter(x => x.type === 'stop').pop(), last = own[own.length - 1];
+  gGo((stop || last).i + 1 <= G.items.length - 1 ? (stop || last).i + 1 : G.items.length - 1);
+}
+function gBindDyn() {
+  if ($('g-p3ok')) $('g-p3ok').onclick = () => gDoneNext();
+  if ($('g-p3no')) $('g-p3no').onclick = () => {    // skip to the card after this block's last board move ("back")
+    if (!confirm('Move pink and the Mac back to their marked spots now, then skip this block?')) return;
+    G.st.done['#' + G.pos] = true; gSave(); gSkipBlock(gIt().block);
+  };
+}
+function gSoundCheck() {
+  const words = [];
+  for (const it of G.items) for (const c of it.cues || []) if (!words.includes(c[1])) words.push(c[1]);
+  post('/cue_test', { words, delay: 20, gap: 4, mode: G.st.cueMode === 'tone' ? 'tone' : 'words' });
+}
+
+$('g-start').onclick = () => {
+  const it = gIt(), s = G.lastS;
+  if (s && gRunning(s)) return $('go').click();          // STOP or CANCEL, as the page's own button
+  if (it.type !== 'record') return;
+  const c = gCheck(it);
+  if (c.hard.length && !confirm('The page is not set for this step (' + c.hard.join('; ') + ').\nRecord it as it is set now? It then does not count for this step.')) return;
+  if (!c.hard.length && c.soft.length && !confirm('Please check: ' + c.soft.join('; ') + '.\nStart anyway?')) return;
+  $('go').click();
+};
+$('g-next').onclick = () => {
+  const it = gIt();
+  if (it.type === 'record') {
+    if (!gSegs(it, G.lastS || { segments: [] }).length && !confirm('This step has no recording. Go on without it?')) return;
+    return gGo(G.pos + 1);
+  }
+  if (it.code === 'W0') {
+    const v = ($('g-w0') || {}).value;
+    if (v && v.trim()) { G.st.w0 = v.trim(); gSave(); post('/note', { text: `W0: TX2 (white) level after the baseline: ${v.trim()} dBm` }); }
+    else if (!confirm('No level filled in. Go on without saving W0?')) return;
+  }
+  gDoneNext();
+};
+$('g-skip').onclick = () => { if (confirm('Skip this step without recording it?')) gGo(G.pos + 1); };
+$('g-back').onclick = () => gGo(G.pos - 1);
+$('g-truth').onclick = () => {
+  const it = gIt(), g = gSegs(it, G.lastS)[0];
+  if (g) post('/truth', { id: g.id, place: it.truth }).then(() => gGo(G.pos + 1));
+};
+$('g-redo').onclick = () => { const it = gIt(); G.redo = { code: it.code, n: gSegs(it, G.lastS).length }; gApply(it, 'redo'); G.dyn = ''; toast('Set for the same step again, note "redo": press START.'); };
+$('g-lossredo').onclick = () => { const it = gIt(); G.redo = { code: it.code, n: gSegs(it, G.lastS).length }; gApply(it, 'loss redo'); G.dyn = ''; toast('Set for the same step again, note "loss redo": press START.'); };
+$('g-list').onclick = e => { const d = e.target.closest('[data-i]'); if (d) gGo(+d.dataset.i); };
+$('g-cuemode').onchange = () => { G.st.cueMode = $('g-cuemode').value; gSave(); G.drawn = -1; };
+$('g-soundcheck').onclick = gSoundCheck;
+window.addEventListener('keydown', e => {      // with the guide on, Space starts only a recording card's step
+  if (!G.plan || e.code !== 'Space' || ['INPUT', 'SELECT', 'BUTTON', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+  if (gIt().type !== 'record' && !gRunning(G.lastS)) { e.preventDefault(); e.stopImmediatePropagation(); toast('This card is not a recording: use its own button.'); }
+}, true);
+fetch('/guide.json').then(r => r.json()).then(j => { if (j && j.plan && Array.isArray(j.plan.items)) gLoad(j); }).catch(() => {});
+</script>
+</body>
+</html>

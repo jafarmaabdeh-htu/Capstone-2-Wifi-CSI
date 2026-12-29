@@ -1,0 +1,28 @@
+# The blind scorer's acceptance test (pre-registration c39b3b2, section 7), run 2026-12-26 20:38 Amman time, before any recording of the night.
+# D1-D5: phase1/analysis/2026-12-26_blind_scorer.py --dry-run; D6: phase1/analysis/2026-12-26_blind_export.py --test (24 December stand-ins in the scratch folder).
+
+BLIND SCORER, ACCEPTANCE TEST (pre-registration c39b3b2, section 7): the scorer's own functions on old recordings
+
+D1 line -12.16 dB from 78 windows (record: -12.2 from 78); 21 Dec sitting 6/6 (6), lying 0/6 (0), nulls 0/3 (0): REPRODUCED
+  STAND_CUT from 21 December round 1: standing #4 0.7447, #29 0.6713, #30 0.8780; sitting #3 0.1933, #7 0.3601, #11 0.3448 -> cut 0.5157
+D2 21 Dec on 30-100 s: walking 8/8 (8), standing 6/6 (6), sitting 6/6 (6): REPRODUCED; lying called empty 6/6 (the line of D1)
+   standing: #4 present standing Room C; #20 present standing Room C; #24 present standing Room B; #29 present standing Room C; #30 present standing Room B; #31 present standing Room A
+   sitting: #3 present sitting Room A; #7 present sitting Room C; #11 present sitting Room C; #19 present sitting Room B; #22 present sitting Room C; #26 present sitting Room B
+   lying: #5 empty; #8 empty; #12 empty; #16 empty; #21 empty; #25 empty
+D5 room by the strongest projection board, 21 Dec: standing 5/6 (5), sitting 4/6 (4): REPRODUCED
+  HOUSE_CUT from 24 December's 30 DM steps (own board, 10-55 s): 0.2178
+D4 HOUSE_CUT 0.2178 (record 0.218): REPRODUCED
+D3 set-up walk cuts: Room A 0.324 / 0.154 (99 moving sub-windows; record 0.324 / 0.154, 99), Room C 0.576 / 0.266 (120; record 0.576 / 0.266, 120); DM three classes rounds 1-3 14/18 (14/18), round 4 5/6 (5/6); far against near Room A 12/12 (12/12), Room C 11/12 (11/12): REPRODUCED
+
+ACCEPTANCE: D1 ✓, D2 ✓, D3 ✓, D4 ✓, D5 ✓ -> ALL REPRODUCED
+Constants for tonight from old recordings: STAND_CUT 0.5157; HOUSE_CUT 0.2178; 24 December's part of the line -12.16 dB (tonight's baseline is pooled in at scoring time).
+
+D6 (the export):
+  not counted: BT_01: 60.0 s long (last of 1 take(s))
+  not counted: BT_03: 60.0 s long (last of 1 take(s))
+  not counted: BT_04: 60.1 s long (last of 1 take(s))
+  given recordings missing: ['SW_B']
+  given: ['main 2', 'SW_A', 'SW_C']
+  first exported lines: ['1000.0160000324249 C,2,0,0,-59,-96,05B009,BQwEDAQNBAwEDQMNBA', '1000.0230000019073 C,3,0,0,-51,-96,05B009,+vH77/vv++387v3r/u']
+D6 the export changes no number: largest difference 3.68e-16 over 72 values (fast level and projection r, 3 windows, 3 boards); label words in trials.json: none -> REPRODUCED
+# (D6's 'not counted' lines are the 1-minute DM stand-ins failing the 119 s rule, as they must; the four 2- and 7-minute stand-ins were exported and compared.)

@@ -1,0 +1,7 @@
+C4, CSI-Bench home E10 near the fridge: set-up on the first half (empty by session order, asleep by date), scored on the second half
+  E10 HC_near_Fridge Hex_1cd6be1df323          (a) resting against empty: set-up 0.51 [lying 1/6, empty 1/7] | empty recording only (V1) 0.71 [lying 6/6, empty 4/7]
+  E10 HC_near_Fridge Hex_1cd6be1df32b          (a) resting against empty: set-up 0.44 [lying 4/9, empty 4/7] | empty recording only (V1) 0.43 [lying 0/9, empty 1/7]
+  E10 HC_near_Fridge Hex_1cd6be1df335          (a) resting against empty: set-up 0.58 [lying 7/8, empty 5/7] | empty recording only (V1) 0.50 [lying 0/8, empty 0/7]
+  E10 HC_near_Fridge Hex_1cd6be1df3db          (a) resting against empty: set-up 0.81 [lying 5/8, empty 0/4] | empty recording only (V1) 0.69 [lying 3/8, empty 0/4]
+  E10 HC_near_Fridge Hex_1cd6be1df4c7          (a) resting against empty: set-up 0.63 [lying 2/3, empty 4/10] | empty recording only (V1) 0.50 [lying 0/3, empty 0/10]
+  E10 HC_near_Fridge Hex_1cd6be1df583          (a) resting against empty: set-up 0.40 [lying 5/9, empty 6/8] | empty recording only (V1) 0.50 [lying 0/9, empty 0/8]

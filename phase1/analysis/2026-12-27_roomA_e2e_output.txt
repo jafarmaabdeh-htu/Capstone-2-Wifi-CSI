@@ -1,0 +1,35 @@
+exported 7 trials under serial numbers, 2 given recordings (main 2, SW_A) from 2 session file(s) to /private/tmp/claude-501/s/441199467075/scratchpad/roomA_e2e/export
+  not counted: BT_01: 60.0 s long (last of 1 take(s))
+  not counted: BT_02: 60.1 s long (last of 1 take(s))
+  not counted: BT_04: 60.1 s long (last of 1 take(s))
+  not counted: BT_06: 60.1 s long (last of 1 take(s))
+  not counted: BT_11: not recorded
+  not counted: BT_12: not recorded
+  not counted: BT_13: not recorded
+  not counted: BT_15: not recorded
+  not counted: BT_16: not recorded
+  not counted: BT_17: not recorded
+  not counted: BT_18: not recorded
+  not counted: BT_19: not recorded
+  not counted: BT_20: not recorded
+  not counted: BT_21: not recorded
+  not counted: BT_22: not recorded
+  not counted: BT_23: not recorded
+  not counted: BT_24: not recorded
+  not counted: BT_25: not recorded
+  not counted: BT_26: not recorded
+  not counted: BT_27: not recorded
+  not counted: BT_28: not recorded
+key (never read by the scorer): /private/tmp/claude-501/s/441199467075/scratchpad/roomA_e2e/export_key/key.json
+  manifest: counted 7, not counted 21 (17 trial numbers without a stand-in and 4 stand-ins shorter than 119 s), given ['main 2', 'SW_A']
+  the copy changes no number: largest difference 5.55e-16 over 42 values; boards in the exported lines ['3']; label words in trials.json: none -> REPRODUCED
+    serial 1: stand-in 21Dec#12 -> empty
+    serial 5: stand-in 21Dec#23 -> walking · near / close
+    serial 7: stand-in 21Dec#6 -> walking · near / very close
+    serial 3: stand-in 21Dec#9 -> standing
+    serial 4: stand-in DM_E1   -> empty
+    serial 2: stand-in DM_E2   -> empty
+    serial 6: stand-in PM_sit  -> sitting
+  the scorer on the copy: 7 answers, NO ANSWER on none; line -12.16 dB from 129 windows, SW_A cuts {'n': 99, 'hi': 0.3242094148084249, 'lo': 0.1541037625760455}, STAND_CUT 0.5157, HOUSE_CUT 0.2178
+
+END-TO-END: export REPRODUCED; scorer answers every serial

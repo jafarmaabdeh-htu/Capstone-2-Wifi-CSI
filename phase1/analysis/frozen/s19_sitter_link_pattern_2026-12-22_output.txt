@@ -1,0 +1,22 @@
+per-link z of the smooth projection against 500 block shuffles, 70 s windows from 30 s (30 windows)
+
+natural sitting and lying, 2026-12-21 (own board in capitals):
+  sitting  #3   Room A: orange +0.4, white +1.9, YELLOW +6.2
+  lying    #5   Room B: orange +1.9, WHITE -0.1, yellow +0.2
+  sitting  #7   Room B: orange +8.9, WHITE +7.7, yellow +2.7
+  lying    #8   Room C: ORANGE +0.5, white +1.1, yellow +1.1
+  sitting  #11  Room C: ORANGE +11.6, white +0.9, yellow +0.9
+  lying    #12  Room A: orange -0.4, white +0.9, YELLOW +2.2
+  lying    #16  Room B: orange +1.6, WHITE -2.1, yellow -1.5
+  sitting  #19  Room B: orange +4.6, WHITE +5.3, yellow +1.7
+  lying    #21  Room A: orange +1.9, white -0.2, YELLOW +1.1
+  sitting  #22  Room C: ORANGE +3.3, white +1.5, yellow +1.8
+  lying    #25  Room C: ORANGE -1.6, white -0.9, yellow +1.0
+  sitting  #26  Room A: orange +2.9, white +3.3, YELLOW +0.5
+
+nobody-home windows with any link above 5:
+  12-20_02070 #2 02:29:47: orange +0.9, white +5.1, yellow +3.3
+
+(a) any link above 5: sitting found 4 of 6 (the top link is the own board in 3 of 4); lying 0 of 6; nobody-home windows that fire: 12-20_01394 0 of 3, 12-20_02070 1 of 3, 12-20_22234 0 of 3, 12-21_22321 0 of 9
+
+(b) exactly one link above 5: sitting found 3 of 6 (the top link is the own board in 3 of 3); lying 0 of 6; nobody-home windows that fire: 12-20_01394 0 of 3, 12-20_02070 1 of 3, 12-20_22234 0 of 3, 12-21_22321 0 of 9

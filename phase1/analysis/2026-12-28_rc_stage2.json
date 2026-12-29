@@ -1,0 +1,62 @@
+{
+ "description": "RC stage 2: C5 fitted on round 1 only, and on 27 Dec's 28 with round 1; answers for the later rounds. Of the list, only round 1's rows were used.",
+ "scorer_sha256": "46658aee968dff6d9e35674642201f68eb71a242b161f2c96124315af984d676",
+ "stage1_sha256": "937bccb7a915ddd327c680a4a3ceaa86528143d17d97d12a0bc76e2beee4ef90",
+ "list_sha256": "46845e45cafbccf908b97be8d43ea558a14faad14afeaf3c0d49da3c96fe6944",
+ "round1_trials": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "round1_serials": [
+  1,
+  2,
+  3,
+  7,
+  9,
+  11,
+  14
+ ],
+ "train27_sha256": "bc82ffe01a00e272c4cdc40c951334ea08e245f607b778ab20ba12bdc9b956d2",
+ "answers": [
+  {
+   "serial": 4,
+   "one_round": "walking",
+   "m27_plus_r1": "walking"
+  },
+  {
+   "serial": 5,
+   "one_round": "empty",
+   "m27_plus_r1": "empty"
+  },
+  {
+   "serial": 6,
+   "one_round": "walking",
+   "m27_plus_r1": "walking"
+  },
+  {
+   "serial": 8,
+   "one_round": "sitting",
+   "m27_plus_r1": "lying"
+  },
+  {
+   "serial": 10,
+   "one_round": "standing",
+   "m27_plus_r1": "standing"
+  },
+  {
+   "serial": 12,
+   "one_round": "walking",
+   "m27_plus_r1": "walking"
+  },
+  {
+   "serial": 13,
+   "one_round": "lying",
+   "m27_plus_r1": "lying"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+step	group	window_start_s	window_end_s	truth	answer	right	first_stage_failed
+DM1_A1	DM r1-3	0	60	Room A · moving · very close	Room A · moving · very close	1	
+DM1_A3	DM r1-3	0	60	Room A · moving · far	Room C · moving · far	0	room
+DM1_C3	DM r1-3	0	60	Room C · moving · far	Room C · moving · far	1	
+DM1_C1	DM r1-3	0	60	Room C · moving · very close	Room C · moving · close	0	distance
+DM1_A2	DM r1-3	0	60	Room A · moving · close	Room A · moving · close	1	
+DM1_C2	DM r1-3	0	60	Room C · moving · close	Room C · moving · far	0	distance
+DM1_B2	DM r1-3	0	60	Room B · moving · close	Room B · moving · very close	0	distance
+DM1_B3	DM r1-3	0	60	Room B · moving · far	Room B · moving · far	1	
+DM1_B1	DM r1-3	0	60	Room B · moving · very close	Room B · moving · close	0	distance
+DM2_A3	DM r1-3	0	60	Room A · moving · far	Room A · moving · far	1	
+DM2_C1	DM r1-3	0	60	Room C · moving · very close	Room C · moving · very close	1	
+DM2_A2	DM r1-3	0	60	Room A · moving · close	Room A · moving · close	1	
+DM2_C3	DM r1-3	0	60	Room C · moving · far	Room C · moving · far	1	
+DM2_A1	DM r1-3	0	60	Room A · moving · very close	Room A · moving · very close	1	
+DM2_C2	DM r1-3	0	60	Room C · moving · close	Room C · moving · very close	0	distance
+DM2_B2	DM r1-3	0	60	Room B · moving · close	Room B · moving · close	1	
+DM2_B1	DM r1-3	0	60	Room B · moving · very close	Room C · moving · close	0	room
+DM2_B3	DM r1-3	0	60	Room B · moving · far	Room B · moving · far	1	
+DM_E1	Empty	60	120	empty	empty	1	
+DM3_C3	DM r1-3	0	60	Room C · moving · far	Room C · moving · far	1	
+DM3_A3	DM r1-3	0	60	Room A · moving · far	Room A · moving · far	1	
+DM3_C1	DM r1-3	0	60	Room C · moving · very close	Room C · moving · close	0	distance
+DM3_A1	DM r1-3	0	60	Room A · moving · very close	Room A · moving · very close	1	
+DM3_C2	DM r1-3	0	60	Room C · moving · close	Room C · moving · very close	0	distance
+DM3_A2	DM r1-3	0	60	Room A · moving · close	Room A · moving · close	1	
+DM4_C1	DM r4 moving	0	60	Room C · moving · very close	Room C · moving · very close	1	
+DM4_C1	DM r4 still	60	120	Room C · still · very close	Room C · still · very close (carried)	1	
+DM4_A2	DM r4 moving	0	60	Room A · moving · close	Room A · moving · close	1	
+DM4_A2	DM r4 still	60	120	Room A · still · close	Room A · still · close (carried)	1	
+DM4_C3	DM r4 moving	0	60	Room C · moving · far	Room C · moving · far	1	
+DM4_C3	DM r4 still	60	120	Room C · still · far	Room C · still · far (carried)	1	
+DM4_C2	DM r4 moving	0	60	Room C · moving · close	Room C · moving · close	1	
+DM4_C2	DM r4 still	60	120	Room C · still · close	Room C · still · close (carried)	1	
+DM4_A1	DM r4 moving	0	60	Room A · moving · very close	Room A · moving · very close	1	
+DM4_A1	DM r4 still	60	120	Room A · still · very close	Room A · still · very close (carried)	1	
+DM4_A3	DM r4 moving	0	60	Room A · moving · far	Room C · moving · far	0	room
+DM4_A3	DM r4 still	60	120	Room A · still · far	Room C · still · far (carried)	0	room
+DM_E2	Empty	60	120	empty	empty	1	
+DW_A_long	DW	0	60	Room A · moving	someone · still · room unknown	0	activity (called still)
+DW_A_long	DW	60	120	Room A · moving	someone · still · room unknown	0	activity (called still)
+DW_A_short	DW	0	60	Room A · moving	someone · still · room unknown	0	activity (called still)
+DW_A_short	DW	60	120	Room A · moving	someone · still · room unknown	0	activity (called still)
+DW_C_long	DW	0	60	Room C · moving	Room C · moving · far	1	
+DW_C_long	DW	60	120	Room C · moving	Room C · still · far (carried)	0	activity (called still)
+DW_C_short	DW	0	60	Room C · moving	someone · still · room unknown	0	activity (called still)
+DW_C_short	DW	60	120	Room C · moving	someone · still · room unknown	0	activity (called still)
+PM_sit	PM_sit	60	120	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_sit	PM_sit	120	180	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_sit	PM_sit	180	240	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_sit	PM_sit	240	300	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_sit	PM_sit	300	360	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_sit	PM_sit	360	420	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_lie	PM_lie	60	120	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_lie	PM_lie	120	180	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_lie	PM_lie	180	240	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_lie	PM_lie	240	300	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_lie	PM_lie	300	360	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_lie	PM_lie	360	420	Room B · present	someone · still · room unknown	0	room (none carried)
+PM_E	Empty	60	120	empty	empty	1	
+PM_E	Empty	120	180	empty	empty	1	
+PM_E	Empty	180	240	empty	empty	1	
+PM_E	Empty	240	300	empty	empty	1	

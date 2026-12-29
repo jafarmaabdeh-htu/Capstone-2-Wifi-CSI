@@ -1,0 +1,19 @@
+| Block | Mark | Home rate | Passes at the home rate | Clearly worse rate | Passes at the worse rate |
+|---|---|---|---|---|---|
+| C | walks called walking, at least 5 of 6 | 0.90 | 89 % | 0.70 | 42 % |
+| C | standing present, at least 5 of 6 | 0.93 | 94 % | 0.70 | 42 % |
+| C | standing called still, at least 4 of 6 | 0.80 | 90 % | 0.70 | 74 % |
+| C | Empty tests not present, 3 of 3 (J1b-z) | 0.98 | 93 % | 0.80 | 51 % |
+| C | Empty tests not present, 3 of 3 (V1) | 0.95 | 86 % | 0.80 | 51 % |
+| C | room, at least 5 of 6 walks (called walking and named right) | 0.80 | 65 % | 0.70 | 42 % |
+| F | walks called walking, at least 14 of 16 (amended) | 0.90 | 80 % | 0.70 | 10 % |
+| F |    the replaced mark, at least 15 of 16 (90 %) | 0.90 | 53 % | 0.70 | 3 % |
+| F | room, at least 9 of 12 walks (called walking and named right) | 0.80 | 78 % | 0.70 | 49 % |
+| F | both Empty tests not present (J1b-z) | 0.98 | 95 % | 0.80 | 64 % |
+| F | both Empty tests not present (V1) | 0.95 | 90 % | 0.80 | 64 % |
+| F | rule H, at least 12 of 16 and 2 of 4 in every place | 0.87 | 93 % | 0.70 | 42 % |
+
+checks of the amendment's numbers (exact binomial):
+  p = 0.900: at least 15 of 16 51.5 %; at least 14 of 16 78.9 %; at least 13 of 16 93.2 %
+  p = 0.902: at least 15 of 16 52.8 %; at least 14 of 16 80.0 %; at least 13 of 16 93.7 %
+  p = 0.70: at least 15 of 16 2.6 %; at least 14 of 16 9.9 %; at least 13 of 16 24.6 %

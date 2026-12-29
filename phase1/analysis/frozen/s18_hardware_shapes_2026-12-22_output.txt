@@ -1,0 +1,42 @@
+27 nobody-home recordings x links (2026-12-20_013941, 2026-12-20_020702, 2026-12-20_222340, 2026-12-21_223210)
+
+(a) the resting shapes after each link's mean shape is removed: the first axis carries 84 % of the variance between recordings (second 12 %)
+    the axis in the legacy field and in the HT field: correlation of the two halves' weights against subcarrier index +1.00; share of the axis's weight in legacy 47 %, HT 53 %
+    the axis at the band edges (|k| >= 20) against the middle: mean weight -0.022 against -0.003 (a tilt or roll-off if they differ in sign)
+    per recording, the score on that axis (dB-scale units), in time order:
+      2026-12-20_013941: orange #1@01:41 -30.81 | white #1@01:41 -23.98 | yellow #1@01:41 +11.70
+      2026-12-20_020702: orange #2@02:26 -28.69 | white #2@02:26 -7.14 | yellow #2@02:26 +8.03
+      2026-12-20_222340: orange #1@22:25 -4.57 #9@22:56 +9.64 #10@22:58 +9.43 #16@23:15 -2.59 | white #1@22:25 -13.43 #9@22:56 -43.83 #10@22:58 -43.13 #16@23:15 +22.94 | yellow #1@22:25 +13.29 #9@22:56 +9.17 #10@22:58 +8.93 #16@23:15 +39.76
+      2026-12-21_223210: orange #1@22:34 +18.15 #2@22:41 +19.53 #33@00:44 +9.92 | white #1@22:34 +51.06 #2@22:41 +71.03 #33@00:44 -13.52 | yellow #1@22:34 -23.53 #2@22:41 -28.90 #33@00:44 -38.45
+    orange: the tilt score against the recording's median RSSI, correlation -0.30 (RSSI -66 to -59 dBm); against the raw CSI scale -0.06 (9 recordings)
+    white: the tilt score against the recording's median RSSI, correlation +0.66 (RSSI -67 to -54 dBm); against the raw CSI scale -0.57 (9 recordings)
+    yellow: the tilt score against the recording's median RSSI, correlation -0.94 (RSSI -59 to -50 dBm); against the raw CSI scale -0.22 (9 recordings)
+    orange: SD of the score within a session 5.42, between the sessions' means 20.12
+    white: SD of the score within a session 31.71, between the sessions' means 23.77
+    yellow: SD of the score within a session 9.49, between the sessions' means 18.86
+
+(b) per packet, the deviation from its recording's mean shape: the first principal component, per field
+  legacy: the first component carries 37 % of the packet-to-packet deviation (median over 27 recordings x links); its weights against the resting level of each subcarrier (are the strongest subcarriers the ones that move?): correlation median +0.08; its per-packet value against the packet's raw scale (dB) of that field: correlation median -0.02 [-0.27, +0.06]; its shape against the family axis: |correlation| median 0.02
+      where it sits: |weight| against the resting level, correlation median -0.01; of its 10 largest weights, 30 % are among the 20 strongest subcarriers (by chance 39 %)
+      one pattern everywhere? |correlation| between the recordings' components median 0.95; share explained by a cubic across the band (smooth) median 0.00; lag-1 correlation of its per-packet value (0 = white in time) median -0.00
+      its shape against the family axis: |correlation| median 0.02
+  HT: the first component carries 48 % of the packet-to-packet deviation (median over 27 recordings x links); its weights against the resting level of each subcarrier (are the strongest subcarriers the ones that move?): correlation median +0.08; its per-packet value against the packet's raw scale (dB) of that field: correlation median -0.01 [-0.04, +0.10]; its shape against the family axis: |correlation| median 0.02
+      where it sits: |weight| against the resting level, correlation median -0.08; of its 10 largest weights, 20 % are among the 20 strongest subcarriers (by chance 36 %)
+      one pattern everywhere? |correlation| between the recordings' components median 0.99; share explained by a cubic across the band (smooth) median 0.00; lag-1 correlation of its per-packet value (0 = white in time) median -0.02
+      its shape against the family axis: |correlation| median 0.02
+  the legacy and HT components of the same packet move together? |correlation| per recording median 0.16 [0.01, 0.81]
+  the family axis across the band, legacy field (k = -26..26, 8 bins): +0.10 +0.09 +0.07 +0.03 -0.05 -0.11 -0.15 -0.14
+  the family axis across the band, HT field (k = -28..28, 8 bins): +0.10 +0.09 +0.08 +0.05 -0.02 -0.09 -0.14 -0.14
+  legacy: the packet component against the field's own training sequence (+-1 per subcarrier): correlation median +0.01 [+0.00, +0.21] (negative half -0.01, positive half +0.04); against an alternating +-1 pattern |r| 0.00
+      the median component, sign by subcarrier, k from low to high: +-+-+-+-++++---+-+-+--++--+-+---+-++---+-+--+--++--
+      the training sequence,                     k from low to high: ++--++-+-++++++--++-+-++++--++-+-+-----++--+-+-++++
+  HT: the packet component against the field's own training sequence (+-1 per subcarrier): correlation median +0.02 [+0.00, +0.16] (negative half -0.00, positive half +0.03); against an alternating +-1 pattern |r| 0.03
+      the median component, sign by subcarrier, k from low to high: ---+-+-+-+-----++-+-+-++--+++-+-+++-+--+++-+-++-++--++-+
+      the training sequence,                     k from low to high: ++++--++-+-++++++--++-+-+++++--++-+-+-----++--+-+-++++--
+  legacy packet component, sign-aligned median weight per subcarrier (k: weight x 100), the 20 largest: -25: +19, -24: -19, -23: +20, -22: -20, -21: +21, -17: -20, -12: +21, -11: -18, -10: +21, -9: -21, -8: +19, -4: -20, +3: +22, +4: -23, +10: -21, +14: +22, +15: -21, +16: +20, +17: -22, +23: -20
+      share of the squared weight on those 20: 87 %; on |k| <= 10: 40 %; on |k| >= 20: 27 %
+  HT packet component, sign-aligned median weight per subcarrier (k: weight x 100), the 20 largest: -25: -18, -23: -20, -22: +20, -21: -19, -17: +18, -12: -19, -10: -21, -9: +21, -8: -17, -4: +18, +3: -21, +4: +23, +10: +20, +14: -23, +15: +20, +16: -20, +17: +23, +23: +22, +26: -19, +27: +20
+      share of the squared weight on those 20: 83 %; on |k| <= 10: 37 %; on |k| >= 20: 32 %
+  legacy: one fixed pattern (from 2026-12-20_013941 #1 TX1) projected out of the other 26 recordings x links removes 31 % [4, 62] of the packet-to-packet difference power: the white floor 1.6 dB lower
+  HT: one fixed pattern (from 2026-12-20_013941 #1 TX1) projected out of the other 26 recordings x links removes 48 % [8, 73] of the packet-to-packet difference power: the white floor 2.9 dB lower
+  int8 clipping (|re| or |im| at 127 or more): share of values 0.000 % at most; the 99th percentile of the largest raw value per packet 49-77 (the limit is 127)

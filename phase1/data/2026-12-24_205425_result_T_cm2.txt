@@ -1,0 +1,7 @@
+PLAN T, PROPOSED READING (19a4f2b): CM2 beside the plain projection, raw lag-1 scale; 6 nobody-home chunks from 2 recordings
+  empty spread, orange / white / yellow: plain projection 0.0458 / 0.0102 / 0.0190; CM2 0.0434 / 0.0136 / 0.0103
+  PM PM_sit (sitting, Room B): plain: above every nobody-home chunk 3/3 own, 3/3 highest; AUC own 1.00 | CM2: above every nobody-home chunk 3/3 own, 3/3 highest; AUC own 1.00
+  PM PM_lie (lying, Room B): plain: above every nobody-home chunk 3/3 own, 3/3 highest; AUC own 1.00 | CM2: above every nobody-home chunk 3/3 own, 3/3 highest; AUC own 1.00
+
+  held-out false alarms (highest board): plain 2, CM2 1; sitting chunks above every nobody-home chunk (highest board): plain 3, CM2 3
+  THE LEAD HELD: (1) narrower on at least two boards True; (2) no sitting chunk lost True; (3) no more false alarms True

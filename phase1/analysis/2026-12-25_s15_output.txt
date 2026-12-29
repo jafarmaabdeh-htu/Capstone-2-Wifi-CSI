@@ -1,0 +1,21 @@
+S15. THE WHOLE CHAIN WITH TWO DISTANCE CLASSES (exploratory, POST HOC; plan 8feaf0c): S8a's flow; distance near / far (mark 3 far)
+
+##### PER-ROOM CUT, leaving one round out
+  L = 10 s: DM r1-3 108/144; DM r4 moving 30/36; DM r4 still 20/36; Empty 36/36
+    first stage failed: DM r1-3: room 18, distance 14, activity (called still) 4; DM r4 still: distance 5, room 5, presence (called empty) 4, activity (called moving) 2; DM r4 moving: room 6
+  L = 30 s: DM r1-3 40/48; DM r4 moving 10/12; DM r4 still 10/12; Empty 12/12
+    first stage failed: DM r1-3: room 4, distance 4; DM r4 moving: room 2; DM r4 still: room 2
+  L = 60 s: DM r1-3 21/24; DM r4 moving 5/6; DM r4 still 5/6; Empty 6/6
+    first stage failed: DM r1-3: room 2, distance 1; DM r4 moving: room 1; DM r4 still: room 1
+    the wrong one-minute answers: DM1_A3 (room: Room C · moving · far); DM1_C2 (distance: Room C · moving · far); DM2_B1 (room: Room C · moving · near); DM4_A3 (room: Room C · moving · far); DM4_A3/still (room: Room C · still · far)
+
+##### ONE HOUSE-WIDE CUT, leaving one round out
+  L = 10 s: DM r1-3 111/144; DM r4 moving 30/36; DM r4 still 20/36; Empty 36/36
+    first stage failed: DM r1-3: room 18, distance 11, activity (called still) 4; DM r4 still: distance 5, room 5, presence (called empty) 4, activity (called moving) 2; DM r4 moving: room 6
+  L = 30 s: DM r1-3 40/48; DM r4 moving 10/12; DM r4 still 10/12; Empty 12/12
+    first stage failed: DM r1-3: room 4, distance 4; DM r4 moving: room 2; DM r4 still: room 2
+  L = 60 s: DM r1-3 21/24; DM r4 moving 5/6; DM r4 still 5/6; Empty 6/6
+    first stage failed: DM r1-3: room 2, distance 1; DM r4 moving: room 1; DM r4 still: room 1
+    the wrong one-minute answers: DM1_A3 (room: Room C · moving · far); DM1_C2 (distance: Room C · moving · far); DM2_B1 (room: Room C · moving · near); DM4_A3 (room: Room C · moving · far); DM4_A3/still (room: Room C · still · far)
+
+  beside it: S8a's three-class full answer, 15/24 at 60 s (rounds 1-3), round 4 5/6 moving and 5/6 still

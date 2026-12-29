@@ -1,0 +1,15 @@
+DISTANCE CLASSES FROM ONE UNLABELLED SET-UP WALK (exploratory; plan e59ead9). Classes: very close < 1 m, close 1-2.5 m, far > 2.5 m; chance 0.33
+
+CSI-BENCH (R1's 803 walking samples; 48 home x device groups of 8 or more; set-up = an unlabelled half, both halves)
+  V1: three-class balanced accuracy, mean over groups 0.54 (median 0.52); groups above R1's 0.41: 0.77; pooled over all scored samples 0.56
+  V2: three-class balanced accuracy, mean over groups 0.36 (median 0.37); groups above R1's 0.41: 0.35; pooled over all scored samples 0.41
+  beside it, R1: no set-up 0.41, one known 1.5 m walk 0.57 (homes held out)
+
+OUR HOUSE, 21 December: set-up = the room's ordinary walks (2 s windows, distances unknown); scored = the nine circles at the marks (own board)
+  Room A (set-up: 2 walks, 110 windows; top +1.7 dB, quartiles -7.9/-0.7): A1 (very close) level +1.4 dB -> V1 very close, V2 very close; A2 (close) level +0.9 dB -> V1 very close, V2 very close; A3 (far) level -10.1 dB -> V1 far, V2 close
+  Room B (set-up: 2 walks, 110 windows; top +1.7 dB, quartiles -4.0/-0.2): B1 (very close) level -3.1 dB -> V1 far, V2 very close; B2 (close) level -1.8 dB -> V1 close, V2 very close; B3 (far) level -5.6 dB -> V1 far, V2 close
+  Room C (set-up: 2 walks, 110 windows; top +1.8 dB, quartiles -8.7/-2.7): C1 (very close) level -0.9 dB -> V1 very close, V2 very close; C2 (close) level -4.9 dB -> V1 close, V2 close; C3 (far) level -8.0 dB -> V1 far, V2 close
+  V1: the nine steps, balanced 0.78 (right 7 of 9); every 2 s window, balanced 0.68 (225 windows)
+  V2: the nine steps, balanced 0.44 (right 4 of 9); every 2 s window, balanced 0.42 (225 windows)
+
+WORTH PROPOSING (beats R1's no-set-up 0.41 by 0.08 on CSI-Bench, and our house not below chance): see the lines above; CSI-Bench part met (V1 0.54, V2 0.36)

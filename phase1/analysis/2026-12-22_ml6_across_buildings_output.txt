@@ -1,0 +1,47 @@
+ML-6 B (exploratory; plan 71bfa18): models across buildings
+  ours: 83 windows (16 baseline windows, never scored); empty 24, lying 6, sitting 6, standing 24, walking 23
+  3DO: 266 windows (30 baseline windows, never scored); empty 90, lying 75, sitting 50, walking 51
+  Wallhack: 120 windows (20 baseline windows, never scored); empty 40, walking 80
+
+=== walking against empty
+  ours: scored 31 (person 23, empty 8); fixed rule (fast > 0.05) 0.93; V1 labelled 0.93
+  3DO: scored 111 (person 51, empty 60); fixed rule (fast > 0.05) 1.00; V1 labelled 1.00
+  Wallhack: scored 100 (person 80, empty 20); fixed rule (fast > 0.05) 0.97; V1 labelled 1.00
+  -- features raw
+     logistic           ours 0.80 (AUC 0.94; inside 0.98, gap +0.17; from 3DO 0.96, Wallhack 0.41) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 1.00, Wallhack 0.65) | Wallhack 0.57 (AUC 0.74; inside 1.00, gap +0.43; from ours 0.53, 3DO 0.65)
+     gradient boosting  ours 0.91 (AUC 0.91; inside 0.29, gap -0.62; from 3DO 0.70, Wallhack 0.76) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 1.00, Wallhack 1.00) | Wallhack 0.65 (AUC 1.00; inside 1.00, gap +0.35; from ours 0.50, 3DO 0.96)
+     SVM (RBF)          ours 0.85 (AUC 0.99; inside 0.98, gap +0.13; from 3DO 0.93, Wallhack 0.89) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 0.91, Wallhack 1.00) | Wallhack 0.60 (AUC 0.97; inside 1.00, gap +0.40; from ours 0.53, 3DO 0.75)
+     network (32)       ours 0.83 (AUC 1.00; inside 0.98, gap +0.15; from 3DO 1.00, Wallhack 0.68) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 1.00, Wallhack 0.95) | Wallhack 0.65 (AUC 0.79; inside 1.00, gap +0.35; from ours 0.53, 3DO 0.65)
+  -- features per building
+     logistic           ours 0.93 (AUC 0.99; inside 0.98, gap +0.04; from 3DO 0.96, Wallhack 0.43) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 1.00, Wallhack 0.62) | Wallhack 0.57 (AUC 0.59; inside 1.00, gap +0.43; from ours 0.48, 3DO 0.64)
+     gradient boosting  ours 0.94 (AUC 0.94; inside 0.29, gap -0.64; from 3DO 0.83, Wallhack 0.75) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 1.00, Wallhack 0.89) | Wallhack 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 0.64, 3DO 0.88)
+     SVM (RBF)          ours 0.87 (AUC 1.00; inside 0.98, gap +0.11; from 3DO 0.93, Wallhack 0.43) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 0.99, Wallhack 0.59) | Wallhack 0.59 (AUC 0.68; inside 1.00, gap +0.41; from ours 0.49, 3DO 0.75)
+     network (32)       ours 0.85 (AUC 1.00; inside 0.98, gap +0.13; from 3DO 0.96, Wallhack 0.39) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 0.99, Wallhack 0.65) | Wallhack 0.57 (AUC 0.63; inside 1.00, gap +0.43; from ours 0.47, 3DO 0.61)
+  -- features baseline-relative
+     logistic           ours 0.91 (AUC 0.93; inside 0.98, gap +0.07; from 3DO 0.85, Wallhack 0.83) | 3DO 0.99 (AUC 1.00; inside 1.00, gap +0.01; from ours 0.97, Wallhack 0.96) | Wallhack 0.50 (AUC 0.93; inside 1.00, gap +0.50; from ours 0.50, 3DO 0.50)
+     gradient boosting  ours 0.93 (AUC 0.93; inside 0.29, gap -0.64; from 3DO 0.80, Wallhack 0.91) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 1.00, Wallhack 1.00) | Wallhack 0.97 (AUC 0.98; inside 1.00, gap +0.03; from ours 0.50, 3DO 0.96)
+     SVM (RBF)          ours 0.87 (AUC 1.00; inside 0.98, gap +0.11; from 3DO 0.80, Wallhack 0.50) | 3DO 0.95 (AUC 1.00; inside 1.00, gap +0.05; from ours 0.96, Wallhack 0.49) | Wallhack 0.50 (AUC 1.00; inside 1.00, gap +0.50; from ours 0.79, 3DO 0.50)
+     network (32)       ours 0.96 (AUC 1.00; inside 0.98, gap +0.02; from 3DO 0.96, Wallhack 0.93) | 3DO 0.94 (AUC 1.00; inside 1.00, gap +0.06; from ours 0.99, Wallhack 0.94) | Wallhack 0.50 (AUC 0.78; inside 1.00, gap +0.50; from ours 0.50, 3DO 0.50)
+
+=== person against empty
+  ours: scored 67 (person 59, empty 8); fixed rule (fast > 0.05) 0.69; V1 labelled 0.89
+  3DO: scored 236 (person 176, empty 60); fixed rule (fast > 0.05) 0.99; V1 labelled 1.00
+  Wallhack: scored 100 (person 80, empty 20); fixed rule (fast > 0.05) 0.97; V1 labelled 1.00
+  -- features raw
+     logistic           ours 0.76 (AUC 0.77; inside 0.89, gap +0.12; from 3DO 0.87, Wallhack 0.30) | 3DO 0.80 (AUC 0.90; inside 1.00, gap +0.20; from ours 0.90, Wallhack 0.49) | Wallhack 0.55 (AUC 0.76; inside 1.00, gap +0.45; from ours 0.50, 3DO 0.57)
+     gradient boosting  ours 0.70 (AUC 0.68; inside 0.82, gap +0.12; from 3DO 0.74, Wallhack 0.60) | 3DO 0.83 (AUC 0.99; inside 1.00, gap +0.17; from ours 0.87, Wallhack 0.77) | Wallhack 0.50 (AUC 0.81; inside 1.00, gap +0.50; from ours 0.50, 3DO 0.93)
+     SVM (RBF)          ours 0.75 (AUC 0.83; inside 0.94, gap +0.19; from 3DO 0.87, Wallhack 0.67) | 3DO 0.88 (AUC 0.96; inside 1.00, gap +0.12; from ours 0.94, Wallhack 0.84) | Wallhack 0.53 (AUC 0.56; inside 1.00, gap +0.47; from ours 0.50, 3DO 0.55)
+     network (32)       ours 0.75 (AUC 0.81; inside 0.88, gap +0.12; from 3DO 0.87, Wallhack 0.56) | 3DO 0.78 (AUC 0.90; inside 1.00, gap +0.22; from ours 0.88, Wallhack 0.75) | Wallhack 0.55 (AUC 0.76; inside 1.00, gap +0.45; from ours 0.50, 3DO 0.57)
+  -- features per building
+     logistic           ours 0.88 (AUC 0.83; inside 0.89, gap +0.01; from 3DO 0.89, Wallhack 0.37) | 3DO 0.99 (AUC 1.00; inside 1.00, gap +0.01; from ours 0.94, Wallhack 0.51) | Wallhack 0.68 (AUC 0.87; inside 1.00, gap +0.32; from ours 0.53, 3DO 0.72)
+     gradient boosting  ours 0.62 (AUC 0.94; inside 0.82, gap +0.21; from 3DO 0.56, Wallhack 0.56) | 3DO 1.00 (AUC 1.00; inside 1.00, gap +0.00; from ours 0.94, Wallhack 0.93) | Wallhack 0.69 (AUC 0.82; inside 1.00, gap +0.31; from ours 0.47, 3DO 1.00)
+     SVM (RBF)          ours 0.88 (AUC 0.86; inside 0.94, gap +0.06; from 3DO 0.90, Wallhack 0.33) | 3DO 0.95 (AUC 1.00; inside 1.00, gap +0.05; from ours 0.93, Wallhack 0.55) | Wallhack 0.56 (AUC 0.64; inside 1.00, gap +0.44; from ours 0.41, 3DO 0.64)
+     network (32)       ours 0.87 (AUC 0.82; inside 0.88, gap +0.01; from 3DO 0.87, Wallhack 0.33) | 3DO 0.96 (AUC 1.00; inside 1.00, gap +0.04; from ours 0.88, Wallhack 0.50) | Wallhack 0.64 (AUC 0.62; inside 1.00, gap +0.36; from ours 0.40, 3DO 0.64)
+  -- features baseline-relative
+     logistic           ours 0.75 (AUC 0.80; inside 0.89, gap +0.13; from 3DO 0.81, Wallhack 0.73) | 3DO 0.95 (AUC 1.00; inside 1.00, gap +0.05; from ours 0.91, Wallhack 0.91) | Wallhack 0.67 (AUC 1.00; inside 1.00, gap +0.33; from ours 0.50, 3DO 0.50)
+     gradient boosting  ours 0.72 (AUC 0.88; inside 0.82, gap +0.10; from 3DO 0.76, Wallhack 0.66) | 3DO 0.92 (AUC 1.00; inside 1.00, gap +0.08; from ours 0.91, Wallhack 0.78) | Wallhack 0.45 (AUC 0.55; inside 1.00, gap +0.55; from ours 0.87, 3DO 0.95)
+     SVM (RBF)          ours 0.82 (AUC 0.93; inside 0.94, gap +0.12; from 3DO 0.87, Wallhack 0.50) | 3DO 0.95 (AUC 0.98; inside 1.00, gap +0.05; from ours 0.94, Wallhack 0.49) | Wallhack 0.80 (AUC 1.00; inside 1.00, gap +0.20; from ours 0.80, 3DO 0.81)
+     network (32)       ours 0.75 (AUC 0.81; inside 0.88, gap +0.12; from 3DO 0.75, Wallhack 0.83) | 3DO 0.94 (AUC 1.00; inside 1.00, gap +0.06; from ours 0.92, Wallhack 0.92) | Wallhack 0.63 (AUC 1.00; inside 1.00, gap +0.37; from ours 0.50, 3DO 0.50)
+
+  mean leave-one-building-out balanced accuracy over the four families, both tasks and three buildings: raw 0.760, per building 0.835, baseline-relative 0.808 -> works best: per building
+  mean gap (inside minus leave-one-out): raw +0.188, per building +0.113, baseline-relative +0.140

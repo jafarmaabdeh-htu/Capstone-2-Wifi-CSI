@@ -1,0 +1,88 @@
+S2, 3DO with our frozen rules (exploratory; plan 9585ec5)
+
+recordings 51; packets 1,797,318; packets with an empty field dropped 0; timestamps repaired 1
+windows: 50 s 203 (walking 51, sitting 49, lying 13, nobody 90); 120 s chunks 59 (lying 23, nobody 36); sitting bouts under 60 s left out: 11 (d1/s1 58 s, d1/s2 52 s, d1/s3 43 s, d1/s4 48 s, d1/s5 60 s, d1/s5 58 s, d1/s5 54 s, d2/s1 53 s, d3/s1 56 s, d3/s1 55 s, d3/s4 59 s)
+loss in scored windows: median 1.0 %, largest 4.3 %
+
+V1 thresholds from b1 (50 s windows every 5 s from 60 s): d1 fast +0.0687, slow +0.0148 (98 windows); d2 fast +0.0580, slow +0.0069 (100 windows); d3 fast +0.0595, slow +0.0010 (99 windows)
+
+== Walking (the activity rule, 50 s windows from 10 s)
+  d1: called walking with J1b-z 13 of 13 (100 %, 95 % interval 75-100 %); present 13 of 13 (100 %, 95 % interval 75-100 %); with V1 (same day's b1) 13 of 13 (100 %, 95 % interval 75-100 %); with V1 (day 1's b1) 13 of 13 (100 %, 95 % interval 75-100 %); fast statistic median +0.791, lowest +0.603
+  d2: called walking with J1b-z 14 of 14 (100 %, 95 % interval 77-100 %); present 14 of 14 (100 %, 95 % interval 77-100 %); with V1 (same day's b1) 14 of 14 (100 %, 95 % interval 77-100 %); with V1 (day 1's b1) 14 of 14 (100 %, 95 % interval 77-100 %); fast statistic median +0.827, lowest +0.714
+  d3: called walking with J1b-z 24 of 24 (100 %, 95 % interval 86-100 %); present 24 of 24 (100 %, 95 % interval 86-100 %); with V1 (same day's b1) 24 of 24 (100 %, 95 % interval 86-100 %); with V1 (day 1's b1) 24 of 24 (100 %, 95 % interval 86-100 %); fast statistic median +0.834, lowest +0.767
+  all: called walking with J1b-z 51 of 51 (100 %, 95 % interval 93-100 %); present 51 of 51 (100 %, 95 % interval 93-100 %); with V1 (same day's b1) 51 of 51 (100 %, 95 % interval 93-100 %); with V1 (day 1's b1) 51 of 51 (100 %, 95 % interval 93-100 %); fast statistic median +0.823, lowest +0.603
+  PLAN: carries over if at least five sixths are called walking, pooled: 51 of 51 -> CARRIES OVER
+
+== False alarms in the nobody recordings
+  d1: J1b-z plain fires in 7 of 30 (23 %, 95 % interval 10-42 %) of the 50 s windows (16.8 an hour); projection's J1b-z in 5 of 12 (42 %, 95 % interval 15-72 %) of the 120 s chunks; V1 (same day's b1) on b2, b3 0 of 20 (0 %, 95 % interval 0-17 %); V1 (day 1's b1) on every nobody window but day 1's b1 0 of 20 (0 %, 95 % interval 0-17 %)
+  d2: J1b-z plain fires in 3 of 30 (10 %, 95 % interval 2-27 %) of the 50 s windows (7.2 an hour); projection's J1b-z in 0 of 12 (0 %, 95 % interval 0-26 %) of the 120 s chunks; V1 (same day's b1) on b2, b3 0 of 20 (0 %, 95 % interval 0-17 %); V1 (day 1's b1) on every nobody window but day 1's b1 0 of 30 (0 %, 95 % interval 0-12 %)
+  d3: J1b-z plain fires in 10 of 30 (33 %, 95 % interval 17-53 %) of the 50 s windows (24.0 an hour); projection's J1b-z in 3 of 12 (25 %, 95 % interval 5-57 %) of the 120 s chunks; V1 (same day's b1) on b2, b3 0 of 20 (0 %, 95 % interval 0-17 %); V1 (day 1's b1) on every nobody window but day 1's b1 1 of 30 (3 %, 95 % interval 0-17 %)
+  all: J1b-z plain fires in 20 of 90 (22 %, 95 % interval 14-32 %) of the 50 s windows (16.0 an hour); projection's J1b-z in 8 of 36 (22 %, 95 % interval 10-39 %) of the 120 s chunks; V1 (same day's b1) on b2, b3 0 of 60 (0 %, 95 % interval 0-6 %); V1 (day 1's b1) on every nobody window but day 1's b1 1 of 80 (1 %, 95 % interval 0-7 %)
+  PLAN: carries over if at most 5 % of the 50 s windows fire, pooled: 20 of 90 -> DOES NOT CARRY OVER
+  every alarm: d1/b1 short 210-260 s (z fast 9.1, slow 3.7, projection 4.9); d1/b1 short 260-310 s (z fast 5.8, slow -0.7, projection 0.6); d1/b2 short 60-110 s (z fast 6.0, slow -1.4, projection 0.6); d1/b3 short 110-160 s (z fast 8.1, slow 0.4, projection 2.6); d1/b3 short 160-210 s (z fast 8.6, slow -0.7, projection 1.9); d1/b3 short 210-260 s (z fast 8.7, slow 2.3, projection 5.8); d1/b3 short 260-310 s (z fast 7.6, slow 1.4, projection 4.4); d2/b1 short 160-210 s (z fast 6.4, slow 0.8, projection -0.1); d2/b1 short 360-410 s (z fast 9.3, slow -0.6, projection 0.8); d2/b1 short 410-460 s (z fast 7.2, slow -0.2, projection -0.3); d3/b1 short 110-160 s (z fast 7.3, slow 3.1, projection 4.8); d3/b1 short 460-510 s (z fast 9.2, slow -0.6, projection 0.8); d3/b1 short 510-560 s (z fast 3.7, slow 9.8, projection 16.6); d3/b2 short 260-310 s (z fast 10.6, slow -2.6, projection 0.6); d3/b2 short 310-360 s (z fast 12.4, slow -1.0, projection -0.1); d3/b2 short 360-410 s (z fast 11.4, slow 1.0, projection 2.7); d3/b2 short 410-460 s (z fast 10.4, slow 0.3, projection 1.4); d3/b2 short 460-510 s (z fast 11.7, slow 2.8, projection 0.6); d3/b2 short 510-560 s (z fast 8.4, slow 0.6, projection 1.9); d3/b3 short 60-110 s (z fast 5.8, slow 0.6, projection 1.9); d1/b1 chunk 60-180 s (z fast -6.1, slow 3.7, projection 10.2); d1/b1 chunk 180-300 s (z fast 7.3, slow 2.9, projection 7.3); d1/b3 chunk 180-300 s (z fast 13.3, slow 1.6, projection 7.3); d1/b3 chunk 300-420 s (z fast -6.7, slow 2.0, projection 7.9); d1/b3 chunk 420-540 s (z fast -7.2, slow 1.1, projection 7.2); d3/b2 chunk 60-180 s (z fast -19.1, slow 1.7, projection 6.0); d3/b3 chunk 300-420 s (z fast -17.3, slow 2.1, projection 7.6); d3/b3 chunk 420-540 s (z fast -19.9, slow 2.3, projection 5.2)
+
+== Sitting against nobody (50 s windows)
+  projection (primary), d1: AUC 1.000, p 0.0179 (56 labellings; 13 sitting against 30 nobody windows): PASS
+  projection (primary), d2: AUC 1.000, p 0.0179 (56 labellings; 19 sitting against 30 nobody windows): PASS
+  projection (primary), d3: AUC 0.973, p 0.0179 (56 labellings; 17 sitting against 30 nobody windows): PASS
+  projection (primary), all: AUC 0.991, p 0.0001 (10,000 random labellings; 49 sitting against 90 nobody windows): PASS
+  plain slow statistic, d1: AUC 1.000, p 0.0179 (56 labellings; 13 sitting against 30 nobody windows): PASS
+  plain slow statistic, d2: AUC 1.000, p 0.0179 (56 labellings; 19 sitting against 30 nobody windows): PASS
+  plain slow statistic, d3: AUC 1.000, p 0.0179 (56 labellings; 17 sitting against 30 nobody windows): PASS
+  plain slow statistic, all: AUC 1.000, p 0.0001 (10,000 random labellings; 49 sitting against 90 nobody windows): PASS
+  cold start, d1: projection's J1b-z 13 of 13 (100 %, 95 % interval 75-100 %); plain J1b-z 13 of 13 (100 %, 95 % interval 75-100 %); the activity rule: still 0, walking 13, not present 0; V1 (same day) present 13 of 13 (100 %, 95 % interval 75-100 %)
+  cold start, d2: projection's J1b-z 19 of 19 (100 %, 95 % interval 82-100 %); plain J1b-z 19 of 19 (100 %, 95 % interval 82-100 %); the activity rule: still 0, walking 19, not present 0; V1 (same day) present 19 of 19 (100 %, 95 % interval 82-100 %)
+  cold start, d3: projection's J1b-z 17 of 17 (100 %, 95 % interval 80-100 %); plain J1b-z 17 of 17 (100 %, 95 % interval 80-100 %); the activity rule: still 0, walking 17, not present 0; V1 (same day) present 17 of 17 (100 %, 95 % interval 80-100 %)
+  cold start, all: projection's J1b-z 49 of 49 (100 %, 95 % interval 93-100 %); plain J1b-z 49 of 49 (100 %, 95 % interval 93-100 %); the activity rule: still 0, walking 49, not present 0; V1 (same day) present 49 of 49 (100 %, 95 % interval 93-100 %)
+  PLAN: carries over if the pooled projection passes: AUC 0.991, p 0.0001 -> CARRIES OVER
+  medians, projection: sitting +0.6722, nobody +0.0130
+
+== Lying against nobody (120 s chunks)
+  projection (primary), d1: AUC 1.000, p 0.0179 (56 labellings; 10 lying against 12 nobody windows): PASS
+  projection (primary), d2: AUC 1.000, p 0.0179 (56 labellings; 10 lying against 12 nobody windows): PASS
+  projection (primary), d3: AUC 1.000, p 0.0500 (20 labellings, smallest possible p not below 0.05; 3 lying against 12 nobody windows): NOT TESTABLE
+  projection (primary), all: AUC 1.000, p 0.0001 (10,000 random labellings; 23 lying against 36 nobody windows): PASS
+  plain slow statistic, d1: AUC 1.000, p 0.0179 (56 labellings; 10 lying against 12 nobody windows): PASS
+  plain slow statistic, d2: AUC 1.000, p 0.0179 (56 labellings; 10 lying against 12 nobody windows): PASS
+  plain slow statistic, d3: AUC 1.000, p 0.0500 (20 labellings, smallest possible p not below 0.05; 3 lying against 12 nobody windows): NOT TESTABLE
+  plain slow statistic, all: AUC 1.000, p 0.0001 (10,000 random labellings; 23 lying against 36 nobody windows): PASS
+  cold start, d1: projection's J1b-z 10 of 10 (100 %, 95 % interval 69-100 %); plain J1b-z 10 of 10 (100 %, 95 % interval 69-100 %); the activity rule: still 0, walking 10, not present 0
+  cold start, d2: projection's J1b-z 10 of 10 (100 %, 95 % interval 69-100 %); plain J1b-z 10 of 10 (100 %, 95 % interval 69-100 %); the activity rule: still 1, walking 9, not present 0
+  cold start, d3: projection's J1b-z 3 of 3 (100 %, 95 % interval 29-100 %); plain J1b-z 3 of 3 (100 %, 95 % interval 29-100 %); the activity rule: still 0, walking 3, not present 0
+  cold start, all: projection's J1b-z 23 of 23 (100 %, 95 % interval 85-100 %); plain J1b-z 23 of 23 (100 %, 95 % interval 85-100 %); the activity rule: still 1, walking 22, not present 0
+  PLAN: our finding (lying not seen) carries over if the AUC is below 0.80: 1.000 -> DOES NOT CARRY OVER (seen there)
+  medians, projection: lying +0.5656, nobody +0.0148
+
+== Lying against nobody (50 s windows, secondary)
+  projection (primary), d1: AUC 1.000, p 0.0179 (56 labellings; 5 lying against 30 nobody windows): PASS
+  projection (primary), d2: AUC 1.000, p 0.0179 (56 labellings; 5 lying against 30 nobody windows): PASS
+  projection (primary), d3: AUC 0.967, p 0.0500 (20 labellings, smallest possible p not below 0.05; 3 lying against 30 nobody windows): NOT TESTABLE
+  projection (primary), all: AUC 0.989, p 0.0001 (10,000 random labellings; 13 lying against 90 nobody windows): PASS
+  plain slow statistic, d1: AUC 1.000, p 0.0179 (56 labellings; 5 lying against 30 nobody windows): PASS
+  plain slow statistic, d2: AUC 1.000, p 0.0179 (56 labellings; 5 lying against 30 nobody windows): PASS
+  plain slow statistic, d3: AUC 1.000, p 0.0500 (20 labellings, smallest possible p not below 0.05; 3 lying against 30 nobody windows): NOT TESTABLE
+  plain slow statistic, all: AUC 1.000, p 0.0001 (10,000 random labellings; 13 lying against 90 nobody windows): PASS
+  cold start, d1: projection's J1b-z 5 of 5 (100 %, 95 % interval 48-100 %); plain J1b-z 5 of 5 (100 %, 95 % interval 48-100 %); the activity rule: still 0, walking 5, not present 0; V1 (same day) present 5 of 5 (100 %, 95 % interval 48-100 %)
+  cold start, d2: projection's J1b-z 5 of 5 (100 %, 95 % interval 48-100 %); plain J1b-z 5 of 5 (100 %, 95 % interval 48-100 %); the activity rule: still 1, walking 4, not present 0; V1 (same day) present 5 of 5 (100 %, 95 % interval 48-100 %)
+  cold start, d3: projection's J1b-z 3 of 3 (100 %, 95 % interval 29-100 %); plain J1b-z 3 of 3 (100 %, 95 % interval 29-100 %); the activity rule: still 0, walking 3, not present 0; V1 (same day) present 3 of 3 (100 %, 95 % interval 29-100 %)
+  cold start, all: projection's J1b-z 13 of 13 (100 %, 95 % interval 75-100 %); plain J1b-z 13 of 13 (100 %, 95 % interval 75-100 %); the activity rule: still 1, walking 12, not present 0; V1 (same day) present 13 of 13 (100 %, 95 % interval 75-100 %)
+  medians, projection: lying +0.5979, nobody +0.0130
+
+== Distance (exploratory, under assumption A1: the link along x at y = 0; |y| = distance from the link line)
+  d1/w1: Spearman of the 2 s lag-1 value with |y| -0.72, with x -0.14 (391 windows; median |y| 0.48 m)
+  d1/w2: Spearman of the 2 s lag-1 value with |y| -0.63, with x -0.28 (281 windows; median |y| 0.41 m)
+  d1/w3: Spearman of the 2 s lag-1 value with |y| -0.71, with x -0.14 (307 windows; median |y| 0.44 m)
+  d1/w4: Spearman of the 2 s lag-1 value with |y| +0.17, with x +0.01 (275 windows; median |y| 0.49 m)
+  d1/w5: Spearman of the 2 s lag-1 value with |y| +0.09, with x +0.10 (293 windows; median |y| 0.44 m)
+  d2/w1: Spearman of the 2 s lag-1 value with |y| -0.56, with x -0.07 (273 windows; median |y| 0.38 m)
+  d2/w2: Spearman of the 2 s lag-1 value with |y| -0.67, with x -0.10 (357 windows; median |y| 0.41 m)
+  d2/w3: Spearman of the 2 s lag-1 value with |y| -0.38, with x -0.09 (413 windows; median |y| 0.44 m)
+  d2/w4: Spearman of the 2 s lag-1 value with |y| -0.59, with x -0.15 (343 windows; median |y| 0.39 m)
+  d2/w5: Spearman of the 2 s lag-1 value with |y| -0.59, with x -0.27 (235 windows; median |y| 0.46 m)
+  d3/w1: Spearman of the 2 s lag-1 value with |y| -0.63, with x -0.02 (616 windows; median |y| 0.52 m)
+  d3/w2: Spearman of the 2 s lag-1 value with |y| -0.46, with x -0.07 (602 windows; median |y| 0.46 m)
+  d3/w4: Spearman of the 2 s lag-1 value with |y| -0.29, with x +0.02 (602 windows; median |y| 0.54 m)
+  d3/w5: Spearman of the 2 s lag-1 value with |y| -0.32, with x -0.00 (623 windows; median |y| 0.50 m)
+  negative with |y| in 12 of 14 recordings (median -0.57); with x: median -0.08
+  PLAN (under A1): carries over if at least 11 of the 14 recordings correlate negatively: CARRIES OVER
+exit 0

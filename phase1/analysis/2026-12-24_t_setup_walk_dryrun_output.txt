@@ -1,0 +1,9 @@
+DRY RUN on 21 December's recordings (stand-ins: a room walk as DW's long walk, the circles as round 1). Not a result.
+
+PLAN T, PROPOSED READING (f45bff3): distance classes from DW's long walk. Cuts: very close above the walk's 84.4th percentile, far below its 37.5th (moving sub-windows above 0.05). Descriptive.
+  Room A (DW_A_long: 226 moving sub-windows of 235; cuts 0.518 / 0.319): DM1_A1 0.578 -> very close; DM1_A2 0.535 -> very close (close); DM1_A3 0.069 -> far
+  Room C (DW_C_long: 222 moving sub-windows of 234; cuts 0.338 / 0.114): DM1_C1 0.471 -> very close; DM1_C2 0.238 -> close; DM1_C3 0.144 -> close (far)
+
+  rounds 1-3: balanced 0.67 (4 of 6 right)
+
+DRY RUN: stand-ins, not a result.

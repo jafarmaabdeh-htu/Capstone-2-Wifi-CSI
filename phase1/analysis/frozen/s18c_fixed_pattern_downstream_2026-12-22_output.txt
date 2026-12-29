@@ -1,0 +1,21 @@
+2026-12-21, before and after projecting out the receiver's fixed pattern (estimated on 20 December only)
+
+| Measure | Before | After |
+|---|---|---|
+| fast statistic, best of 3, median [range]: nobody (15 windows) | -0.0127 [-0.0195, -0.0039] | -0.0097 [-0.0136, +0.0004] |
+| fast statistic, best of 3, median [range]: standing (6 windows) | -0.0047 [-0.0107, +0.0018] | +0.0005 [-0.0043, +0.0174] |
+| fast statistic, best of 3, median [range]: walking (8 windows) | +0.3516 [+0.1422, +0.7503] | +0.4678 [+0.2091, +0.7781] |
+| walking called walking / standing called still, the registered cut 0.05 | 8 of 8 / 6 of 6 | 8 of 8 / 6 of 6 |
+| the best cut on these windows (balanced accuracy) | +0.1422 (100 %) | +0.2091 (100 %) |
+| walking against standing, AUC | 1.000 | 1.000 |
+| a standing person noticed within 2 s (fast or slow above the nobody-home 99th percentile; false alarm per window) | 0 of 18 (0.6 %) | 0 of 18 (0.6 %) |
+| a standing person noticed within 6 s (fast or slow above the nobody-home 99th percentile; false alarm per window) | 18 of 18 (3.0 %) | 17 of 18 (3.0 %) |
+| a standing person noticed within 10 s (fast or slow above the nobody-home 99th percentile; false alarm per window) | 18 of 18 (2.5 %) | 18 of 18 (2.5 %) |
+| a standing person noticed within 20 s (fast or slow above the nobody-home 99th percentile; false alarm per window) | 18 of 18 (5.1 %) | 18 of 18 (5.1 %) |
+| a standing person noticed within 30 s (fast or slow above the nobody-home 99th percentile; false alarm per window) | 18 of 18 (7.4 %) | 18 of 18 (7.4 %) |
+| natural sitting 30-100 s, plain slow: values; AUC against 70 s nobody-home chunks | +0.023, +0.010, +0.028, +0.020, -0.020, -0.015; AUC 0.833 | +0.012, +0.062, +0.099, +0.020, -0.009, -0.022; AUC 0.870 |
+| natural sitting 30-100 s, projection: values; AUC against 70 s nobody-home chunks | +0.193, +0.360, +0.345, +0.167, +0.098, +0.082; AUC 1.000 | +0.195, +0.362, +0.348, +0.169, +0.104, +0.083; AUC 1.000 |
+
+pilots (legacy): |weight| at k = -21, -7, +7, +21: -21 2.0x the median, -7 0.1x the median, +7 0.0x the median, +21 0.2x the median; pilots among the 20 largest weights: 1 of 4 (by chance 1.6); the 20 largest: [-25, -24, -23, -22, -21, -17, -12, -11, -10, -9, -8, -4, 3, 4, 10, 14, 15, 16, 17, 23]
+
+pilots (HT): |weight| at k = -21, -7, +7, +21: -21 2.0x the median, -7 0.2x the median, +7 0.0x the median, +21 0.1x the median; pilots among the 20 largest weights: 1 of 4 (by chance 1.4); the 20 largest: [-25, -23, -22, -21, -17, -12, -10, -9, -8, -4, 3, 4, 10, 14, 15, 16, 17, 23, 26, 27]

@@ -1,0 +1,14 @@
+# tools/check_stream.py on the pink RX, firmware 0.1.0 with the console at 921600 baud.
+# Unreadable: macOS's built-in CH340 driver garbles 921600 (D-009). Exact output:
+
+No protocol lines. Wrong port, board not flashed, or baud mismatch? 35 other lines, e.g.:
+    �� � ��� �   � ����� ��     �         �  �    �      �    �   �  �  � ��  � ��  �   �� � �� �    ��     �  ��� ������� �
+    ���	���G��$���U������������8����������������������#Q��V	���W������'��������6����,��������������������2�2��F	���U���
+    ���+���U��W���������i�����#Q���	���M��O�����SA��Ky������������W��������,#	���U��G��jA�:SA�I�K�����Lsi����A
+    ���+	���U��G��u*���������m�-i2�"���#	���^�M��K��:���A�9G������#Q��$��)���U��W��(A����N�u����e����A
+    ��,��9���E��O�����V�y��������	:�2�����[��U��G�����8���{]�Z��7��8[A�+A������3����y�A
+
+== Checks ==
+  FAIL  board sends INFO/STAT/CSI/TXSTAT lines
+
+RESULT: FAIL

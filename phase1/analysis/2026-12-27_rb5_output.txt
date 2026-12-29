@@ -1,0 +1,67 @@
+RB-5, after the test (plan d2db6da).
+
+per trial (r unclamped, breathing share, movement share): [{"trial":1,"truth":"walking","mark":2,"r":0.4643,"breath_share":0.504,"move_share":1.0},{"trial":2,"truth":"standing","mark":2,"r":0.8661,"breath_share":0.879,"move_share":0.118},{"trial":3,"truth":"empty","mark":null,"r":-0.0474,"breath_share":0.219,"move_share":0.0},{"trial":4,"truth":"lying","mark":null,"r":0.0807,"breath_share":0.289,"move_share":0.0},{"trial":5,"truth":"walking","mark":3,"r":0.4262,"breath_share":0.482,"move_share":0.728},{"trial":6,"truth":"sitting","mark":null,"r":0.7176,"breath_share":0.668,"move_share":0.0},{"trial":7,"truth":"walking","mark":1,"r":0.5221,"breath_share":0.383,"move_share":1.0},{"trial":8,"truth":"sitting","mark":null,"r":0.6425,"breath_share":0.698,"move_share":0.0},{"trial":9,"truth":"walking","mark":3,"r":0.405,"breath_share":0.458,"move_share":0.838},{"trial":10,"truth":"lying","mark":null,"r":0.0366,"breath_share":0.28,"move_share":0.0},{"trial":11,"truth":"walking","mark":1,"r":0.4599,"breath_share":0.546,"move_share":1.0},{"trial":12,"truth":"standing","mark":2,"r":0.8932,"breath_share":0.675,"move_share":0.088},{"trial":13,"truth":"walking","mark":2,"r":0.5641,"breath_share":0.595,"move_share":1.0},{"trial":14,"truth":"empty","mark":null,"r":-0.0288,"breath_share":0.205,"move_share":0.0},{"trial":15,"truth":"walking","mark":1,"r":0.4633,"breath_share":0.392,"move_share":1.0},{"trial":16,"truth":"lying","mark":null,"r":0.2221,"breath_share":0.371,"move_share":0.0},{"trial":17,"truth":"walking","mark":3,"r":0.5032,"breath_share":0.458,"move_share":0.691},{"trial":18,"truth":"walking","mark":2,"r":0.4697,"breath_share":0.515,"move_share":1.0},{"trial":19,"truth":"empty","mark":null,"r":-0.0538,"breath_share":0.197,"move_share":0.0},{"trial":20,"truth":"standing","mark":2,"r":0.7274,"breath_share":0.75,"move_share":0.051},{"trial":21,"truth":"sitting","mark":null,"r":0.5886,"breath_share":0.583,"move_share":0.015},{"trial":22,"truth":"empty","mark":null,"r":-0.075,"breath_share":0.192,"move_share":0.0},{"trial":23,"truth":"walking","mark":3,"r":0.4141,"breath_share":0.455,"move_share":0.781},{"trial":24,"truth":"sitting","mark":null,"r":0.5632,"breath_share":0.686,"move_share":0.044},{"trial":25,"truth":"standing","mark":2,"r":0.9172,"breath_share":0.934,"move_share":0.669},{"trial":26,"truth":"walking","mark":2,"r":0.5683,"breath_share":0.566,"move_share":1.0},{"trial":27,"truth":"lying","mark":null,"r":0.1401,"breath_share":0.349,"move_share":0.0},{"trial":28,"truth":"walking","mark":1,"r":0.5326,"breath_share":0.559,"move_share":1.0}]
+typical lying: trial 4 (S1 14.98); peak 0.292 Hz = 17.5 per minute
+typical sitting: trial 24 (S1 7.96); peak 0.050 Hz = 3.0 per minute
+typical standing: trial 2 (S1 50.72); peak 0.131 Hz = 7.8 per minute
+typical empty: trial 14 (S1 3.87); peak 0.662 Hz = 39.7 per minute
+
+every walk (night, room, mark, board, kind, spectral edge Hz, fast level):
+  24 Dec A1 yellow side steps   DM1_A1   edge   4.30 Hz  fast +0.377
+  24 Dec A3 yellow side steps   DM1_A3   edge  41.41 Hz  fast +0.040
+  24 Dec C3 orange side steps   DM1_C3   edge  38.28 Hz  fast +0.071
+  24 Dec C1 orange side steps   DM1_C1   edge   5.47 Hz  fast +0.380
+  24 Dec A2 yellow side steps   DM1_A2   edge   9.77 Hz  fast +0.271
+  24 Dec C2 orange side steps   DM1_C2   edge  28.52 Hz  fast +0.188
+  24 Dec B2 white  side steps   DM1_B2   edge  19.53 Hz  fast +0.250
+  24 Dec B3 white  side steps   DM1_B3   edge  35.16 Hz  fast +0.144
+  24 Dec B1 white  side steps   DM1_B1   edge   8.59 Hz  fast +0.379
+  24 Dec A3 yellow side steps   DM2_A3   edge  35.55 Hz  fast +0.078
+  24 Dec C1 orange side steps   DM2_C1   edge   5.08 Hz  fast +0.590
+  24 Dec A2 yellow side steps   DM2_A2   edge   8.20 Hz  fast +0.279
+  24 Dec C3 orange side steps   DM2_C3   edge  36.33 Hz  fast +0.162
+  24 Dec A1 yellow side steps   DM2_A1   edge   4.69 Hz  fast +0.344
+  24 Dec C2 orange side steps   DM2_C2   edge   5.47 Hz  fast +0.506
+  24 Dec B2 white  side steps   DM2_B2   edge  13.28 Hz  fast +0.319
+  24 Dec B1 white  side steps   DM2_B1   edge  12.89 Hz  fast +0.251
+  24 Dec B3 white  side steps   DM2_B3   edge  36.33 Hz  fast +0.196
+  24 Dec C3 orange side steps   DM3_C3   edge  35.55 Hz  fast +0.169
+  24 Dec A3 yellow side steps   DM3_A3   edge  39.06 Hz  fast +0.068
+  24 Dec C1 orange side steps   DM3_C1   edge   5.86 Hz  fast +0.381
+  24 Dec A1 yellow side steps   DM3_A1   edge   5.08 Hz  fast +0.367
+  24 Dec C2 orange side steps   DM3_C2   edge   5.47 Hz  fast +0.596
+  24 Dec A2 yellow side steps   DM3_A2   edge   7.42 Hz  fast +0.248
+  24 Dec C1 orange side steps   DM4_C1   edge   5.47 Hz  fast +0.545
+  24 Dec A2 yellow side steps   DM4_A2   edge   7.03 Hz  fast +0.251
+  24 Dec C3 orange side steps   DM4_C3   edge  37.50 Hz  fast +0.096
+  24 Dec C2 orange side steps   DM4_C2   edge   4.69 Hz  fast +0.379
+  24 Dec A1 yellow side steps   DM4_A1   edge   4.30 Hz  fast +0.380
+  24 Dec A3 yellow side steps   DM4_A3   edge  40.62 Hz  fast +0.046
+  27 Dec A2 yellow side steps   BT_01    edge   7.03 Hz  fast +0.571
+  27 Dec A3 yellow side steps   BT_05    edge  36.72 Hz  fast +0.077
+  27 Dec A1 yellow side steps   BT_07    edge   4.69 Hz  fast +0.547
+  27 Dec A3 yellow side steps   BT_09    edge  34.38 Hz  fast +0.094
+  27 Dec A1 yellow side steps   BT_11    edge   4.69 Hz  fast +0.502
+  27 Dec A2 yellow side steps   BT_13    edge   7.42 Hz  fast +0.591
+  27 Dec A1 yellow side steps   BT_15    edge   3.91 Hz  fast +0.507
+  27 Dec A3 yellow side steps   BT_17    edge  36.72 Hz  fast +0.076
+  27 Dec A2 yellow side steps   BT_18    edge   6.25 Hz  fast +0.598
+  27 Dec A3 yellow side steps   BT_23    edge  35.55 Hz  fast +0.090
+  27 Dec A2 yellow side steps   BT_26    edge   7.03 Hz  fast +0.532
+  27 Dec A1 yellow side steps   BT_28    edge   4.30 Hz  fast +0.523
+  21 Dec A1 yellow small circle #47      edge  10.55 Hz  fast +0.578
+  21 Dec A2 yellow small circle #50      edge   8.20 Hz  fast +0.534
+  21 Dec A3 yellow small circle #53      edge  39.06 Hz  fast +0.069
+  21 Dec B1 white  small circle #51      edge   8.59 Hz  fast +0.319
+  21 Dec B2 white  small circle #54      edge  10.16 Hz  fast +0.409
+  21 Dec B3 white  small circle #48      edge  11.33 Hz  fast +0.205
+  21 Dec C1 orange small circle #49      edge  12.89 Hz  fast +0.471
+  21 Dec C2 orange small circle #46      edge  31.64 Hz  fast +0.237
+  21 Dec C3 orange small circle #52      edge  38.67 Hz  fast +0.144
+
+=== 24 Dec side steps, each room on its own board: Spearman rho with distance; three classes by leave one round out (nearest training median)
+  Room A (12 walks): spectral edge rho +0.95, three classes 12/12 | fast level rho -0.95, three classes 12/12
+  Room C (12 walks): spectral edge rho +0.72, three classes 8/12 | fast level rho -0.77, three classes 5/12
+  Room B (6 walks): spectral edge rho +0.96, three classes 5/6 | fast level rho -0.84, three classes 2/6
+
+wrote 2026-12-27_rb5_figures.json

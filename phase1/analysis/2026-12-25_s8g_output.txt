@@ -1,0 +1,51 @@
+S8g. STABILITY OF THE LINKS (exploratory; plan 1bf7236)
+
+1. Median RSSI (dBm) over each session's baseline from 60 s (orange / white / yellow)
+  2026-12-20_222340: -65 / -56 / -56
+  2026-12-21_223210: -63 / -54 / -50
+  2026-12-24_205425: -63 / -59 / -52
+
+   per step (orange / white / yellow): #1 main 2 -63/-59/-52; #2 DM1_A1 -63/-59/-51; #3 DM1_A3 -63/-59/-51; #4 DM1_C3 -70/-59/-51; #5 DM1_C1 -68/-59/-51; #6 DM1_A2 -69/-59/-51; #7 DM1_C2 -69/-59/-51; #8 DM1_B2 -68/-59/-51; #9 DM1_B3 -68/-59/-51; #10 DM1_B1 -67/-59/-51; #11 DM2_A3 -68/-59/-51; #12 DM2_C1 -71/-59/-51; #13 DM2_A2 -73/-59/-51; #14 DM2_C3 -75/-59/-51; #15 DM2_A1 -76/-59/-51; #16 DM2_C2 -77/-59/-51; #17 DM2_B2 -78/-58/-51; #18 DM2_B1 -78/-58/-51; #19 DM2_B3 -77/-58/-51; #20 DM_E1 -78/-59/-51; #21 DM3_C3 -76/-59/-51; #22 DM3_A3 -62/-59/-51; #23 DM3_C1 -70/-59/-51; #24 DM3_A1 -81/-59/-51; #25 DM3_C2 -78/-59/-51; #26 DM3_A2 -72/-59/-51; #27 DM4_C1 -72/-59/-51; #28 DM4_A2 -70/-59/-51; #29 DM4_C3 -77/-59/-51; #30 DM4_C2 -77/-59/-51; #31 DM4_A1 -76/-59/-51; #32 DM4_A3 -76/-59/-51; #33 DM_E2 -75/-59/-51; #34 DW_A_long -76/-59/-51; #35 DW_A_short -75/-59/-51; #36 DW_C_long -76/-59/-51; #37 DW_C_short -76/-59/-51; #38 PM_sit -72/-59/-51; #39 PM_lie -73/-59/-51; #40 PM_E -73/-59/-51
+
+2. Orange: changes of more than 3 dB between consecutive minutes (minute from the baseline's start, clock time, step)
+  minute 16 (21:43): -63 -> -70 dB (-7); at between steps, minute before DM1_A3
+  minute 55 (22:22): -77 -> -70 dB (+7); at between steps, minute before between steps
+  minute 56 (22:23): -70 -> -66 dB (+4); at between steps, minute before between steps
+  minute 57 (22:24): -66 -> -61 dB (+5); at between steps, minute before between steps
+  minute 59 (22:26): -63 -> -69 dB (-6); at between steps, minute before between steps
+  minute 60 (22:27): -69 -> -76 dB (-7); at DM3_C3, minute before between steps
+  minute 61 (22:28): -76 -> -62 dB (+14); at between steps, minute before DM3_C3
+  minute 63 (22:30): -62 -> -69 dB (-7); at between steps, minute before DM3_A3
+  minute 65 (22:32): -71 -> -81 dB (-10); at between steps, minute before DM3_C1
+  minute 68 (22:35): -78 -> -72 dB (+6); at between steps, minute before DM3_C2
+  minute 77 (22:44): -70 -> -75 dB (-5); at between steps, minute before DM4_A2
+  minute 80 (22:47): -77 -> -73 dB (+4); at between steps, minute before DM4_C3
+  minute 81 (22:48): -73 -> -78 dB (-5); at DM4_C2, minute before between steps
+  minute 130 (23:37): -75 -> -71 dB (+4); at between steps, minute before between steps
+  minute 132 (23:39): -71 -> -75 dB (-4); at between steps, minute before between steps
+  minute 139 (23:46): -75 -> -70 dB (+5); at DW_C_long, minute before DW_C_long
+  minute 141 (23:48): -72 -> -76 dB (-4); at DW_C_short, minute before between steps
+
+3. White and yellow: the largest change between consecutive minutes
+  white: 2 dB at minute 146 (23:53, between steps): -61 -> -59
+  yellow: 14 dB at minute 58 (22:25, between steps): -65 -> -51
+
+4. Room C's distance against orange's level
+  DM1_C3: level 0.071, deviation from its mark's mean -0.053, orange RSSI -70
+  DM1_C1: level 0.380, deviation from its mark's mean -0.094, orange RSSI -68
+  DM1_C2: level 0.188, deviation from its mark's mean -0.230, orange RSSI -69
+  DM2_C1: level 0.589, deviation from its mark's mean +0.116, orange RSSI -71
+  DM2_C3: level 0.161, deviation from its mark's mean +0.037, orange RSSI -75
+  DM2_C2: level 0.507, deviation from its mark's mean +0.089, orange RSSI -77
+  DM3_C3: level 0.169, deviation from its mark's mean +0.044, orange RSSI -76
+  DM3_C1: level 0.381, deviation from its mark's mean -0.093, orange RSSI -70
+  DM3_C2: level 0.596, deviation from its mark's mean +0.179, orange RSSI -78
+  DM4_C1: level 0.545, deviation from its mark's mean +0.071, orange RSSI -72
+  DM4_C3: level 0.096, deviation from its mark's mean -0.028, orange RSSI -77
+  DM4_C2: level 0.379, deviation from its mark's mean -0.039, orange RSSI -77
+  Spearman (deviation, orange RSSI) over Room C's 12 steps: -0.69
+  orange's fast level in the nobody-home recordings (10 s windows from 60 s, median) beside its RSSI:
+    main step 2: fast median -0.0142 (90th percentile -0.0037), RSSI -63
+    DM_E1: fast median -0.0139 (90th percentile -0.0098), RSSI -78
+    DM_E2: fast median -0.0099 (90th percentile -0.0083), RSSI -75
+    PM_E: fast median -0.0106 (90th percentile -0.0036), RSSI -73

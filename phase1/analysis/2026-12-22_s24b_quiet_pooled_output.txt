@@ -1,0 +1,66 @@
+S24 version (iii), quiet stretches pooled (exploratory, post hoc; definition d00095e)
+
+=== empty time kept in the pool: all
+  ours: (iii) empty 0 of 0; walking 20 of 23 (87 %, 66-97); standing 23 of 24 (96 %, 79-100); sitting 0 of 6 (0 %, 0-46); lying 0 of 6 (0 %, 0-46)
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 20 of 23; standing 23 of 24; sitting 0 of 6; lying 0 of 6; people V1 finds and (iii) misses: none
+       2026-12-20_013941: Q fast -0.004 slow +0.117; pooled 1 stretches {'empty': 1}, 51 windows; final fast -0.004 slow +0.117 | 2026-12-20_020702: Q fast +0.007 slow +0.051; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.007 slow +0.051 | 2026-12-20_222340: Q fast +0.000 slow +0.083; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.000 slow +0.083 | 2026-12-21_223210: Q fast +0.014 slow +0.060; pooled 3 stretches {'empty': 3}, 153 windows; final fast +0.015 slow +0.046
+  3DO: (iii) empty 3 of 20 (15 %, 3-38); walking 51 of 51 (100 %, 93-100); sitting 50 of 50 (100 %, 93-100); lying 75 of 75 (100 %, 95-100)
+       V1 labelled on the windows scored by both: empty 0 of 5; walking 51 of 51; sitting 50 of 50; lying 75 of 75; people V1 finds and (iii) misses: none
+       d1: Q fast +0.049 slow -0.004; pooled 5 stretches {'empty': 5}, 258 windows; final fast +0.054 slow +0.016 | d2: Q fast -0.015 slow -0.013; pooled 3 stretches {'empty': 3}, 162 windows; final fast -0.008 slow +0.004 | d3: Q fast +0.032 slow +0.021; pooled 6 stretches {'empty': 6}, 315 windows; final fast +0.090 slow +0.023
+  Wallhack: (iii) empty 3 of 5 (60 %, 15-95); walking 80 of 80 (100 %, 95-100)
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 80 of 80; people V1 finds and (iii) misses: none
+       LOS/BQ: Q fast +0.300 slow +1.042; pooled 2 stretches {'empty': 2}, 111 windows; final fast +0.334 slow +0.909 | LOS/PIFA: Q fast +0.026 slow +1.123; pooled 2 stretches {'empty': 2}, 102 windows; final fast +0.046 slow +0.816 | NLOS/BQ: Q fast +0.068 slow +0.748; pooled 2 stretches {'empty': 2}, 102 windows; final fast +0.039 slow +0.729 | NLOS/PIFA: Q fast +0.003 slow +0.962; pooled 1 stretches {'empty': 1}, 52 windows; final fast +0.004 slow +0.948
+=== empty time kept in the pool: 5 min
+  ours: (iii) empty 0 of 8 (0 %, 0-37); walking 20 of 23 (87 %, 66-97); standing 23 of 24 (96 %, 79-100); sitting 0 of 6 (0 %, 0-46); lying 0 of 6 (0 %, 0-46)
+       V1 labelled on the windows scored by both: empty 0 of 8; walking 20 of 23; standing 23 of 24; sitting 0 of 6; lying 0 of 6; people V1 finds and (iii) misses: none
+       2026-12-20_013941: Q fast -0.004 slow +0.117; pooled 1 stretches {'empty': 1}, 51 windows; final fast -0.004 slow +0.117 | 2026-12-20_020702: Q fast +0.007 slow +0.051; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.007 slow +0.051 | 2026-12-20_222340: Q fast +0.000 slow +0.083; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.000 slow +0.083 | 2026-12-21_223210: Q fast +0.014 slow +0.060; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.014 slow +0.060
+  3DO: (iii) empty 1 of 75 (1 %, 0-7); walking 51 of 51 (100 %, 93-100); sitting 50 of 50 (100 %, 93-100); lying 75 of 75 (100 %, 95-100)
+       V1 labelled on the windows scored by both: empty 0 of 60; walking 51 of 51; sitting 50 of 50; lying 75 of 75; people V1 finds and (iii) misses: none
+       d1: Q fast +0.049 slow +0.067; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.049 slow +0.067 | d2: Q fast +0.056 slow +0.013; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.056 slow +0.013 | d3: Q fast +0.038 slow +0.024; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.038 slow +0.024
+  Wallhack: (iii) empty 0 of 20 (0 %, 0-17); walking 80 of 80 (100 %, 95-100)
+       V1 labelled on the windows scored by both: empty 0 of 20; walking 80 of 80; people V1 finds and (iii) misses: none
+       LOS/BQ: Q fast +0.280 slow +1.025; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.280 slow +1.025 | LOS/PIFA: Q fast +0.026 slow +1.123; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.026 slow +1.123 | NLOS/BQ: Q fast +0.019 slow +0.651; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.019 slow +0.651 | NLOS/PIFA: Q fast +0.061 slow +0.756; pooled 1 stretches {'empty': 1}, 51 windows; final fast +0.061 slow +0.756
+=== empty time kept in the pool: 2 min
+  ours: (iii) empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0; people V1 finds and (iii) misses: none
+       2026-12-20_013941: no 5-minute stretch | 2026-12-20_020702: no 5-minute stretch | 2026-12-20_222340: no 5-minute stretch | 2026-12-21_223210: no 5-minute stretch
+  3DO: (iii) empty 0 of 90 (0 %, 0-4); walking 38 of 51 (75 %, 60-86); sitting 0 of 21 (0 %, 0-16); lying 0 of 4 (0 %, 0-60)
+       V1 labelled on the windows scored by both: empty 0 of 60; walking 51 of 51; sitting 21 of 21; lying 4 of 4; people V1 finds and (iii) misses: {'walking': 13, 'lying': 4, 'sitting': 21}
+       resting windows inside pooled stretches (left out above), still called present: lying 0 of 71; sitting 0 of 29
+       d1: Q fast +0.479 slow +0.687; pooled 10 stretches {'lying': 5, 'sitting': 5}, 513 windows; final fast +0.865 slow +0.769 | d2: Q fast +0.238 slow +0.657; pooled 7 stretches {'lying': 5, 'sitting': 2}, 372 windows; final fast +0.364 slow +0.919 | d3: Q fast +0.397 slow +0.622; pooled 6 stretches {'lying': 3, 'sitting': 3}, 307 windows; final fast +0.509 slow +0.933
+  Wallhack: (iii) empty 0 of 0; walking 0 of 0
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 0 of 0; people V1 finds and (iii) misses: none
+       LOS/BQ: no 5-minute stretch | LOS/PIFA: no 5-minute stretch | NLOS/BQ: no 5-minute stretch | NLOS/PIFA: no 5-minute stretch
+=== empty time kept in the pool: 1 min
+  ours: (iii) empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0; people V1 finds and (iii) misses: none
+       2026-12-20_013941: no 5-minute stretch | 2026-12-20_020702: no 5-minute stretch | 2026-12-20_222340: no 5-minute stretch | 2026-12-21_223210: no 5-minute stretch
+  3DO: (iii) empty 0 of 90 (0 %, 0-4); walking 38 of 51 (75 %, 60-86); sitting 0 of 21 (0 %, 0-16); lying 0 of 4 (0 %, 0-60)
+       V1 labelled on the windows scored by both: empty 0 of 60; walking 51 of 51; sitting 21 of 21; lying 4 of 4; people V1 finds and (iii) misses: {'walking': 13, 'lying': 4, 'sitting': 21}
+       resting windows inside pooled stretches (left out above), still called present: lying 0 of 71; sitting 0 of 29
+       d1: Q fast +0.479 slow +0.687; pooled 10 stretches {'lying': 5, 'sitting': 5}, 513 windows; final fast +0.865 slow +0.769 | d2: Q fast +0.238 slow +0.657; pooled 7 stretches {'lying': 5, 'sitting': 2}, 372 windows; final fast +0.364 slow +0.919 | d3: Q fast +0.397 slow +0.622; pooled 6 stretches {'lying': 3, 'sitting': 3}, 307 windows; final fast +0.509 slow +0.933
+  Wallhack: (iii) empty 0 of 0; walking 0 of 0
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 0 of 0; people V1 finds and (iii) misses: none
+       LOS/BQ: no 5-minute stretch | LOS/PIFA: no 5-minute stretch | NLOS/BQ: no 5-minute stretch | NLOS/PIFA: no 5-minute stretch
+=== empty time kept in the pool: 0 min
+  ours: (iii) empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0; people V1 finds and (iii) misses: none
+       2026-12-20_013941: no 5-minute stretch | 2026-12-20_020702: no 5-minute stretch | 2026-12-20_222340: no 5-minute stretch | 2026-12-21_223210: no 5-minute stretch
+  3DO: (iii) empty 0 of 90 (0 %, 0-4); walking 38 of 51 (75 %, 60-86); sitting 0 of 21 (0 %, 0-16); lying 0 of 4 (0 %, 0-60)
+       V1 labelled on the windows scored by both: empty 0 of 60; walking 51 of 51; sitting 21 of 21; lying 4 of 4; people V1 finds and (iii) misses: {'walking': 13, 'lying': 4, 'sitting': 21}
+       resting windows inside pooled stretches (left out above), still called present: lying 0 of 71; sitting 0 of 29
+       d1: Q fast +0.479 slow +0.687; pooled 10 stretches {'lying': 5, 'sitting': 5}, 513 windows; final fast +0.865 slow +0.769 | d2: Q fast +0.238 slow +0.657; pooled 7 stretches {'lying': 5, 'sitting': 2}, 372 windows; final fast +0.364 slow +0.919 | d3: Q fast +0.397 slow +0.622; pooled 6 stretches {'lying': 3, 'sitting': 3}, 307 windows; final fast +0.509 slow +0.933
+  Wallhack: (iii) empty 0 of 0; walking 0 of 0
+       V1 labelled on the windows scored by both: empty 0 of 0; walking 0 of 0; people V1 finds and (iii) misses: none
+       LOS/BQ: no 5-minute stretch | LOS/PIFA: no 5-minute stretch | NLOS/BQ: no 5-minute stretch | NLOS/PIFA: no 5-minute stretch
+
+=== 3DO: day 1's (iii) thresholds on days 2 and 3 (full pools)
+  empty 1 of 60 (2 %, 0-9); walking 38 of 38 (100 %, 91-100); sitting 37 of 37 (100 %, 91-100); lying 50 of 50 (100 %, 93-100)
+
+=== MARKS: at home at most 1 empty window present; 3DO and Wallhack at most 5 %; no person V1 finds is missed
+  all: ours yes (empty 0 of 0, missed 0); 3DO NO (empty 3 of 20, missed 0); Wallhack NO (empty 3 of 5, missed 0)
+  5 min: ours yes (empty 0 of 8, missed 0); 3DO yes (empty 1 of 75, missed 0); Wallhack yes (empty 0 of 20, missed 0)
+  2 min: ours NO (empty 0 of 0, missed 0); 3DO NO (empty 0 of 90, missed 38); Wallhack NO (empty 0 of 0, missed 0)
+  1 min: ours NO (empty 0 of 0, missed 0); 3DO NO (empty 0 of 90, missed 38); Wallhack NO (empty 0 of 0, missed 0)
+  0 min: ours NO (empty 0 of 0, missed 0); 3DO NO (empty 0 of 90, missed 38); Wallhack NO (empty 0 of 0, missed 0)
+exit 0

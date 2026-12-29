@@ -1,0 +1,59 @@
+RC, 28 December: descriptive tables after the join (rounds 1 and 2 complete; 14 counted trials)
+
+FIXED: 11/14 right. Rows: truth; columns: answer.
+               empty  walking standing  sitting    lying    trials
+  empty            2        0        0        0        0    2, 12
+  walking          0        6        0        0        0    4, 6, 7, 10, 11, 14
+  standing         0        0        2        0        0    1, 8
+  sitting          1        0        0        1        0    3, 9
+  lying            0        0        0        2        0    5, 13
+
+M27: 10/14 right. Rows: truth; columns: answer.
+               empty  walking standing  sitting    lying    trials
+  empty            2        0        0        0        0    2, 12
+  walking          0        6        0        0        0    4, 6, 7, 10, 11, 14
+  standing         0        0        0        2        0    1, 8
+  sitting          0        0        0        0        2    3, 9
+  lying            0        0        0        0        2    5, 13
+
+M27-z: 7/14 right. Rows: truth; columns: answer.
+               empty  walking standing  sitting    lying    trials
+  empty            2        0        0        0        0    2, 12
+  walking          0        5        0        0        1    4, 6, 7, 10, 11, 14
+  standing         0        0        0        2        0    1, 8
+  sitting          2        0        0        0        0    3, 9
+  lying            2        0        0        0        0    5, 13
+
+ONE-ROUND (round 2): 7/7 right. Rows: truth; columns: answer.
+               empty  walking standing  sitting    lying    trials
+  empty            1        0        0        0        0    12
+  walking          0        3        0        0        0    10, 11, 14
+  standing         0        0        1        0        0    8
+  sitting          0        0        0        1        0    9
+  lying            0        0        0        0        1    13
+
+M27+R1 (round 2): 6/7 right. Rows: truth; columns: answer.
+               empty  walking standing  sitting    lying    trials
+  empty            1        0        0        0        0    12
+  walking          0        3        0        0        0    10, 11, 14
+  standing         0        0        1        0        0    8
+  sitting          0        0        0        0        1    9
+  lying            0        0        0        0        1    13
+
+Walking trials: n, round, mark (truth), spectral edge Hz and class, the registered fast-level rule (three classes, far/near)
+   4 r1 A2 (close     ): edge   7.81 Hz -> close      | fast-level rule close, near
+   6 r1 A3 (far       ): edge  36.72 Hz -> far        | fast-level rule far, far
+   7 r1 A1 (very close): edge   7.03 Hz -> close      | fast-level rule close, near
+  10 r2 A1 (very close): edge   5.47 Hz -> very close | fast-level rule close, near
+  11 r2 A3 (far       ): edge  37.89 Hz -> far        | fast-level rule far, far
+  14 r2 A2 (close     ): edge   7.03 Hz -> close      | fast-level rule close, near
+
+Not-walking trials: the breathing criterion (strongest rate 12-22 per minute and S1 above main 2's largest, 5.592, in either window: 30-90 s, 60-120 s)
+   1 r1 standing: not breathing | S1 60.01, rate 10.25/min; S1 110.39, rate 9.75/min
+   2 r1 empty   : not breathing | S1 3.47, rate 21.00/min; S1 3.72, rate 11.25/min
+   3 r1 sitting : breathing     | S1 6.38, rate 18.75/min; S1 11.55, rate 18.75/min
+   5 r1 lying   : breathing     | S1 49.26, rate 15.25/min; S1 84.80, rate 13.25/min
+   8 r2 standing: breathing     | S1 78.97, rate 16.50/min; S1 101.82, rate 9.00/min
+   9 r2 sitting : breathing     | S1 5.53, rate 18.50/min; S1 8.93, rate 19.00/min
+  12 r2 empty   : not breathing | S1 3.07, rate 24.75/min; S1 3.43, rate 27.50/min
+  13 r2 lying   : breathing     | S1 20.78, rate 13.75/min; S1 19.22, rate 11.75/min

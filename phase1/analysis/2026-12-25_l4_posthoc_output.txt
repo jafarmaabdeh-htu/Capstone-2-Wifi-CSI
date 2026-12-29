@@ -1,0 +1,13 @@
+L4 POST HOC: is 21 December's lying quieter than its own 'empty' recordings?
+projection, any board, 70 s windows (dB of m; 'floor' share = windows with r <= 0 on every board):
+  24 Dec truly empty               n  78  median -40.0  floor share 0.64  90th pct -15.0
+  21 Dec 'empty' (user upstairs)   n  63  median -18.8  floor share 0.29  90th pct -13.1
+  21 Dec lying                     n   6  median -20.8  floor share 0.33  90th pct -16.6
+  21 Dec sitting                   n   6  median -6.6  floor share 0.00  90th pct -2.6
+  AUC 21 Dec 'empty' against 24 Dec truly empty 0.72; 21 Dec lying against 21 Dec 'empty' 0.37; 21 Dec lying against 24 Dec truly empty 0.64
+plain, any board, 70 s windows (dB of m; 'floor' share = windows with r <= 0 on every board):
+  24 Dec truly empty               n  78  median -40.0  floor share 0.91  90th pct -40.0
+  21 Dec 'empty' (user upstairs)   n  63  median -40.0  floor share 1.00  90th pct -40.0
+  21 Dec lying                     n   6  median -40.0  floor share 1.00  90th pct -40.0
+  21 Dec sitting                   n   6  median -18.5  floor share 0.33  90th pct -15.8
+  AUC 21 Dec 'empty' against 24 Dec truly empty 0.46; 21 Dec lying against 21 Dec 'empty' 0.50; 21 Dec lying against 24 Dec truly empty 0.46

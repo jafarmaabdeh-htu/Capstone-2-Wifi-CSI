@@ -1,0 +1,7 @@
+STUDY 5 ROBUSTNESS (exploratory; plan a57e11f): V1 with uneven set-up shares on CSI-Bench; cuts at the 75th and 25th percentiles; three-class balanced, mean over groups
+  equal shares (study 5)    : 0.55 (median 0.55; 48 groups; above R1's 0.41 in 0.77)
+  (a) random shares         : 0.51 (median 0.53; 48 groups; above R1's 0.41 in 0.73)
+  (b) farthest missing      : 0.54 (median 0.49; 38 groups; above R1's 0.41 in 0.76)
+  (c) nearest missing       : 0.53 (median 0.54; 41 groups; above R1's 0.41 in 0.66)
+
+READING (fixed in the plan): V1 tolerates an uneven walk

@@ -1,0 +1,2 @@
+{"_comment": "DRY RUN map: 2026-12-21 stand-ins for block R (white at 100, so the 'full' rate is 100 and the thinned 50), only to show that the code runs",
+ "session": "phase1/data/2026-12-21_223210_session.json", "steps": {"R1": 1, "R2": 7, "R3": 30, "R4": 16, "R5": 27}}

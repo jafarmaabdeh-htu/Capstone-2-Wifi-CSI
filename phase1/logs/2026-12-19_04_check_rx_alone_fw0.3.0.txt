@@ -1,0 +1,39 @@
+# tools/check_stream.py --port /dev/cu.usbserial-1240   (2026-12-19, default 10 s capture)
+# Pink RX alone on the Mac's USB cable, right after flashing firmware 0.3.0 (D-025); no TX running yet.
+# The FAIL is expected: no TX was powered. Second RF survey at the new site, about 20 minutes after the first.
+
+== Board ==
+  fw=csi_rx, ver=0.3.0, idf=v5.5.6, board_mac=88:13:bf:00:26:28, n_tx=3, tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03, tx_rate_hz=50, channel=11, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, payload=CSI2, serial_format=3, country=01, country_channels=1-11
+  survey_aps_found=8
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    3    -67 dBm     0
+   2    0          -     0
+   3    0          -     0
+   4    0          -     0
+   5    0          -     0
+   6    0          -     0
+   7    0          -     0
+   8    0          -     0
+   9    1    -94 dBm     1
+  10    1    -92 dBm     0
+  11    3    -33 dBm     1   <- link channel
+  12    0          -     0
+  13    0          -     0
+
+== RX device counters (last STAT line, all TXs together) ==
+  CSI records from our TXs: 0, lost over the air: 0 (0.0 %), queue drops: 0, missing seq: 0, queue high-water: 0/64
+  frames from other devices on the link channel: 52/s
+  TX1: CSI records 0, lost over the air 0 (0.0 %), missing seq 0
+  TX2: CSI records 0, lost over the air 0 (0.0 %), missing seq 0
+  TX3: CSI records 0, lost over the air 0 (0.0 %), missing seq 0
+
+The RX is alive but hears no CSI from our TXs. Check that the TXs are powered, flashed with csi_tx of the same firmware version, and built with the same channel (INFO channel=).
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  FAIL  CSI packets received from a TX
+
+RESULT: FAIL

@@ -1,0 +1,175 @@
+========================================================================================================================
+PART E: WATCH TIME (V1's slow path on the median of N consecutive windows; fast path per window)
+========================================================================================================================
+
+E1. THE EMPTY SPREAD OF THE N-WINDOW MEDIAN OF THE SLOW STATISTIC, AS A SHARE OF ITS N = 1 VALUE (beside 1/sqrt(N); all of the place's empty windows; '-' fewer than 8 medians)
+  Our house        best of links  N1 1.00 (1.00; 144)  N2 0.75 (0.71; 138)  N3 0.79 (0.58; 132)  N6 0.45 (0.41; 114)  N12 0.34 (0.29; 78)
+  Our house        link 1         N1 1.00 (1.00; 144)  N2 0.67 (0.71; 138)  N3 0.61 (0.58; 132)  N6 0.46 (0.41; 114)  N12 0.33 (0.29; 78)
+  Our house        link 2         N1 1.00 (1.00; 144)  N2 0.66 (0.71; 138)  N3 0.65 (0.58; 132)  N6 0.49 (0.41; 114)  N12 0.45 (0.29; 78)
+  Our house        link 3         N1 1.00 (1.00; 144)  N2 0.71 (0.71; 138)  N3 0.74 (0.58; 132)  N6 0.43 (0.41; 114)  N12 0.36 (0.29; 78)
+  3DO d1           best of links  N1 1.00 (1.00; 30)  N2 0.85 (0.71; 27)  N3 0.61 (0.58; 24)  N6 0.43 (0.41; 15)  N12 -
+  3DO d1           link 1         N1 1.00 (1.00; 30)  N2 0.85 (0.71; 27)  N3 0.61 (0.58; 24)  N6 0.43 (0.41; 15)  N12 -
+  3DO d2           best of links  N1 1.00 (1.00; 30)  N2 0.47 (0.71; 27)  N3 0.21 (0.58; 24)  N6 0.37 (0.41; 15)  N12 -
+  3DO d2           link 1         N1 1.00 (1.00; 30)  N2 0.47 (0.71; 27)  N3 0.21 (0.58; 24)  N6 0.37 (0.41; 15)  N12 -
+  3DO d3           best of links  N1 1.00 (1.00; 30)  N2 0.74 (0.71; 27)  N3 0.50 (0.58; 24)  N6 0.38 (0.41; 15)  N12 -
+  3DO d3           link 1         N1 1.00 (1.00; 30)  N2 0.74 (0.71; 27)  N3 0.50 (0.58; 24)  N6 0.38 (0.41; 15)  N12 -
+  Wallhack LOS     best of links  N1 1.00 (1.00; 20)  N2 1.05 (0.71; 18)  N3 0.91 (0.58; 16)  N6 0.78 (0.41; 10)  N12 -
+  Wallhack LOS     link BQ        N1 1.00 (1.00; 10)  N2 1.09 (0.71; 9)  N3 0.64 (0.58; 8)  N6 -  N12 -
+  Wallhack LOS     link PIFA      N1 1.00 (1.00; 10)  N2 0.91 (0.71; 9)  N3 0.09 (0.58; 8)  N6 -  N12 -
+  Wallhack NLOS    best of links  N1 1.00 (1.00; 20)  N2 0.75 (0.71; 18)  N3 0.60 (0.58; 16)  N6 0.18 (0.41; 10)  N12 -
+  Wallhack NLOS    link BQ        N1 1.00 (1.00; 10)  N2 0.62 (0.71; 9)  N3 0.40 (0.58; 8)  N6 -  N12 -
+  Wallhack NLOS    link PIFA      N1 1.00 (1.00; 10)  N2 1.61 (0.71; 9)  N3 0.90 (0.58; 8)  N6 -  N12 -
+  Brescia 20 MHz   best of links  N1 1.00 (1.00; 78)  N2 0.65 (0.71; 69)  N3 0.68 (0.58; 60)  N6 0.37 (0.41; 35)  N12 -
+  Brescia 20 MHz   link 1         N1 1.00 (1.00; 78)  N2 0.65 (0.71; 69)  N3 0.68 (0.58; 60)  N6 0.37 (0.41; 35)  N12 -
+  Brescia 40 MHz   best of links  N1 1.00 (1.00; 30)  N2 0.52 (0.71; 27)  N3 0.75 (0.58; 24)  N6 0.71 (0.41; 15)  N12 -
+  Brescia 40 MHz   link 1         N1 1.00 (1.00; 30)  N2 0.52 (0.71; 27)  N3 0.75 (0.58; 24)  N6 0.71 (0.41; 15)  N12 -
+  Brescia 80 MHz   best of links  N1 1.00 (1.00; 10)  N2 0.88 (0.71; 9)  N3 0.54 (0.58; 8)  N6 -  N12 -
+  Brescia 80 MHz   link 1         N1 1.00 (1.00; 10)  N2 0.88 (0.71; 9)  N3 0.54 (0.58; 8)  N6 -  N12 -
+  Intel            best of links  N1 -  N2 -  N3 -  N6 -  N12 -
+  Intel            link 1         N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      best of links  N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link a0        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link a1        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link a2        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link a3        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link b0        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link b1        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link b2        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link b3        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link c0        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link c1        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link c2        N1 -  N2 -  N3 -  N6 -  N12 -
+  Office (S6)      link c3        N1 -  N2 -  N3 -  N6 -  N12 -
+
+E2. FOUND AND FALSE ALARMS PER PLACE AND N (minimum: 8 set-up medians, 3 empty and 3 with-person decisions; '-' not available)
+  Our house (windows of 10 s)
+     N  1: found 490/645 (0.76), false alarms 0/86 (0.00), balanced 0.88  [set-up medians 58]
+     N  2: found 444/570 (0.78), false alarms 0/82 (0.00), balanced 0.89  [set-up medians 55]
+     N  3: found 379/495 (0.77), false alarms 0/78 (0.00), balanced 0.88  [set-up medians 52]
+     N  6: found 198/270 (0.73), false alarms 0/66 (0.00), balanced 0.87  [set-up medians 43]
+     N 12: found 54/54 (1.00), false alarms 0/42 (0.00), balanced 1.00  [set-up medians 26]
+  3DO d1 (windows of 50 s)
+     N  1: found 31/31 (1.00), false alarms 0/18 (0.00), balanced 1.00  [set-up medians 12]
+     N  2: found 8/8 (1.00), false alarms 0/16 (0.00), balanced 1.00  [set-up medians 10]
+     N  3: found 3/3 (1.00), false alarms 0/14 (0.00), balanced 1.00  [set-up medians 8]
+     N  6: -
+     N 12: -
+  3DO d2 (windows of 50 s)
+     N  1: found 38/38 (1.00), false alarms 0/18 (0.00), balanced 1.00  [set-up medians 12]
+     N  2: found 9/9 (1.00), false alarms 0/16 (0.00), balanced 1.00  [set-up medians 10]
+     N  3: found 4/4 (1.00), false alarms 1/14 (0.07), balanced 0.96  [set-up medians 8]
+     N  6: -
+     N 12: -
+  3DO d3 (windows of 50 s)
+     N  1: found 44/44 (1.00), false alarms 0/18 (0.00), balanced 1.00  [set-up medians 12]
+     N  2: found 20/20 (1.00), false alarms 0/16 (0.00), balanced 1.00  [set-up medians 10]
+     N  3: found 16/16 (1.00), false alarms 0/14 (0.00), balanced 1.00  [set-up medians 8]
+     N  6: -
+     N 12: -
+  Wallhack LOS (windows of 50 s)
+     N  1: found 40/40 (1.00), false alarms 0/12 (0.00), balanced 1.00  [set-up medians 8]
+     N  2: -
+     N  3: -
+     N  6: -
+     N 12: -
+  Wallhack NLOS (windows of 50 s)
+     N  1: found 40/40 (1.00), false alarms 0/12 (0.00), balanced 1.00  [set-up medians 8]
+     N  2: -
+     N  3: -
+     N  6: -
+     N 12: -
+  Brescia 20 MHz (windows of 50 s)
+     N  1: found 55/55 (1.00), false alarms 0/47 (0.00), balanced 1.00  [set-up medians 31]
+     N  2: found 47/47 (1.00), false alarms 0/41 (0.00), balanced 1.00  [set-up medians 27]
+     N  3: found 40/40 (1.00), false alarms 0/35 (0.00), balanced 1.00  [set-up medians 24]
+     N  6: found 23/23 (1.00), false alarms 0/19 (0.00), balanced 1.00  [set-up medians 15]
+     N 12: -
+  Brescia 40 MHz (windows of 50 s)
+     N  1: found 0/85 (0.00), false alarms 0/18 (0.00), balanced 0.50  [set-up medians 12]
+     N  2: found 0/75 (0.00), false alarms 0/16 (0.00), balanced 0.50  [set-up medians 10]
+     N  3: found 67/67 (1.00), false alarms 0/14 (0.00), balanced 1.00  [set-up medians 8]
+     N  6: -
+     N 12: -
+  Brescia 80 MHz (windows of 50 s)
+     N  1: found 52/52 (1.00), false alarms 1/6 (0.17), balanced 0.92  [set-up medians 4]
+     N  2: -
+     N  3: -
+     N  6: -
+     N 12: -
+  Intel (windows of 20 s)
+     N  1: found 8/11 (0.73), false alarms 2/3 (0.67), balanced 0.53  [set-up medians 2]
+     N  2: -
+     N  3: -
+     N  6: -
+     N 12: -
+  Office (S6) (windows of 10 s)
+     N  1: found 17/66 (0.26), false alarms 0/4 (0.00), balanced 0.63  [set-up medians 2]
+     N  2: -
+     N  3: -
+     N  6: -
+     N 12: -
+
+  N CHOSEN LEAVING ONE DATA SET OUT (mean balanced accuracy over the other sets' places; each place at the largest available N not above it)
+    held out Our house: N chosen 3 (N1 0.858, N2 0.858, N3 0.904, N6 0.904, N12 0.904)
+       Our house        N 1: found 490/645 (0.76), false alarms 0/86 (0.00), balanced 0.88 | N 3 (as used): found 379/495 (0.77), false alarms 0/78 (0.00), balanced 0.88
+    held out 3DO      : N chosen 12 (N1 0.807, N2 0.808, N3 0.870, N6 0.868, N12 0.884)
+       3DO d1           N 1: found 31/31 (1.00), false alarms 0/18 (0.00), balanced 1.00 | N 3 (as used): found 3/3 (1.00), false alarms 0/14 (0.00), balanced 1.00
+       3DO d2           N 1: found 38/38 (1.00), false alarms 0/18 (0.00), balanced 1.00 | N 3 (as used): found 4/4 (1.00), false alarms 1/14 (0.07), balanced 0.96
+       3DO d3           N 1: found 44/44 (1.00), false alarms 0/18 (0.00), balanced 1.00 | N 3 (as used): found 16/16 (1.00), false alarms 0/14 (0.00), balanced 1.00
+    held out Wallhack : N chosen 12 (N1 0.828, N2 0.829, N3 0.880, N6 0.879, N12 0.893)
+       Wallhack LOS     N 1: found 40/40 (1.00), false alarms 0/12 (0.00), balanced 1.00 | N 1 (as used): found 40/40 (1.00), false alarms 0/12 (0.00), balanced 1.00
+       Wallhack NLOS    N 1: found 40/40 (1.00), false alarms 0/12 (0.00), balanced 1.00 | N 1 (as used): found 40/40 (1.00), false alarms 0/12 (0.00), balanced 1.00
+    held out Brescia  : N chosen 12 (N1 0.880, N2 0.881, N3 0.876, N6 0.874, N12 0.890)
+       Brescia 20 MHz   N 1: found 55/55 (1.00), false alarms 0/47 (0.00), balanced 1.00 | N 6 (as used): found 23/23 (1.00), false alarms 0/19 (0.00), balanced 1.00
+       Brescia 40 MHz   N 1: found 0/85 (0.00), false alarms 0/18 (0.00), balanced 0.50 | N 3 (as used): found 67/67 (1.00), false alarms 0/14 (0.00), balanced 1.00
+       Brescia 80 MHz   N 1: found 52/52 (1.00), false alarms 1/6 (0.17), balanced 0.92 | N 1 (as used): found 52/52 (1.00), false alarms 1/6 (0.17), balanced 0.92
+    held out Intel    : N chosen 12 (N1 0.893, N2 0.893, N3 0.939, N6 0.938, N12 0.951)
+       Intel            N 1: found 8/11 (0.73), false alarms 2/3 (0.67), balanced 0.53 | N 1 (as used): found 8/11 (0.73), false alarms 2/3 (0.67), balanced 0.53
+    held out Office   : N chosen 12 (N1 0.883, N2 0.884, N3 0.929, N6 0.928, N12 0.941)
+       Office (S6)      N 1: found 17/66 (0.26), false alarms 0/4 (0.00), balanced 0.63 | N 1 (as used): found 17/66 (0.26), false alarms 0/4 (0.00), balanced 0.63
+
+  PASS RULE: repaired: Brescia 40 MHz 0.50 -> 1.00 (N 3) | new false alarms: 3DO d2 0.00 -> 0.07 (N 3) | broken: none
+  VERDICT: DOES NOT PASS
+
+E3. OUR HOUSE IN DETAIL (10 s windows; line from 21 December's first empty recording, 24 windows; N up to 11 = one median per two-minute step)
+  N  1 ( 10 s; slow line +0.123): sitting 5/66 decisions, steps with half or more above 0/6 (median N-median +0.028); lying 0/66 decisions, steps with half or more above 0/6 (median N-median +0.004); 21 Dec other empties: false alarms 0/48; 20 Dec 01:39: 1/24; 20 Dec 02:07: 1/24; 20 Dec 22:23: 0/24
+  N  2 ( 20 s; slow line +0.095): sitting 7/60 decisions, steps with half or more above 0/6 (median N-median +0.030); lying 0/60 decisions, steps with half or more above 0/6 (median N-median +0.003); 21 Dec other empties: false alarms 0/46; 20 Dec 01:39: 2/23; 20 Dec 02:07: 0/23; 20 Dec 22:23: 0/23
+  N  3 ( 30 s; slow line +0.101): sitting 0/54 decisions, steps with half or more above 0/6 (median N-median +0.026); lying 0/54 decisions, steps with half or more above 0/6 (median N-median +0.003); 21 Dec other empties: false alarms 0/44; 20 Dec 01:39: 0/22; 20 Dec 02:07: 0/22; 20 Dec 22:23: 0/22
+  N  6 ( 60 s; slow line +0.073): sitting 0/36 decisions, steps with half or more above 0/6 (median N-median +0.030); lying 0/36 decisions, steps with half or more above 0/6 (median N-median -0.002); 21 Dec other empties: false alarms 0/38; 20 Dec 01:39: 0/19; 20 Dec 02:07: 0/19; 20 Dec 22:23: 0/19
+  N 11 (110 s; slow line +0.015): sitting 5/6 decisions, steps with half or more above 5/6 (median N-median +0.030); lying 0/6 decisions, steps with half or more above 0/6 (median N-median +0.003); 21 Dec other empties: false alarms 9/28; 20 Dec 01:39: 14/14; 20 Dec 02:07: 10/14; 20 Dec 22:23: 7/14
+
+E4. THE COST: the slow path's reaction time = N x the window (the fast path still reacts within one window)
+  Our house        window  10 s: N chosen 3 (used 3) ->   30 s; available N: 1 (10 s), 2 (20 s), 3 (30 s), 6 (60 s), 12 (120 s)
+  3DO d1           window  50 s: N chosen 12 (used 3) ->  150 s; available N: 1 (50 s), 2 (100 s), 3 (150 s)
+  3DO d2           window  50 s: N chosen 12 (used 3) ->  150 s; available N: 1 (50 s), 2 (100 s), 3 (150 s)
+  3DO d3           window  50 s: N chosen 12 (used 3) ->  150 s; available N: 1 (50 s), 2 (100 s), 3 (150 s)
+  Wallhack LOS     window  50 s: N chosen 12 (used 1) ->   50 s; available N: 1 (50 s)
+  Wallhack NLOS    window  50 s: N chosen 12 (used 1) ->   50 s; available N: 1 (50 s)
+  Brescia 20 MHz   window  50 s: N chosen 12 (used 6) ->  300 s; available N: 1 (50 s), 2 (100 s), 3 (150 s), 6 (300 s)
+  Brescia 40 MHz   window  50 s: N chosen 12 (used 3) ->  150 s; available N: 1 (50 s), 2 (100 s), 3 (150 s)
+  Brescia 80 MHz   window  50 s: N chosen 12 (used 1) ->   50 s; available N: 1 (50 s)
+  Intel            window  20 s: N chosen 12 (used 1) ->   20 s; available N: 1 (20 s)
+  Office (S6)      window  10 s: N chosen 12 (used 1) ->   10 s; available N: 1 (10 s)
+  TU Wien (4 s images) and WiMANS (3 s samples) have no slow statistic: watch time changes nothing there.
+
+CSI-BENCH (OPTIMISTIC stand-in: random same-class samples, not consecutive windows); N chosen on all six sets with consecutive windows: 12
+  CSI-Bench breathing E09 LOS_FanOff EchoDot_2gen      found/false alarms/balanced: N1 0.25/0.00/0.62  N2 0.52/0.00/0.76  N3 1.00/0.00/1.00  N6 1.00/0.00/1.00  N12 -
+  CSI-Bench breathing E09 LOS_FanOff EchoDot_3gen      found/false alarms/balanced: N1 0.44/0.00/0.72  N2 0.32/0.00/0.66  N3 0.82/0.04/0.90  N6 0.99/0.10/0.94  N12 -
+  CSI-Bench breathing E09 LOS_FanOff EchoPlus          found/false alarms/balanced: N1 0.08/0.00/0.54  N2 0.09/0.00/0.55  N3 0.18/0.00/0.59  N6 0.31/0.00/0.66  N12 -
+  CSI-Bench breathing E09 LOS_FanOff GoogleNestHub     found/false alarms/balanced: N1 0.00/0.00/0.50  N2 0.00/0.00/0.50  N3 0.00/0.00/0.50  N6 0.00/0.00/0.50  N12 -
+  CSI-Bench breathing E09 NLOS_FanOff EchoDot_2gen     found/false alarms/balanced: N1 0.33/0.00/0.67  N2 0.62/0.00/0.81  N3 0.29/0.00/0.65  N6 0.89/0.00/0.94  N12 -
+  CSI-Bench breathing E09 NLOS_FanOff EchoDot_3gen     found/false alarms/balanced: N1 0.06/0.00/0.53  N2 0.07/0.00/0.54  N3 0.34/0.00/0.67  N6 0.00/0.00/0.50  N12 -
+  CSI-Bench breathing E09 NLOS_FanOff EchoPlus         found/false alarms/balanced: N1 0.96/0.14/0.91  N2 1.00/0.17/0.91  N3 1.00/0.02/0.99  N6 1.00/0.45/0.78  N12 -
+  CSI-Bench breathing E09 NLOS_FanOff GoogleNestHub    found/false alarms/balanced: N1 0.44/0.00/0.72  N2 0.85/0.00/0.93  N3 0.80/0.00/0.90  N6 1.00/0.00/1.00  N12 1.00/0.04/0.98
+  CSI-Bench breathing E09 NLOS_FanOn EchoDot_2gen      found/false alarms/balanced: N1 0.76/0.00/0.88  N2 0.97/0.00/0.98  N3 1.00/0.00/1.00  N6 1.00/0.00/1.00  N12 1.00/0.00/1.00
+  CSI-Bench breathing E09 NLOS_FanOn EchoDot_3gen      found/false alarms/balanced: N1 0.85/0.10/0.87  N2 -  N3 -  N6 -  N12 -
+  CSI-Bench breathing E09 NLOS_FanOn EchoPlus          found/false alarms/balanced: N1 0.88/0.00/0.94  N2 1.00/0.00/1.00  N3 0.99/0.02/0.99  N6 1.00/0.00/1.00  N12 1.00/1.00/0.50
+  CSI-Bench breathing E09 NLOS_FanOn GoogleNestHub     found/false alarms/balanced: N1 0.44/0.00/0.72  N2 0.75/0.00/0.88  N3 0.60/0.00/0.80  N6 0.98/0.00/0.99  N12 -
+  CSI-Bench breathing E10 HC_near_Fridge Hex_1cd6be1df323 found/false alarms/balanced: N1 0.91/0.88/0.52  N2 -  N3 -  N6 -  N12 -
+  CSI-Bench breathing E10 HC_near_Fridge Hex_1cd6be1df32b found/false alarms/balanced: N1 0.00/0.00/0.50  N2 -  N3 -  N6 -  N12 -
+  CSI-Bench breathing E10 HC_near_Fridge Hex_1cd6be1df335 found/false alarms/balanced: N1 0.00/0.00/0.50  N2 -  N3 -  N6 -  N12 -
+  CSI-Bench breathing E10 HC_near_Fridge Hex_1cd6be1df3db found/false alarms/balanced: N1 0.33/0.00/0.67  N2 -  N3 -  N6 -  N12 -
+  CSI-Bench breathing E10 HC_near_Fridge Hex_1cd6be1df4c7 found/false alarms/balanced: N1 0.00/0.00/0.50  N2 0.00/0.00/0.50  N3 0.00/0.00/0.50  N6 0.00/0.00/0.50  N12 -
+  CSI-Bench breathing E10 HC_near_Fridge Hex_1cd6be1df583 found/false alarms/balanced: N1 0.00/0.00/0.50  N2 -  N3 -  N6 -  N12 -
+  CSI-Bench rooms E07 5G                               found/false alarms/balanced: N1 0.02/0.00/0.51  N2 0.41/0.00/0.70  N3 0.15/0.00/0.58  N6 0.94/0.00/0.97  N12 0.99/0.00/1.00
+  CSI-Bench rooms E08 5G                               found/false alarms/balanced: N1 0.02/0.00/0.51  N2 0.68/0.00/0.84  N3 0.60/0.00/0.80  N6 0.99/0.01/0.99  N12 1.00/0.08/0.96

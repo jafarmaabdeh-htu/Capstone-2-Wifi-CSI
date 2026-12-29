@@ -1,0 +1,3 @@
+2026-12-21, 10 s windows: standing 6, walking 8, nobody home 78
+  plain           : best-of-3 fast statistic medians: nobody -0.0079, standing -0.0035, walking +0.4009; standing against nobody AUC 0.647, found above the nobody-home 99th percentile (+0.0111) 0 of 6; walking against standing AUC 1.000; standing above the registered walking cut 0.05: 0 of 6
+  pattern removed : best-of-3 fast statistic medians: nobody -0.0066, standing -0.0026, walking +0.5093; standing against nobody AUC 0.744, found above the nobody-home 99th percentile (+0.0106) 1 of 6; walking against standing AUC 1.000; standing above the registered walking cut 0.05: 0 of 6

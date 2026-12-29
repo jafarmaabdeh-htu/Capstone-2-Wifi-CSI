@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/camel/Documents/University/CSIWifi/tools/check_stream.py", line 392, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/camel/Documents/University/CSIWifi/tools/check_stream.py", line 379, in main
+    out = capture(args.port, args.baud, args.seconds, reset=not args.no_reset)
+  File "/Users/camel/Documents/University/CSIWifi/tools/check_stream.py", line 132, in capture
+    chunk = ser.read(max(1, ser.in_waiting))
+  File "/Users/camel/.venvs/csi-wifi/lib/python3.14/site-packages/serial/serialposix.py", line 565, in read
+    ready, _, _ = select.select([self.fd, self.pipe_abort_read_r], [], [], timeout.time_left())
+                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

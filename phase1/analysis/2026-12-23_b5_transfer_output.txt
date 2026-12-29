@@ -1,0 +1,279 @@
+========================================================================================================================
+B5: do posture patterns carry across buildings? (20 s windows; balanced accuracy [95 % interval, resampling recordings]; chance 1 / number of classes)
+========================================================================================================================
+  Our house: empty 43, lying 30, sitting 30, standing 66, walking 159  (79 recordings)
+  3DO: empty 145, lying 198, sitting 177, walking 136  (48 recordings)
+  Intel: empty 3, sitting 9  (5 recordings)
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: sitting vs empty (chance 0.50)
+------------------------------------------------------------------------------------------------------------------------
+
+  (a) learn on the public buildings only, score on our house
+    (i) shape in time                               : logistic 0.55 [0.50, 0.60]; random forest 0.58 [0.53, 0.64]; gradient boosting 0.58 [0.48, 0.68]  (n 73)
+    (ii) ratios                                     : logistic 0.53 [0.50, 0.57]; random forest 0.60 [0.50, 0.74]; gradient boosting 0.61 [0.49, 0.74]  (n 73)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (v) spread across subcarriers                   : logistic 0.57 [0.43, 0.85]; random forest 0.48 [0.40, 0.55]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.53 [0.48, 0.57]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+
+  (b) leave Our house out (train on the other buildings)
+    (i) shape in time                               : logistic 0.55 [0.50, 0.60]; random forest 0.58 [0.53, 0.64]; gradient boosting 0.58 [0.48, 0.68]  (n 73)
+    (ii) ratios                                     : logistic 0.53 [0.50, 0.57]; random forest 0.60 [0.50, 0.74]; gradient boosting 0.61 [0.49, 0.74]  (n 73)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (v) spread across subcarriers                   : logistic 0.57 [0.43, 0.85]; random forest 0.48 [0.40, 0.55]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.53 [0.48, 0.57]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+
+  (b) leave 3DO out (train on the other buildings)
+    (i) shape in time                               : logistic 0.96 [0.94, 0.97]; random forest 0.87 [0.84, 0.90]; gradient boosting 0.83 [0.78, 0.87]  (n 322)
+    (ii) ratios                                     : logistic 0.18 [0.11, 0.26]; random forest 0.58 [0.50, 0.67]; gradient boosting 0.39 [0.31, 0.47]  (n 322)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.26 [0.22, 0.32]; random forest 0.69 [0.64, 0.74]; gradient boosting 0.65 [0.56, 0.72]  (n 322)
+    (v) spread across subcarriers                   : logistic 0.06 [0.03, 0.10]; random forest 0.23 [0.18, 0.29]; gradient boosting 0.65 [0.61, 0.69]  (n 322)
+    (iv) plain sizes                                : logistic 0.92 [0.89, 0.97]; random forest 0.79 [0.72, 0.88]; gradient boosting 0.86 [0.80, 0.92]  (n 322)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.06 [0.02, 0.12]; random forest 0.77 [0.74, 0.81]; gradient boosting 0.53 [0.44, 0.62]  (n 322)
+
+  (b) leave Intel out (train on the other buildings)
+    (i) shape in time                               : logistic 0.67 [0.50, 0.88]; random forest 0.44 [0.06, 0.70]; gradient boosting 0.50 [0.00, 0.80]  (n 12)
+    (ii) ratios                                     : logistic 0.56 [0.50, 0.67]; random forest 0.83 [0.50, 1.00]; gradient boosting 0.72 [0.50, 0.83]  (n 12)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.78 [0.50, 1.00]; gradient boosting 0.61 [0.50, 0.75]  (n 12)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.56 [0.50, 0.67]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+
+  (c) learn on our house only, score on 3DO
+    (i) shape in time                               : logistic 0.97 [0.95, 0.98]; random forest 0.87 [0.84, 0.89]; gradient boosting 0.83 [0.78, 0.89]  (n 322)
+    (ii) ratios                                     : logistic 0.18 [0.11, 0.24]; random forest 0.53 [0.44, 0.61]; gradient boosting 0.42 [0.35, 0.48]  (n 322)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.22 [0.16, 0.31]; random forest 0.72 [0.66, 0.78]; gradient boosting 0.54 [0.47, 0.62]  (n 322)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.67 [0.64, 0.70]; gradient boosting 0.64 [0.60, 0.69]  (n 322)
+    (iv) plain sizes                                : logistic 0.96 [0.94, 0.98]; random forest 0.79 [0.71, 0.88]; gradient boosting 0.83 [0.76, 0.91]  (n 322)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.08 [0.04, 0.14]; random forest 0.81 [0.76, 0.87]; gradient boosting 0.33 [0.26, 0.39]  (n 322)
+
+  (c) learn on our house only, score on Intel
+    (i) shape in time                               : logistic 0.44 [0.10, 0.68]; random forest 0.44 [0.33, 0.50]; gradient boosting 0.61 [0.36, 0.75]  (n 12)
+    (ii) ratios                                     : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.44 [0.25, 0.75]; random forest 0.61 [0.38, 0.75]; gradient boosting 0.44 [0.10, 0.75]  (n 12)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.56 [0.12, 0.75]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.39 [0.25, 0.62]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 12)
+
+  (d1) our round 1 alone -> round 2
+    (i) shape in time                               : logistic 0.57 [0.43, 0.73]; random forest 0.51 [0.31, 0.71]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (ii) ratios                                     : logistic 0.60 [0.57, 0.67]; random forest 0.59 [0.53, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.49 [0.42, 0.53]; random forest 0.58 [0.55, 0.65]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.58 [0.52, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (iv) plain sizes                                : logistic 0.68 [0.38, 0.88]; random forest 0.67 [0.33, 0.83]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.53 [0.42, 0.62]; random forest 0.51 [0.44, 0.54]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+
+  (d2) our round 1 + all public buildings -> round 2
+    (i) shape in time                               : logistic 0.67 [0.60, 0.80]; random forest 0.57 [0.38, 0.78]; gradient boosting 0.56 [0.39, 0.69]  (n 27)
+    (ii) ratios                                     : logistic 0.53 [0.50, 0.60]; random forest 0.70 [0.60, 0.80]; gradient boosting 0.73 [0.60, 0.90]  (n 27)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.53 [0.46, 0.56]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (v) spread across subcarriers                   : logistic 0.30 [0.00, 0.50]; random forest 0.41 [0.34, 0.44]; gradient boosting 0.51 [0.44, 0.54]  (n 27)
+    (iv) plain sizes                                : logistic 0.53 [0.50, 0.60]; random forest 0.67 [0.33, 0.83]; gradient boosting 0.66 [0.46, 0.86]  (n 27)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.46 [0.39, 0.49]; random forest 0.53 [0.43, 0.73]; gradient boosting 0.51 [0.31, 0.71]  (n 27)
+
+  (d3) our round 2 alone -> round 1
+    (i) shape in time                               : logistic 0.53 [0.42, 0.65]; random forest 0.49 [0.25, 0.69]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (ii) ratios                                     : logistic 0.60 [0.47, 0.71]; random forest 0.67 [0.47, 0.79]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.35, 0.61]; random forest 0.50 [0.30, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (v) spread across subcarriers                   : logistic 0.55 [0.39, 0.69]; random forest 0.46 [0.37, 0.56]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (iv) plain sizes                                : logistic 0.75 [0.55, 0.88]; random forest 0.50 [0.30, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.60 [0.46, 0.69]; random forest 0.57 [0.35, 0.71]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+
+  (d4) our round 2 + all public buildings -> round 1
+    (i) shape in time                               : logistic 0.57 [0.50, 0.60]; random forest 0.60 [0.50, 0.70]; gradient boosting 0.59 [0.46, 0.86]  (n 39)
+    (ii) ratios                                     : logistic 0.53 [0.50, 0.60]; random forest 0.41 [0.31, 0.52]; gradient boosting 0.45 [0.34, 0.56]  (n 39)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.53 [0.50, 0.60]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (v) spread across subcarriers                   : logistic 0.60 [0.54, 0.67]; random forest 0.46 [0.24, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.57 [0.28, 0.79]; gradient boosting 0.55 [0.35, 0.69]  (n 39)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.51 [0.43, 0.59]; random forest 0.49 [0.38, 0.61]; gradient boosting 0.53 [0.31, 0.72]  (n 39)
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: lying vs empty (chance 0.50)
+------------------------------------------------------------------------------------------------------------------------
+
+  (a) learn on the public buildings only, score on our house
+    (i) shape in time                               : logistic 0.52 [0.50, 0.55]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (ii) ratios                                     : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.27 [0.08, 0.47]  (n 73)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (v) spread across subcarriers                   : logistic 0.58 [0.50, 0.85]; random forest 0.53 [0.51, 0.56]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.56 [0.47, 0.70]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+
+  (b) leave Our house out (train on the other buildings)
+    (i) shape in time                               : logistic 0.52 [0.50, 0.55]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (ii) ratios                                     : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.27 [0.08, 0.47]  (n 73)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (v) spread across subcarriers                   : logistic 0.58 [0.50, 0.85]; random forest 0.53 [0.51, 0.56]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.56 [0.47, 0.70]; random forest 0.50 [0.50, 0.50]; gradient boosting 0.50 [0.50, 0.50]  (n 73)
+
+  (b) leave 3DO out (train on the other buildings)
+    (i) shape in time                               : logistic 0.42 [0.38, 0.45]; random forest 0.35 [0.30, 0.40]; gradient boosting 0.36 [0.31, 0.41]  (n 343)
+    (ii) ratios                                     : logistic 0.09 [0.05, 0.13]; random forest 0.21 [0.14, 0.29]; gradient boosting 0.17 [0.11, 0.24]  (n 343)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.29 [0.18, 0.40]; random forest 0.39 [0.28, 0.49]; gradient boosting 0.30 [0.22, 0.39]  (n 343)
+    (v) spread across subcarriers                   : logistic 0.52 [0.50, 0.53]; random forest 0.71 [0.67, 0.75]; gradient boosting 0.75 [0.71, 0.79]  (n 343)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.39 [0.31, 0.47]; gradient boosting 0.49 [0.48, 0.50]  (n 343)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.12 [0.04, 0.24]; random forest 0.32 [0.21, 0.42]; gradient boosting 0.16 [0.06, 0.28]  (n 343)
+
+  (c) learn on our house only, score on 3DO
+    (i) shape in time                               : logistic 0.37 [0.34, 0.41]; random forest 0.36 [0.30, 0.42]; gradient boosting 0.35 [0.30, 0.40]  (n 343)
+    (ii) ratios                                     : logistic 0.03 [0.02, 0.05]; random forest 0.17 [0.12, 0.21]; gradient boosting 0.07 [0.05, 0.09]  (n 343)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.29 [0.18, 0.40]; random forest 0.38 [0.25, 0.49]; gradient boosting 0.28 [0.20, 0.37]  (n 343)
+    (v) spread across subcarriers                   : logistic 0.52 [0.50, 0.53]; random forest 0.71 [0.67, 0.75]; gradient boosting 0.79 [0.75, 0.83]  (n 343)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.67 [0.58, 0.76]; gradient boosting 0.50 [0.49, 0.50]  (n 343)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.13 [0.05, 0.23]; random forest 0.26 [0.17, 0.35]; gradient boosting 0.02 [0.01, 0.04]  (n 343)
+
+  (d1) our round 1 alone -> round 2
+    (i) shape in time                               : logistic 0.53 [0.46, 0.56]; random forest 0.40 [0.33, 0.43]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (ii) ratios                                     : logistic 0.49 [0.33, 0.62]; random forest 0.49 [0.33, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.49 [0.33, 0.62]; random forest 0.48 [0.38, 0.58]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (v) spread across subcarriers                   : logistic 0.53 [0.50, 0.60]; random forest 0.73 [0.63, 0.83]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (iv) plain sizes                                : logistic 0.78 [0.78, 0.78]; random forest 0.68 [0.61, 0.71]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.34 [0.24, 0.44]; random forest 0.48 [0.38, 0.58]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+
+  (d2) our round 1 + all public buildings -> round 2
+    (i) shape in time                               : logistic 0.53 [0.46, 0.56]; random forest 0.37 [0.33, 0.43]; gradient boosting 0.36 [0.29, 0.39]  (n 27)
+    (ii) ratios                                     : logistic 0.50 [0.50, 0.50]; random forest 0.52 [0.42, 0.62]; gradient boosting 0.45 [0.42, 0.52]  (n 27)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.53 [0.46, 0.56]; random forest 0.57 [0.50, 0.70]; gradient boosting 0.70 [0.50, 0.90]  (n 27)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.54 [0.54, 0.54]; gradient boosting 0.50 [0.50, 0.50]  (n 27)
+    (iv) plain sizes                                : logistic 0.68 [0.42, 0.82]; random forest 0.80 [0.73, 0.83]; gradient boosting 0.47 [0.43, 0.53]  (n 27)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.48 [0.25, 0.75]; random forest 0.57 [0.38, 0.78]; gradient boosting 0.53 [0.42, 0.62]  (n 27)
+
+  (d3) our round 2 alone -> round 1
+    (i) shape in time                               : logistic 0.45 [0.32, 0.58]; random forest 0.44 [0.30, 0.61]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (ii) ratios                                     : logistic 0.68 [0.61, 0.73]; random forest 0.57 [0.50, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.45 [0.25, 0.66]; random forest 0.48 [0.35, 0.66]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.47 [0.25, 0.69]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (iv) plain sizes                                : logistic 0.78 [0.72, 0.92]; random forest 0.90 [0.80, 1.00]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.45 [0.25, 0.66]; random forest 0.46 [0.33, 0.62]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+
+  (d4) our round 2 + all public buildings -> round 1
+    (i) shape in time                               : logistic 0.57 [0.50, 0.60]; random forest 0.51 [0.46, 0.59]; gradient boosting 0.47 [0.42, 0.55]  (n 39)
+    (ii) ratios                                     : logistic 0.27 [0.25, 0.29]; random forest 0.64 [0.53, 0.74]; gradient boosting 0.21 [0.21, 0.21]  (n 39)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.50 [0.50, 0.50]; random forest 0.48 [0.46, 0.50]; gradient boosting 0.57 [0.50, 0.60]  (n 39)
+    (v) spread across subcarriers                   : logistic 0.53 [0.46, 0.58]; random forest 0.48 [0.40, 0.56]; gradient boosting 0.50 [0.50, 0.50]  (n 39)
+    (iv) plain sizes                                : logistic 0.82 [0.66, 0.96]; random forest 0.64 [0.51, 0.78]; gradient boosting 0.48 [0.30, 0.64]  (n 39)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.36 [0.28, 0.43]; random forest 0.54 [0.47, 0.57]; gradient boosting 0.39 [0.23, 0.59]  (n 39)
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: sitting vs standing (chance 0.50)
+------------------------------------------------------------------------------------------------------------------------
+
+  (b) leave Our house out (train on the other buildings)
+
+  (d1) our round 1 alone -> round 2
+    (i) shape in time                               : logistic 0.95 [0.87, 1.00]; random forest 0.93 [0.84, 0.99]; gradient boosting 0.50 [0.50, 0.50]  (n 66)
+    (ii) ratios                                     : logistic 0.95 [0.87, 1.00]; random forest 0.95 [0.87, 1.00]; gradient boosting 0.50 [0.50, 0.50]  (n 66)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.95 [0.87, 1.00]; random forest 0.95 [0.87, 1.00]; gradient boosting 0.50 [0.50, 0.50]  (n 66)
+    (v) spread across subcarriers                   : logistic 0.57 [0.28, 0.83]; random forest 0.58 [0.29, 0.84]; gradient boosting 0.50 [0.50, 0.50]  (n 66)
+    (iv) plain sizes                                : logistic 0.98 [0.94, 1.00]; random forest 0.98 [0.94, 1.00]; gradient boosting 0.50 [0.50, 0.50]  (n 66)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.95 [0.87, 1.00]; random forest 0.95 [0.87, 1.00]; gradient boosting 0.50 [0.50, 0.50]  (n 66)
+
+  (d2) our round 1 + all public buildings -> round 2
+    (i) shape in time                               : logistic 0.77 [0.69, 0.84]; random forest 0.83 [0.76, 0.89]; gradient boosting 0.79 [0.70, 0.87]  (n 66)
+    (ii) ratios                                     : logistic 0.76 [0.68, 0.84]; random forest 0.81 [0.72, 0.89]; gradient boosting 0.82 [0.71, 0.91]  (n 66)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.82 [0.73, 0.90]; random forest 0.80 [0.71, 0.87]; gradient boosting 0.92 [0.86, 0.97]  (n 66)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.61 [0.53, 0.71]; gradient boosting 0.57 [0.45, 0.69]  (n 66)
+    (iv) plain sizes                                : logistic 0.86 [0.79, 0.92]; random forest 0.72 [0.61, 0.82]; gradient boosting 0.78 [0.70, 0.86]  (n 66)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.93 [0.86, 0.98]; random forest 0.84 [0.76, 0.91]; gradient boosting 0.85 [0.75, 0.93]  (n 66)
+
+  (d3) our round 2 alone -> round 1
+    (i) shape in time                               : logistic 0.90 [0.80, 1.00]; random forest 0.90 [0.76, 1.00]; gradient boosting 0.90 [0.76, 1.00]  (n 30)
+    (ii) ratios                                     : logistic 0.97 [0.90, 1.00]; random forest 0.93 [0.85, 1.00]; gradient boosting 0.87 [0.80, 1.00]  (n 30)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.87 [0.76, 0.98]; random forest 0.97 [0.90, 1.00]; gradient boosting 0.90 [0.76, 1.00]  (n 30)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.37 [0.30, 0.40]; gradient boosting 0.50 [0.50, 0.50]  (n 30)
+    (iv) plain sizes                                : logistic 0.97 [0.90, 1.00]; random forest 0.93 [0.90, 1.00]; gradient boosting 0.83 [0.50, 1.00]  (n 30)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.87 [0.76, 0.98]; random forest 0.97 [0.90, 1.00]; gradient boosting 0.90 [0.76, 1.00]  (n 30)
+
+  (d4) our round 2 + all public buildings -> round 1
+    (i) shape in time                               : logistic 0.90 [0.80, 1.00]; random forest 0.90 [0.80, 1.00]; gradient boosting 0.93 [0.85, 1.00]  (n 30)
+    (ii) ratios                                     : logistic 0.87 [0.80, 1.00]; random forest 0.93 [0.85, 1.00]; gradient boosting 0.90 [0.82, 0.97]  (n 30)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.97 [0.90, 1.00]; random forest 0.97 [0.90, 1.00]; gradient boosting 0.90 [0.82, 0.97]  (n 30)
+    (v) spread across subcarriers                   : logistic 0.50 [0.50, 0.50]; random forest 0.60 [0.50, 0.70]; gradient boosting 0.67 [0.56, 0.78]  (n 30)
+    (iv) plain sizes                                : logistic 0.77 [0.50, 1.00]; random forest 0.97 [0.90, 1.00]; gradient boosting 0.73 [0.50, 1.00]  (n 30)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.97 [0.90, 1.00]; random forest 0.97 [0.90, 1.00]; gradient boosting 0.93 [0.85, 1.00]  (n 30)
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: empty / walking / sitting / lying (chance 0.25)
+------------------------------------------------------------------------------------------------------------------------
+
+  (a) learn on the public buildings only, score on our house
+    (i) shape in time                               : logistic 0.34 [0.31, 0.37]; random forest 0.29 [0.27, 0.31]; gradient boosting 0.27 [0.24, 0.32]  (n 262)
+    (ii) ratios                                     : logistic 0.35 [0.31, 0.38]; random forest 0.39 [0.33, 0.47]; gradient boosting 0.30 [0.20, 0.40]  (n 262)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.30 [0.27, 0.33]; random forest 0.28 [0.27, 0.31]; gradient boosting 0.27 [0.25, 0.28]  (n 262)
+    (v) spread across subcarriers                   : logistic 0.23 [0.12, 0.40]; random forest 0.22 [0.15, 0.29]; gradient boosting 0.22 [0.12, 0.32]  (n 262)
+    (iv) plain sizes                                : logistic 0.34 [0.30, 0.37]; random forest 0.31 [0.28, 0.35]; gradient boosting 0.34 [0.30, 0.38]  (n 262)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.34 [0.30, 0.39]; random forest 0.30 [0.27, 0.33]; gradient boosting 0.32 [0.29, 0.35]  (n 262)
+
+  (b) leave Our house out (train on the other buildings)
+    (i) shape in time                               : logistic 0.34 [0.31, 0.37]; random forest 0.29 [0.27, 0.31]; gradient boosting 0.27 [0.24, 0.32]  (n 262)
+    (ii) ratios                                     : logistic 0.35 [0.31, 0.38]; random forest 0.39 [0.33, 0.47]; gradient boosting 0.30 [0.20, 0.40]  (n 262)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.30 [0.27, 0.33]; random forest 0.28 [0.27, 0.31]; gradient boosting 0.27 [0.25, 0.28]  (n 262)
+    (v) spread across subcarriers                   : logistic 0.23 [0.12, 0.40]; random forest 0.22 [0.15, 0.29]; gradient boosting 0.22 [0.12, 0.32]  (n 262)
+    (iv) plain sizes                                : logistic 0.34 [0.30, 0.37]; random forest 0.31 [0.28, 0.35]; gradient boosting 0.34 [0.30, 0.38]  (n 262)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.34 [0.30, 0.39]; random forest 0.30 [0.27, 0.33]; gradient boosting 0.32 [0.29, 0.35]  (n 262)
+
+  (b) leave 3DO out (train on the other buildings)
+    (i) shape in time                               : logistic 0.48 [0.48, 0.49]; random forest 0.35 [0.34, 0.36]; gradient boosting 0.37 [0.34, 0.39]  (n 656)
+    (ii) ratios                                     : logistic 0.27 [0.25, 0.28]; random forest 0.32 [0.29, 0.34]; gradient boosting 0.32 [0.29, 0.34]  (n 656)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.34 [0.31, 0.37]; random forest 0.35 [0.32, 0.39]; gradient boosting 0.32 [0.31, 0.35]  (n 656)
+    (v) spread across subcarriers                   : logistic 0.03 [0.01, 0.04]; random forest 0.11 [0.09, 0.15]; gradient boosting 0.06 [0.04, 0.08]  (n 656)
+    (iv) plain sizes                                : logistic 0.46 [0.43, 0.48]; random forest 0.36 [0.33, 0.38]; gradient boosting 0.38 [0.35, 0.42]  (n 656)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.29 [0.26, 0.33]; random forest 0.33 [0.29, 0.37]; gradient boosting 0.31 [0.29, 0.34]  (n 656)
+
+  (c) learn on our house only, score on 3DO
+    (i) shape in time                               : logistic 0.48 [0.48, 0.49]; random forest 0.35 [0.33, 0.37]; gradient boosting 0.37 [0.36, 0.38]  (n 656)
+    (ii) ratios                                     : logistic 0.26 [0.25, 0.27]; random forest 0.32 [0.28, 0.35]; gradient boosting 0.31 [0.28, 0.33]  (n 656)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.34 [0.32, 0.36]; random forest 0.36 [0.32, 0.40]; gradient boosting 0.32 [0.30, 0.36]  (n 656)
+    (v) spread across subcarriers                   : logistic 0.02 [0.01, 0.03]; random forest 0.09 [0.07, 0.11]; gradient boosting 0.07 [0.05, 0.08]  (n 656)
+    (iv) plain sizes                                : logistic 0.49 [0.48, 0.49]; random forest 0.29 [0.26, 0.33]; gradient boosting 0.38 [0.35, 0.41]  (n 656)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.29 [0.27, 0.32]; random forest 0.32 [0.30, 0.35]; gradient boosting 0.25 [0.25, 0.26]  (n 656)
+
+  (d1) our round 1 alone -> round 2
+    (i) shape in time                               : logistic 0.44 [0.34, 0.58]; random forest 0.43 [0.37, 0.50]; gradient boosting 0.39 [0.30, 0.44]  (n 80)
+    (ii) ratios                                     : logistic 0.60 [0.45, 0.75]; random forest 0.60 [0.49, 0.73]; gradient boosting 0.60 [0.53, 0.68]  (n 80)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.48 [0.36, 0.60]; random forest 0.57 [0.48, 0.69]; gradient boosting 0.55 [0.47, 0.65]  (n 80)
+    (v) spread across subcarriers                   : logistic 0.43 [0.38, 0.46]; random forest 0.39 [0.27, 0.52]; gradient boosting 0.41 [0.36, 0.47]  (n 80)
+    (iv) plain sizes                                : logistic 0.74 [0.64, 0.86]; random forest 0.67 [0.57, 0.78]; gradient boosting 0.71 [0.59, 0.86]  (n 80)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.53 [0.42, 0.67]; random forest 0.57 [0.49, 0.67]; gradient boosting 0.59 [0.50, 0.69]  (n 80)
+
+  (d2) our round 1 + all public buildings -> round 2
+    (i) shape in time                               : logistic 0.35 [0.28, 0.43]; random forest 0.22 [0.16, 0.28]; gradient boosting 0.22 [0.14, 0.29]  (n 80)
+    (ii) ratios                                     : logistic 0.38 [0.31, 0.44]; random forest 0.46 [0.37, 0.57]; gradient boosting 0.44 [0.35, 0.55]  (n 80)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.45 [0.38, 0.49]; random forest 0.45 [0.41, 0.49]; gradient boosting 0.52 [0.40, 0.60]  (n 80)
+    (v) spread across subcarriers                   : logistic 0.17 [0.03, 0.30]; random forest 0.21 [0.13, 0.29]; gradient boosting 0.26 [0.12, 0.39]  (n 80)
+    (iv) plain sizes                                : logistic 0.47 [0.43, 0.50]; random forest 0.73 [0.63, 0.84]; gradient boosting 0.70 [0.60, 0.82]  (n 80)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.41 [0.30, 0.57]; random forest 0.52 [0.42, 0.66]; gradient boosting 0.55 [0.44, 0.68]  (n 80)
+
+  (d3) our round 2 alone -> round 1
+    (i) shape in time                               : logistic 0.47 [0.38, 0.56]; random forest 0.47 [0.36, 0.60]; gradient boosting 0.43 [0.31, 0.59]  (n 74)
+    (ii) ratios                                     : logistic 0.58 [0.49, 0.67]; random forest 0.63 [0.47, 0.75]; gradient boosting 0.63 [0.55, 0.71]  (n 74)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.58 [0.49, 0.65]; random forest 0.57 [0.42, 0.74]; gradient boosting 0.50 [0.33, 0.67]  (n 74)
+    (v) spread across subcarriers                   : logistic 0.34 [0.25, 0.46]; random forest 0.24 [0.15, 0.34]; gradient boosting 0.36 [0.27, 0.44]  (n 74)
+    (iv) plain sizes                                : logistic 0.73 [0.64, 0.84]; random forest 0.58 [0.44, 0.73]; gradient boosting 0.76 [0.63, 0.87]  (n 74)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.60 [0.48, 0.70]; random forest 0.56 [0.42, 0.67]; gradient boosting 0.45 [0.38, 0.53]  (n 74)
+
+  (d4) our round 2 + all public buildings -> round 1
+    (i) shape in time                               : logistic 0.44 [0.30, 0.50]; random forest 0.37 [0.26, 0.45]; gradient boosting 0.38 [0.27, 0.47]  (n 74)
+    (ii) ratios                                     : logistic 0.29 [0.21, 0.44]; random forest 0.34 [0.21, 0.49]; gradient boosting 0.21 [0.08, 0.38]  (n 74)
+    (iii) (i)+(ii) relative to the place's empty    : logistic 0.47 [0.45, 0.50]; random forest 0.48 [0.45, 0.50]; gradient boosting 0.51 [0.48, 0.54]  (n 74)
+    (v) spread across subcarriers                   : logistic 0.20 [0.09, 0.29]; random forest 0.26 [0.18, 0.36]; gradient boosting 0.25 [0.13, 0.39]  (n 74)
+    (iv) plain sizes                                : logistic 0.50 [0.50, 0.50]; random forest 0.58 [0.39, 0.76]; gradient boosting 0.67 [0.53, 0.80]  (n 74)
+    all size-free (i)+(ii)+(iii)+(v)                : logistic 0.41 [0.36, 0.46]; random forest 0.60 [0.50, 0.70]; gradient boosting 0.45 [0.37, 0.54]  (n 74)
+
+------------------------------------------------------------------------------------------------------------------------
+PATTERNS: median per posture and building (selected features)
+------------------------------------------------------------------------------------------------------------------------
+  Our house  empty    (n  43): i_share_low +0.10, i_slope -0.04, i_acf_time +0.25, i_burst_rate +0.00, ii_fast_minus_slow +0.02, ii_smooth_share +0.18, v_participation +0.69, iii_i_share_low -0.25, iii_ii_fast_minus_slow +0.23, iv_slow -0.04
+  Our house  walking  (n 159): i_share_low +0.34, i_slope -1.08, i_acf_time +0.25, i_burst_rate +6.00, ii_fast_minus_slow -0.08, ii_smooth_share +0.91, v_participation +0.81, iii_i_share_low +2.96, iii_ii_fast_minus_slow -2.33, iv_slow +0.42
+  Our house  standing (n  66): i_share_low +0.62, i_slope -2.28, i_acf_time +0.75, i_burst_rate +1.50, ii_fast_minus_slow -0.51, ii_smooth_share +0.69, v_participation +0.77, iii_i_share_low +6.72, iii_ii_fast_minus_slow -13.26, iv_slow +0.53
+  Our house  sitting  (n  30): i_share_low +0.12, i_slope -0.14, i_acf_time +0.25, i_burst_rate +0.00, ii_fast_minus_slow +0.01, ii_smooth_share +0.11, v_participation +0.67, iii_i_share_low +0.02, iii_ii_fast_minus_slow +0.06, iv_slow -0.03
+  Our house  lying    (n  30): i_share_low +0.10, i_slope -0.01, i_acf_time +0.25, i_burst_rate +0.00, ii_fast_minus_slow +0.02, ii_smooth_share +0.07, v_participation +0.67, iii_i_share_low -0.32, iii_ii_fast_minus_slow +0.26, iv_slow -0.03
+  3DO        empty    (n 145): i_share_low +0.11, i_slope -0.06, i_acf_time +0.25, i_burst_rate +0.00, ii_fast_minus_slow +0.02, ii_smooth_share +0.07, v_participation +0.95, iii_i_share_low -0.18, iii_ii_fast_minus_slow -0.30, iv_slow -0.04
+  3DO        walking  (n 136): i_share_low +0.39, i_slope -1.15, i_acf_time +0.50, i_burst_rate +12.00, ii_fast_minus_slow +0.33, ii_smooth_share +0.97, v_participation +0.47, iii_i_share_low +6.59, iii_ii_fast_minus_slow +15.84, iv_slow +0.49
+  3DO        sitting  (n 177): i_share_low +0.36, i_slope -1.42, i_acf_time +0.50, i_burst_rate +6.00, ii_fast_minus_slow -0.33, ii_smooth_share +0.93, v_participation +0.57, iii_i_share_low +5.72, iii_ii_fast_minus_slow -18.30, iv_slow +0.56
+  3DO        lying    (n 198): i_share_low +0.34, i_slope -1.27, i_acf_time +0.50, i_burst_rate +3.00, ii_fast_minus_slow -0.36, ii_smooth_share +0.84, v_participation +0.70, iii_i_share_low +5.29, iii_ii_fast_minus_slow -20.10, iv_slow +0.47
+  Intel      empty    (n   3): i_share_low +0.15, i_slope -0.62, i_acf_time +0.25, i_burst_rate +0.00, ii_fast_minus_slow +0.02, ii_smooth_share +0.09, v_participation +0.95, iii_i_share_low -2.20, iii_ii_fast_minus_slow +10.61, iv_slow -0.03
+  Intel      sitting  (n   9): i_share_low +0.11, i_slope -0.49, i_acf_time +0.25, i_burst_rate +0.00, ii_fast_minus_slow -0.02, ii_smooth_share +0.14, v_participation +0.95, iii_i_share_low -2.66, iii_ii_fast_minus_slow -10.71, iv_slow +0.03

@@ -1,0 +1,19 @@
+====================================================================================================
+R4, SIDE STUDY: PRESENCE MEMORY ON 21 DECEMBER (hold the last room; exit on the hallway side)
+====================================================================================================
+  still steps held (at least 80 % of windows in the step's room): 26 of 36  [Study 1b / amendment 3: 11-16 of 36]
+    not held: #4 Room C standing: 0.00 (state mostly nobody)
+    not held: #8 Room C lying: 0.00 (state mostly nobody)
+    not held: #19 Room B sitting: 0.00 (state mostly Room C)
+    not held: #20 Room C standing: 0.00 (state mostly nobody)
+    not held: #22 Room C sitting: 0.00 (state mostly nobody)
+    not held: #25 Room C lying: 0.00 (state mostly nobody)
+    not held: #39 Room C standing C1: 0.00 (state mostly nobody)
+    not held: #42 Room C standing C2: 0.00 (state mostly nobody)
+    not held: #59 Room C standing C3: 0.00 (state mostly nobody)
+    not held: #65 Room B standing B3: 0.00 (state mostly Room A)
+  nobody-home recordings: a room claimed in 1.00 of 66 windows  [every holding tracker on 22 December: 1.00]
+    #1 (baseline): claimed 1.00 of 22 (state at the start: Room B)
+    #2 (test): claimed 1.00 of 22 (state at the start: Room A)
+    #33 (test): claimed 1.00 of 22 (state at the start: Room B)
+  walking steps (check): state = the step's room in 0.94 of windows

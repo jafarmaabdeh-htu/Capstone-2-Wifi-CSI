@@ -1,0 +1,17 @@
+C8: THE FRACTION f OF THE WALK-BASED CUT e + f x (w - e), chosen leaving one data set out (our house across sessions only)
+  along the grid, balanced accuracy (walking recall):
+    Our house        f 0.1: 0.96 (0.94)  f 0.15: 0.96 (0.93)  f 0.2: 0.95 (0.92)  f 0.25: 0.95 (0.91)  f 0.3: 0.89 (0.79)  f 0.4: 0.89 (0.78)  f 0.5: 0.87 (0.74)  | 0.05: 0.96 (0.93)
+    3DO              f 0.1: 0.74 (1.00)  f 0.15: 0.77 (1.00)  f 0.2: 0.83 (1.00)  f 0.25: 0.86 (1.00)  f 0.3: 0.91 (1.00)  f 0.4: 0.98 (1.00)  f 0.5: 1.00 (1.00)  | 0.05: 0.74 (1.00)
+    TU Wien 8021099  f 0.1: 0.82 (1.00)  f 0.15: 0.88 (1.00)  f 0.2: 0.94 (1.00)  f 0.25: 0.98 (1.00)  f 0.3: 1.00 (1.00)  f 0.4: 0.99 (0.98)  f 0.5: 0.98 (0.96)  | 0.05: 0.89 (1.00)
+    Wallhack1.8k     f 0.1: 1.00 (1.00)  f 0.15: 1.00 (1.00)  f 0.2: 1.00 (1.00)  f 0.25: 1.00 (1.00)  f 0.3: 1.00 (1.00)  f 0.4: 1.00 (1.00)  f 0.5: 1.00 (1.00)  | 0.05: 1.00 (1.00)
+    WiMANS           f 0.1: 0.75 (1.00)  f 0.15: 0.76 (1.00)  f 0.2: 0.78 (1.00)  f 0.25: 0.79 (1.00)  f 0.3: 0.80 (1.00)  f 0.4: 0.80 (1.00)  f 0.5: 0.81 (1.00)  | 0.05: 0.70 (1.00)
+
+  per data set: chosen f (from the others) / 0.5 / 0.05 -> walking recall, resting or standing windows called walking (mean per place or pair), balanced
+    Our house        chosen f 0.5: recall 0.74, called walking 0.0 of 20, balanced 0.87 | f 0.5: 0.74, 0.0, 0.87 | 0.05: 0.93, 0.8, 0.96
+    3DO              chosen f 0.25: recall 1.00, called walking 10.7 of 39, balanced 0.86 | f 0.5: 1.00, 0.0, 1.00 | 0.05: 1.00, 20.3, 0.74
+    TU Wien 8021099  chosen f 0.5: recall 0.96, called walking 0.0 of 44, balanced 0.98 | f 0.5: 0.96, 0.0, 0.98 | 0.05: 1.00, 10.0, 0.89
+    Wallhack1.8k     chosen f 0.4: recall 1.00, called walking 0.0 of 12, balanced 1.00 | f 0.5: 1.00, 0.0, 1.00 | 0.05: 1.00, 0.0, 1.00
+    WiMANS           chosen f 0.4: recall 1.00, called walking 24.7 of 63, balanced 0.80 | f 0.5: 1.00, 23.3, 0.81 | 0.05: 1.00, 37.7, 0.70
+  mean over data sets, chosen f: 0.903
+  mean over data sets, f 0.5   : 0.933
+  mean over data sets, 0.05    : 0.857

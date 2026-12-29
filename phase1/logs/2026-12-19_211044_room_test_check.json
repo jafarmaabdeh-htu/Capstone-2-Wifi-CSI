@@ -1,0 +1,61 @@
+{
+  "result": true,
+  "board": {
+    "fw": "csi_rx",
+    "ver": "0.3.1",
+    "idf": "v5.5.6",
+    "board_mac": "88:13:bf:00:26:28",
+    "n_tx": "3",
+    "tx_macs": "1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03",
+    "tx_rate_hz": "50",
+    "channel": "6",
+    "bw": "HT20",
+    "lltf": "1",
+    "htltf": "1",
+    "ltf_merge": "0",
+    "chan_filter": "0",
+    "payload": "CSI2",
+    "serial_format": "3",
+    "country": "01",
+    "country_channels": "1-11",
+    "survey_aps_found": "8",
+    "status": "streaming"
+  },
+  "rx_alive": true,
+  "expect_hz": 50.0,
+  "tx": {
+    "1": {
+      "heard": true,
+      "packets": 484,
+      "rate": 48.4,
+      "loss": 0.032,
+      "reboots": 0,
+      "rssi": -50.1,
+      "ok": true,
+      "fails": []
+    },
+    "2": {
+      "heard": true,
+      "packets": 491,
+      "rate": 49.0,
+      "loss": 0.02,
+      "reboots": 0,
+      "rssi": -45.5,
+      "ok": true,
+      "fails": []
+    },
+    "3": {
+      "heard": true,
+      "packets": 494,
+      "rate": 49.5,
+      "loss": 0.01,
+      "reboots": 0,
+      "rssi": -43.1,
+      "ok": true,
+      "fails": []
+    }
+  },
+  "fails": [],
+  "serial_lines": 1525,
+  "bad_lines": 0
+}

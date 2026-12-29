@@ -1,0 +1,65 @@
+{
+  "description": "Room demo: places taught on the new site. 'pattern' is the mean of (log link score - mean log score) per TX while walking there (docs/demo_room.md).",
+  "places": {
+    "Room A": {
+      "pattern": {
+        "1": 0.3803,
+        "2": 0.3348,
+        "3": -0.7151
+      },
+      "frames": 51,
+      "frames_total": 145,
+      "frames_above_threshold": 51,
+      "spread": 0.327,
+      "taught_at": "2026-12-19T21:28:24",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    },
+    "Room B": {
+      "pattern": {
+        "1": 0.1306,
+        "2": 0.5621,
+        "3": -0.6927
+      },
+      "frames": 105,
+      "frames_total": 145,
+      "frames_above_threshold": 105,
+      "spread": 0.461,
+      "taught_at": "2026-12-19T21:28:50",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    },
+    "Room C": {
+      "pattern": {
+        "1": 0.2062,
+        "2": 0.0311,
+        "3": -0.2373
+      },
+      "frames": 145,
+      "frames_total": 145,
+      "frames_above_threshold": 1,
+      "spread": 0.177,
+      "taught_at": "2026-12-19T21:29:15",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    },
+    "Hallway": {
+      "pattern": {
+        "1": 0.3511,
+        "2": 0.3254,
+        "3": -0.6765
+      },
+      "frames": 117,
+      "frames_total": 145,
+      "frames_above_threshold": 117,
+      "spread": 0.37,
+      "taught_at": "2026-12-19T21:29:40",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    }
+  }
+}

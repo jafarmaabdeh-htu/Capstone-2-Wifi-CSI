@@ -1,0 +1,45 @@
+==============================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT. It only shows that the frozen code runs end to end.
+Frozen analysis of block F: 2026-12-21_223210_session.json
+==============================================================================================================
+packet loss per step, orange / white / yellow (reported; the primary reading excludes nothing): F1 1%/1%/1%; F2|0 1%/1%/1%; F2|1 1%/1%/1%; F2|2 1%/1%/2%; F2|3 1%/0%/1%; F3 1%/1%/1%; F4 1%/1%/0%; F5 1%/0%/0%; F6 1%/0%/0%; F11 1%/1%/1%; F12 1%/2%/2%; F21 2%/1%/2%; F22 1%/1%/1%
+
+=== BLOCK F, the second place: the fixed rules only; nothing is fitted except what rule H's definition needs (its calibration walk)
+  lost (declared): F7 (2026-12-21 has fewer walks than block F (dry run)), F8 (2026-12-21 has fewer walks than block F (dry run)), F9 (2026-12-21 has fewer walks than block F (dry run)), F10 (2026-12-21 has fewer walks than block F (dry run)), F13 (2026-12-21 has fewer walks than block F (dry run)), F14 (2026-12-21 has fewer walks than block F (dry run)), F15 (2026-12-21 has fewer walks than block F (dry run)), F16 (2026-12-21 has fewer walks than block F (dry run)), F17 (2026-12-21 has fewer walks than block F (dry run)), F18 (2026-12-21 has fewer walks than block F (dry run)), F19 (2026-12-21 has fewer walks than block F (dry run)), F20 (2026-12-21 has fewer walks than block F (dry run))
+  V1 thresholds from the place's baseline F1 (39 windows): fast +0.0147, slow +0.0596
+  J1b-z (the HEADLINE reading: no baseline):
+    strongest-board room, room walks called walking and named right: 3/3 (needs 3): PASS
+    walks called walking: 4/4 (needs 4): PASS
+    Empty tests without a false alarm (60-110 s): 2/2 (needs all): PASS | false alarms over every 50 s window from 60 s of the Empty tests: 0 of 8 (0.0 %, exact 95 % interval 0.0-36.9 %): THE NUMBER TO QUOTE for false alarms at a new place
+    per step: F3 Room A -> walking (Room A); F4 Hallway -> walking (Room C); F5 Room C -> walking (Room C); F6 Room B -> walking (Room B); F11 Empty -> not present; F22 Empty -> not present
+    secondary reading (steps or windows with a link above 10 % loss left out; descriptive, no verdict): room 3 of 3; walking 4 of 4; Empty tests without a false alarm 2 of 2; window false alarms 0 of 8
+  V1 (with the place baseline F1):
+    strongest-board room, room walks called walking and named right: 3/3 (needs 3): PASS
+    walks called walking: 4/4 (needs 4): PASS
+    Empty tests without a false alarm (60-110 s): 2/2 (needs all): PASS | false alarms over every 50 s window from 60 s of the Empty tests: 0 of 8 (0.0 %, exact 95 % interval 0.0-36.9 %): THE NUMBER TO QUOTE for false alarms at a new place
+    per step: F3 Room A -> walking (Room A); F4 Hallway -> walking (Room C); F5 Room C -> walking (Room C); F6 Room B -> walking (Room B); F11 Empty -> not present; F22 Empty -> not present
+    secondary reading (steps or windows with a link above 10 % loss left out; descriptive, no verdict): room 3 of 3; walking 4 of 4; Empty tests without a false alarm 2 of 2; window false alarms 0 of 8
+  strongest board of every walk, whatever the activity call (secondary): F3 Room A->Room A, F4 Hallway->Room C, F5 Room C->Room C, F6 Room B->Room B
+  rule H (h = 0.35; the page's place vector replayed at 423629a; each walk named by the majority of its 0.5 s windows in 10-60 s):
+    PRIMARY, ranks among the calibration walk's windows alone (243 windows): 4/4 walks right (needs 3); per place Hallway 1/1, Room A 1/1, Room B 1/1, Room C 1/1 (each needs 2 of 4): PASS
+      F3 Room A->Room A, F4 Hallway->Hallway, F5 Room C->Room C, F6 Room B->Room B
+    secondary, ranks among all walking windows of the place (no labels) (1191 windows): 4/4 walks right (needs 3); per place Hallway 1/1, Room A 1/1, Room B 1/1, Room C 1/1 (each needs 2 of 4): (no verdict)
+      F3 Room A->Room A, F4 Hallway->Hallway, F5 Room C->Room C, F6 Room B->Room B
+  descriptive (F10, no pass mark): natural sitting against the Empty tests, block A's measures on 120 s chunks from 60 s
+    projection: sitting F12 +0.078; F21 +0.265 | Empty F11 +0.005, +0.027; F22 +0.066, +0.024 | AUC 1.000
+    plain slow: sitting F12 -0.006; F21 +0.030 | Empty F11 -0.019, -0.025; F22 -0.024, -0.027 | AUC 1.000
+    cold start (J1b-z on the projection, chunks at z > 5): sitting 1/2, Empty 0/4
+    room of a sitter (own board highest of 3, median projection over the chunks): F12 Room A: Room A; F21 Room C: Room C
+    time to detect (J1b-z on the projection over the first T s after the first 60 s): 30 s: sitting 1/2, Empty 0/2; 60 s: sitting 1/2, Empty 0/2; 120 s: sitting 0/0, Empty 0/2; 300 s: sitting 0/0, Empty 0/0
+  descriptive (F11, no rule): each board's fast statistic (10-60 s), median over the shared-space walks against the room walks: orange 0.733 against 0.169; white 0.713 against 0.132; yellow 0.621 against 0.109
+
+=== LOSS REDOS (the rule of about 09:20): every original recorded again for loss, next to its redo; the redo is the one scored
+  none
+note: step F1 (#1) lasted 300 s, registered 600 s (dry run)
+note: step F11 (#2) lasted 300 s, registered 600 s (dry run)
+note: step F12 (#3) lasted 120 s, registered 600 s (dry run)
+note: step F21 (#11) lasted 120 s, registered 600 s (dry run)
+note: step F22 (#33) lasted 300 s, registered 600 s (dry run)
+
+DRY RUN ON OLD DATA. NOT A RESULT.
+exit 0

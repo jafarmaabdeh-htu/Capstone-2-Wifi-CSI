@@ -1,0 +1,39 @@
+E-G. THE BREATHING-BAND PEAK BETWEEN THE CUED MOVEMENTS (orange; plan addendum 2, 9da6ecd)
+
+E. COULD 21 DECEMBER HAVE SEEN THE SAME PEAK?
+  null amplitudes: 24 December's gated empties (used below) 2.05e-03 1.39e-03 1.26e-03 1.77e-03 1.10e-03 1.25e-03; every night's gated empties (L2's null set) 2.41e-03 1.42e-03 1.22e-03 2.11e-03 1.27e-03 1.37e-03
+  PM_sit: fitted amplitude per series (median over windows) 1.96e-02 6.35e-03 2.19e-03 1.90e-02 6.80e-03 3.61e-03; gated nulls 2.05e-03 1.39e-03 1.26e-03 1.77e-03 1.10e-03 1.25e-03; excess 1.95e-02 6.20e-03 1.79e-03 1.89e-02 6.72e-03 3.39e-03 (RMS 1.18e-02)
+  PM_lie: fitted amplitude per series (median over windows) 1.60e-02 1.51e-02 4.34e-03 1.79e-02 1.60e-02 4.51e-03; gated nulls 2.05e-03 1.39e-03 1.26e-03 1.77e-03 1.10e-03 1.25e-03; excess 1.59e-02 1.50e-02 4.16e-03 1.78e-02 1.59e-02 4.33e-03 (RMS 1.34e-02)
+  injection: PM_lie's excess per series, in phase, at 0.24 Hz; S1 against 68 uninjected null windows of every night (99th pct 7.80)
+    no tone           : 21 Dec lying: AUC 0.59, above the 99th pct 0/12, peaks within 0.02 Hz of 0.24 2/12; 21 Dec empties: AUC 0.47, above the 99th pct 0/21, peaks within 0.02 Hz of 0.24 7/21
+    half              : 21 Dec lying: AUC 1.00, above the 99th pct 12/12, peaks within 0.02 Hz of 0.24 12/12; 21 Dec empties: AUC 1.00, above the 99th pct 21/21, peaks within 0.02 Hz of 0.24 21/21
+    the measured size : 21 Dec lying: AUC 1.00, above the 99th pct 12/12, peaks within 0.02 Hz of 0.24 12/12; 21 Dec empties: AUC 1.00, above the 99th pct 21/21, peaks within 0.02 Hz of 0.24 21/21
+    twice             : 21 Dec lying: AUC 1.00, above the 99th pct 12/12, peaks within 0.02 Hz of 0.24 12/12; 21 Dec empties: AUC 1.00, above the 99th pct 21/21, peaks within 0.02 Hz of 0.24 21/21
+  orange's band level (mean unwhitened power 0.15-0.50 Hz of its six series, dB) in each night's empty windows:
+    2026-12-24_205425 (out of the building; Wi-Fi off): -41.0 dB over 26 windows (spread 3.5)
+    2026-12-21_223210 (user upstairs; Wi-Fi on): -39.8 dB over 14 windows (spread 1.2)
+    2026-12-21_223210 (user upstairs; Wi-Fi off): -39.2 dB over 7 windows (spread 1.8)
+    2026-12-20_222340 (user upstairs; Wi-Fi not recorded): -41.5 dB over 7 windows (spread 0.5)
+    2026-12-20_013941 (user upstairs; Wi-Fi not recorded): -40.1 dB over 7 windows (spread 2.7)
+    2026-12-20_020702 (user upstairs; Wi-Fi not recorded): -39.7 dB over 7 windows (spread 2.4)
+    21 Dec natural lying (Wi-Fi on): -38.9 dB over 12 windows
+    24 Dec PM_sit, gated: -32.8 dB (gated windows hold fewer samples; compare with 24 Dec's gated nulls below)
+    24 Dec PM_lie, gated: -30.1 dB (gated windows hold fewer samples; compare with 24 Dec's gated nulls below)
+    24 Dec gated nulls: -43.6 dB
+
+F. IS IT ONE RHYTHM? orange's peak frequency from independent halves (agreement within 0.02 Hz)
+  legacy against HT: PM_lie 8/11 (0.73); PM_sit 10/11 (0.91); null 33/136 (0.24)
+    PM_lie: legacy 0.212 0.221 0.150 0.163 0.233 0.200 0.150 0.267 0.212 0.221 0.275 | HT 0.150 0.221 0.150 0.163 0.225 0.275 0.150 0.254 0.342 0.233 0.279
+    PM_sit: legacy 0.229 0.150 0.150 0.171 0.212 0.283 0.229 0.167 0.225 0.188 0.154 | HT 0.229 0.150 0.150 0.188 0.212 0.283 0.221 0.167 0.221 0.212 0.154
+  odd against even: PM_lie 8/11 (0.73); PM_sit 9/11 (0.82); null 55/136 (0.40)
+    PM_lie: odd 0.212 0.221 0.150 0.158 0.233 0.271 0.150 0.258 0.212 0.367 0.275 | even 0.212 0.221 0.150 0.163 0.212 0.279 0.163 0.258 0.342 0.233 0.287
+    PM_sit: odd 0.229 0.150 0.229 0.171 0.212 0.292 0.225 0.171 0.217 0.212 0.154 | even 0.229 0.150 0.338 0.175 0.212 0.283 0.225 0.200 0.225 0.212 0.154
+  peaks inside 0.21-0.28 Hz: gated nulls 0.19 of windows (an even spread would give 0.20)
+    PM_lie: 8/11; chance of at least 8 of 11: even spread 0.0002, nulls' own rate 0.0002 (windows overlap by half: not independent)
+    PM_sit: 5/11; chance of at least 5 of 11: even spread 0.0504, nulls' own rate 0.0423 (windows overlap by half: not independent)
+    7 of 10: even spread 0.0009, nulls' own rate 0.0006
+
+G. DOES THE PEAK NEED THE MOVEMENTS? R^2 at the window's peak on orange's first component: (i) one running phase, (ii) a phase restarting at each cue, (iii) free phases per gap
+  PM_lie: 9 windows (2 ambiguous set apart); running better than cue-locked in 4/9; median R^2 running 0.081, cue-locked 0.049, free 0.311; ratios to free 0.24 / 0.08
+  PM_sit: 8 windows (3 ambiguous set apart); running better than cue-locked in 6/8; median R^2 running 0.078, cue-locked 0.029, free 0.328; ratios to free 0.24 / 0.15
+  gated nulls: 35 windows (17 ambiguous set apart); running better than cue-locked in 29/35; median R^2 running 0.023, cue-locked 0.006, free 0.048; ratios to free 0.45 / 0.16

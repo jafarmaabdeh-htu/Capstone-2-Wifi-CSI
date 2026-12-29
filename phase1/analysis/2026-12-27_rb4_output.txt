@@ -1,0 +1,8 @@
+RB-4, after the test (plan 0b95e6c). Windows from second 30, yellow alone.
+
+   L   line dB (windows) | registered rules: empty or not / walking / five classes / NO ANSWER | improved model (LORO): empty or not / walking / five classes
+   10 s    +nan (  0)     | 12/28 / 12/28 / 12/28 / 16            | features not computable on this window
+   20 s   -6.75 (154)     | 23/28 / 28/28 / 21/28 / 0            | 27/28 / 28/28 / 23/28 (inner choices ['C2', 'C5', 'C2', 'C2'])
+   30 s   -9.49 (149)     | 24/28 / 28/28 / 22/28 / 0            | 27/28 / 28/28 / 24/28 (inner choices ['C5', 'C3', 'C5', 'C2'])
+   50 s  -11.17 (139)     | 27/28 / 27/28 / 21/28 / 0            | 28/28 / 28/28 / 25/28 (inner choices ['C2', 'C2', 'C3', 'C2'])
+   70 s  -12.16 (129)     | 27/28 / 27/28 / 19/28 / 0            | 28/28 / 28/28 / 28/28 (inner choices ['C3', 'C5', 'C5', 'C5'])

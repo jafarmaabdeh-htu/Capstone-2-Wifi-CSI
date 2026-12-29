@@ -1,0 +1,5 @@
+office: empty level e +0.537, walk level w +0.789; scored 4 walking against 22 resting or empty windows
+  0.05    cut +0.050: walking found 4/4; called walking: sitting 6/6, standing 6/6, lying 6/6, nobody 2/4; balanced 0.55
+  f 0.5   cut +0.663: walking found 4/4; called walking: sitting 0/6, standing 6/6, lying 0/6, nobody 1/4; balanced 0.84
+  f 0.25  cut +0.600: walking found 4/4; called walking: sitting 0/6, standing 6/6, lying 0/6, nobody 1/4; balanced 0.84
+  median fast per label: {'clapping': 0.797, 'jump': 0.816, 'lying': 0.216, 'nobody': 0.446, 'run': 0.793, 'sitting': 0.317, 'squat': 0.901, 'standing': 0.861, 'stretching': 0.527, 'walking': 0.781, 'wave hands': 0.91, 'wiping': 0.899}

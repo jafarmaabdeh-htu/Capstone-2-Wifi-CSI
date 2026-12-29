@@ -1,0 +1,36 @@
+==============================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT. The stand-ins are 2-minute steps, not 20 minutes; it only shows that the code runs.
+Block L, a long lying test with a high board: 2026-12-21_223210_session.json; white's measured height: stand-in (about 1.0) m
+==============================================================================================================
+packets a second and loss per row and link (orange / white / yellow):
+  L0 (#24, teach Room B standing, 120 s): orange 99/s, loss 1.4 %; white 99/s, loss 1.1 %; yellow 98/s, loss 1.9 %
+  L1 (#16, teach Room B lying, 120 s): orange 97/s, loss 3.4 %; white 99/s, loss 1.1 %; yellow 98/s, loss 1.9 %
+  L2 (#33, test  empty, 300 s): orange 99/s, loss 1.0 %; white 99/s, loss 0.9 %; yellow 99/s, loss 1.4 %
+  L3 (#30, teach Room B standing, 120 s): orange 99/s, loss 0.9 %; white 100/s, loss 0.2 %; yellow 100/s, loss 0.5 %
+  (dry run: a stand-in is too short for windows from 60 s; read from 20 s)
+
+per link: whole recordings (L1 and L2 from 60 s to the end; L0 and L3 from 10 s) with J1b-z z; 100 s windows of L1 against L2
+  white (PRIMARY: the projection)
+     projection       : L0 +0.8514, z +27.8 | whole L1 -0.1249, z -2.6 | whole L2 +0.0574, z +5.8; no excess of L1 over L2
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 0.00; V1-style cut from L2 +0.2029, L1 windows above it 0 of 1 | L3 (white back on the door) +0.8746, z +24.4
+     plain slow       : L0 +0.5434, z +25.0 | whole L1 -0.0377, z +0.1 | whole L2 -0.0456, z -0.4; excess L1 minus L2 in m -21.4 dB
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 1.00; V1-style cut from L2 -0.0018, L1 windows above it 0 of 1 | L3 (white back on the door) +0.6179, z +18.4
+     beta (projected) : L0 +16.1324 | whole L1 +4.0025 | whole L2 +2.5247
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 1.00; V1-style cut from L2 +6.1499, L1 windows above it 0 of 1 | L3 (white back on the door) +17.0483
+  orange (descriptive)
+     projection       : L0 +0.5887, z +26.9 | whole L1 -0.0035, z +1.4 | whole L2 -0.0266, z +0.9; excess L1 minus L2 in m -16.5 dB
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 0.50; V1-style cut from L2 +0.0879, L1 windows above it 0 of 1 | L3 (white back on the door) +0.5885, z +22.2
+     plain slow       : L0 +0.4383, z +19.3 | whole L1 -0.0261, z +1.2 | whole L2 -0.0336, z +0.9; excess L1 minus L2 in m -21.5 dB
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 0.50; V1-style cut from L2 +0.0747, L1 windows above it 0 of 1 | L3 (white back on the door) +0.2536, z +18.0
+     beta (projected) : L0 +10.6797 | whole L1 +2.7483 | whole L2 +3.4719
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 1.00; V1-style cut from L2 +2.4437, L1 windows above it 1 of 1 | L3 (white back on the door) +10.0357
+  yellow (descriptive)
+     projection       : L0 +0.5832, z +23.4 | whole L1 -0.0611, z -0.8 | whole L2 -0.0240, z +1.2; no excess of L1 over L2
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 0.00; V1-style cut from L2 +0.1047, L1 windows above it 0 of 1 | L3 (white back on the door) +0.3332, z +13.4
+     plain slow       : L0 +0.1156, z +12.0 | whole L1 -0.0521, z -1.1 | whole L2 -0.0322, z +1.1; no excess of L1 over L2
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 0.00; V1-style cut from L2 -0.0172, L1 windows above it 0 of 1 | L3 (white back on the door) +0.0096, z +3.4
+     beta (projected) : L0 +9.0581 | whole L1 +2.5539 | whole L2 +2.9086
+                        100 s windows: L1 1, L2 2; AUC (L1 above L2) 1.00; V1-style cut from L2 +3.6144, L1 windows above it 0 of 1 | L3 (white back on the door) +6.2162
+
+OUTCOME (white's projection, the rule fixed with section L): CANNOT TELL: L1 holds 60 s after its first 60 s (under 600); L2 holds 240 s after its first 60 s (under 600)   [DRY RUN: meaningless]
+exit 0

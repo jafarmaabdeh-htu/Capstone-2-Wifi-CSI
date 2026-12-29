@@ -1,0 +1,28 @@
+THE CHECKS OF 04:32 (geometry and empty recordings only)
+
+(1) MIRROR POINTS ON THE LYING TRUNK IN BLOCK D (body along y 2.2, axis 0.85 m, trunk 0.3-1.0 m from the head end at x -0.05)
+  boards at 1.0 m, pink (-2.0, -0.30, 0.75): white +0.29 / -0.25, mirror point at x = -0.70; orange +0.34 / -0.15, mirror point at x = -0.82
+  boards at 1.0 m, pink (-1.0, -0.30, 0.75): white -0.01 / -0.62, none; orange +0.04 / -0.53, mirror point at x = -0.39
+  boards at 1.0 m, pink (-0.6, -0.30, 0.75): white -0.17 / -0.78, none; orange -0.11 / -0.69, none
+  boards at 1.95 m, pink (-2.0, -0.30, 0.75): white +0.34 / -0.16, mirror point at x = -0.81; orange +0.37 / -0.10, mirror point at x = -0.90
+  boards at 1.95 m, pink (-1.0, -0.30, 0.75): white +0.04 / -0.54, mirror point at x = -0.39; orange +0.07 / -0.48, mirror point at x = -0.43
+  boards at 1.95 m, pink (-0.6, -0.30, 0.75): white -0.12 / -0.69, none; orange -0.08 / -0.63, none
+
+(2) WALLS (two-leg model, plan view; wall 10 dB, door 3 dB): direct path and echo legs via a lying chest (-0.55, 2.2)
+  block D, white on its door, pink at the foot end (-2.0, -0.3): direct 13 dB; echo legs 3 + 10 = 13 dB; echo minus direct +0 dB
+  block D, pink across from the bed's middle (-1.0, -0.05): direct 13 dB; echo legs 3 + 10 = 13 dB; echo minus direct +0 dB
+  block D, orange, pink at the foot end: direct 23 dB; echo legs 13 + 10 = 23 dB; echo minus direct +0 dB
+  present layout, white: direct 10 dB; echo legs 3 + 20 = 23 dB; echo minus direct +13 dB
+  present layout, orange: direct 10 dB; echo legs 13 + 20 = 33 dB; echo minus direct +23 dB
+  Room B test, white behind the head (0.05, 2.10), pink (-2.00, -0.05): direct 20 dB; echo legs 10 + 10 = 20 dB; echo minus direct +0 dB
+
+(3) ONE KNIFE EDGE, THE ROOM B TEST (white (0.05, 2.10, 0.90), pink (-2.00, -0.05, 0.75); chest top 0.70 + 0.22 m)
+  chest top 0.90 m, line at 0.856 m there (d1 0.87, d2 2.10 m): v +0.22, level -8.0 dB against the empty bed; 5 mm rise 0.22 dB = -32 dB re the received amplitude = -40 dB re the free path
+  chest top 0.92 m, line at 0.856 m there (d1 0.87, d2 2.10 m): v +0.33, level -8.8 dB against the empty bed; 5 mm rise 0.22 dB = -32 dB re the received amplitude = -41 dB re the free path
+  chest top 0.95 m, line at 0.856 m there (d1 0.87, d2 2.10 m): v +0.48, level -10.1 dB against the empty bed; 5 mm rise 0.21 dB = -32 dB re the received amplitude = -43 dB re the free path
+
+(4) S14's FINE LEVEL IN 24 DECEMBER'S NOBODY-HOME RECORDINGS (from 60 s; DM Empty tests from 30 s): SD in dB
+  segment 1 (600 s): white per packet 0.78 (0.78 after the high-pass), per 4 Hz block 0.154; yellow per packet 0.93 (0.90 after the high-pass), per 4 Hz block 0.192; orange per packet 0.36 (0.36 after the high-pass), per 4 Hz block 0.073
+  segment 20 (120 s): white per packet 0.80 (0.80 after the high-pass), per 4 Hz block 0.150; yellow per packet 0.67 (0.66 after the high-pass), per 4 Hz block 0.130; orange per packet 1.80 (1.80 after the high-pass), per 4 Hz block 0.341
+  segment 33 (120 s): white per packet 0.87 (0.87 after the high-pass), per 4 Hz block 0.164; yellow per packet 0.74 (0.74 after the high-pass), per 4 Hz block 0.143; orange per packet 1.16 (1.16 after the high-pass), per 4 Hz block 0.227
+  segment 40 (300 s): white per packet 0.74 (0.74 after the high-pass), per 4 Hz block 0.150; yellow per packet 0.55 (0.55 after the high-pass), per 4 Hz block 0.106; orange per packet 0.63 (0.63 after the high-pass), per 4 Hz block 0.125

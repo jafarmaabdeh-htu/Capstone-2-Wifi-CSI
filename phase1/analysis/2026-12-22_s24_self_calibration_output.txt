@@ -1,0 +1,110 @@
+S24 (exploratory; plan da0c35b)
+
+  pool 3DO d1: 18 recordings, 994 windows (83 min of starts), of them empty 333 (34 %)
+  pool 3DO d2: 18 recordings, 1147 windows (96 min of starts), of them empty 333 (29 %)
+  pool 3DO d3: 15 recordings, 1008 windows (84 min of starts), of them empty 333 (33 %)
+  pool Wallhack LOS/BQ: 11 recordings, 276 windows (23 min of starts), of them empty 112 (41 %)
+  pool Wallhack LOS/PIFA: 11 recordings, 278 windows (23 min of starts), of them empty 112 (40 %)
+  pool Wallhack NLOS/BQ: 11 recordings, 272 windows (23 min of starts), of them empty 112 (41 %)
+  pool Wallhack NLOS/PIFA: 11 recordings, 270 windows (22 min of starts), of them empty 112 (41 %)
+  pool ours 2026-12-20_013941: 3 recordings, 93 windows (8 min of starts), of them empty 51 (55 %)
+  pool ours 2026-12-20_020702: 9 recordings, 267 windows (22 min of starts), of them empty 51 (19 %)
+  pool ours 2026-12-20_222340: 16 recordings, 96 windows (8 min of starts), of them empty 60 (62 %)
+  pool ours 2026-12-21_223210: 60 recordings, 636 windows (53 min of starts), of them empty 153 (24 %)
+
+=== empty time kept in the pool: all
+  ours:
+    V1, labelled baseline: empty 0 of 8 (0 %, 0-37); walking 20 of 23 (87 %, 66-97); standing 23 of 24 (96 %, 79-100); sitting 0 of 6 (0 %, 0-46); lying 0 of 6 (0 %, 0-46)
+    (i) quietest 5 min: empty 0 of 8 (0 %, 0-37); walking 20 of 23 (87 %, 66-97); standing 23 of 24 (96 %, 79-100); sitting 0 of 6 (0 %, 0-46); lying 0 of 6 (0 %, 0-46)
+        chosen: 2026-12-20_013941: 100 % empty (empty 51); thresholds fast -0.004, slow +0.117 | 2026-12-20_020702: 100 % empty (empty 51); thresholds fast +0.007, slow +0.051 | 2026-12-20_222340: 100 % empty (empty 51); thresholds fast +0.000, slow +0.083 | 2026-12-21_223210: 100 % empty (empty 51); thresholds fast +0.014, slow +0.060
+    (ii) lowest 10 %: empty 4 of 10 (40 %, 12-74); walking 20 of 23 (87 %, 66-97); standing 24 of 24 (100 %, 86-100); sitting 4 of 6 (67 %, 22-96); lying 0 of 0
+        chosen: 2026-12-20_013941: 100 % empty (empty 10); thresholds fast -0.002, slow +0.010 | 2026-12-20_020702: 100 % empty (empty 27); thresholds fast +0.007, slow +0.008 | 2026-12-20_222340: 100 % empty (empty 10); thresholds fast -0.009, slow -0.005 | 2026-12-21_223210: 45 % empty (empty 29, lying 35); thresholds fast +0.010, slow -0.008
+  3DO:
+    V1, labelled baseline: empty 0 of 60 (0 %, 0-6); walking 51 of 51 (100 %, 93-100); sitting 50 of 50 (100 %, 93-100); lying 75 of 75 (100 %, 95-100)
+    (i) quietest 5 min: empty 11 of 73 (15 %, 8-25); walking 51 of 51 (100 %, 93-100); sitting 50 of 50 (100 %, 93-100); lying 75 of 75 (100 %, 95-100)
+        chosen: d1: 100 % empty (empty 51); thresholds fast +0.049, slow -0.004 | d2: 100 % empty (empty 51); thresholds fast -0.015, slow -0.013 | d3: 100 % empty (empty 51); thresholds fast +0.032, slow +0.021
+    (ii) lowest 10 %: empty 11 of 34 (32 %, 17-51); walking 51 of 51 (100 %, 93-100); sitting 50 of 50 (100 %, 93-100); lying 75 of 75 (100 %, 95-100)
+        chosen: d1: 100 % empty (empty 100); thresholds fast +0.063, slow -0.019 | d2: 100 % empty (empty 115); thresholds fast +0.007, slow -0.023 | d3: 100 % empty (empty 101); thresholds fast +0.079, slow -0.020
+  Wallhack:
+    V1, labelled baseline: empty 0 of 20 (0 %, 0-17); walking 80 of 80 (100 %, 95-100)
+    (i) quietest 5 min: empty 3 of 19 (16 %, 3-40); walking 80 of 80 (100 %, 95-100)
+        chosen: LOS/BQ: 100 % empty (empty 51); thresholds fast +0.300, slow +1.042 | LOS/PIFA: 100 % empty (empty 51); thresholds fast +0.026, slow +1.123 | NLOS/BQ: 100 % empty (empty 51); thresholds fast +0.068, slow +0.748 | NLOS/PIFA: 100 % empty (empty 51); thresholds fast +0.003, slow +0.962
+    (ii) lowest 10 %: empty 19 of 25 (76 %, 55-91); walking 69 of 71 (97 %, 90-100)
+        chosen: LOS/BQ: 4 % empty (empty 1, walking 27); thresholds fast +0.971, slow +0.493 | LOS/PIFA: 61 % empty (empty 17, walking 11); thresholds fast +0.037, slow +0.360 | NLOS/BQ: 100 % empty (empty 28); thresholds fast +0.047, slow +0.431 | NLOS/PIFA: 100 % empty (empty 27); thresholds fast +0.007, slow +0.563
+
+=== empty time kept in the pool: 5 min
+  ours:
+    (i) quietest 5 min: empty 0 of 8 (0 %, 0-37); walking 20 of 23 (87 %, 66-97); standing 23 of 24 (96 %, 79-100); sitting 0 of 6 (0 %, 0-46); lying 0 of 6 (0 %, 0-46)
+        chosen: 2026-12-20_013941: 100 % empty (empty 51); thresholds fast -0.004, slow +0.117 | 2026-12-20_020702: 100 % empty (empty 51); thresholds fast +0.007, slow +0.051 | 2026-12-20_222340: 100 % empty (empty 51); thresholds fast +0.000, slow +0.083 | 2026-12-21_223210: 100 % empty (empty 51); thresholds fast +0.014, slow +0.060
+    (ii) lowest 10 %: empty 4 of 12 (33 %, 10-65); walking 20 of 23 (87 %, 66-97); standing 24 of 24 (100 %, 86-100); sitting 4 of 6 (67 %, 22-96); lying 0 of 0
+        chosen: 2026-12-20_013941: 100 % empty (empty 10); thresholds fast -0.002, slow +0.010 | 2026-12-20_020702: 100 % empty (empty 27); thresholds fast +0.007, slow +0.008 | 2026-12-20_222340: 100 % empty (empty 10); thresholds fast -0.009, slow -0.005 | 2026-12-21_223210: 37 % empty (empty 20, lying 34); thresholds fast +0.006, slow -0.008
+  3DO:
+    (i) quietest 5 min: empty 1 of 75 (1 %, 0-7); walking 51 of 51 (100 %, 93-100); sitting 50 of 50 (100 %, 93-100); lying 75 of 75 (100 %, 95-100)
+        chosen: d1: 100 % empty (empty 51); thresholds fast +0.049, slow +0.067 | d2: 100 % empty (empty 51); thresholds fast +0.056, slow +0.013 | d3: 100 % empty (empty 51); thresholds fast +0.038, slow +0.024
+    (ii) lowest 10 %: empty 1 of 75 (1 %, 0-7); walking 43 of 43 (100 %, 92-100); sitting 44 of 44 (100 %, 92-100); lying 65 of 65 (100 %, 94-100)
+        chosen: d1: 71 % empty (empty 51, lying 1, sitting 20); thresholds fast +0.097, slow +0.250 | d2: 59 % empty (empty 51, lying 2, walking 34); thresholds fast +0.164, slow +0.146 | d3: 70 % empty (empty 51, lying 14, sitting 7, walking 1); thresholds fast +0.083, slow +0.109
+  Wallhack:
+    (i) quietest 5 min: empty 0 of 20 (0 %, 0-17); walking 80 of 80 (100 %, 95-100)
+        chosen: LOS/BQ: 100 % empty (empty 51); thresholds fast +0.280, slow +1.025 | LOS/PIFA: 100 % empty (empty 51); thresholds fast +0.026, slow +1.123 | NLOS/BQ: 100 % empty (empty 51); thresholds fast +0.019, slow +0.651 | NLOS/PIFA: 100 % empty (empty 51); thresholds fast +0.061, slow +0.756
+    (ii) lowest 10 %: empty 15 of 29 (52 %, 33-71); walking 72 of 74 (97 %, 91-100)
+        chosen: LOS/BQ: 5 % empty (empty 1, walking 21); thresholds fast +0.957, slow +0.440 | LOS/PIFA: 68 % empty (empty 15, walking 7); thresholds fast +0.022, slow +0.436 | NLOS/BQ: 100 % empty (empty 22); thresholds fast +0.015, slow +0.560 | NLOS/PIFA: 100 % empty (empty 21); thresholds fast +0.009, slow +0.451
+
+=== empty time kept in the pool: 2 min
+  ours:
+    (i) quietest 5 min: empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0
+        chosen: 2026-12-20_013941: no stretch | 2026-12-20_020702: no stretch | 2026-12-20_222340: no stretch | 2026-12-21_223210: no stretch
+    (ii) lowest 10 %: empty 5 of 21 (24 %, 8-47); walking 20 of 21 (95 %, 76-100); standing 24 of 24 (100 %, 86-100); sitting 4 of 5 (80 %, 28-99); lying 0 of 0
+        chosen: 2026-12-20_013941: 100 % empty (empty 10); thresholds fast +0.002, slow +0.027 | 2026-12-20_020702: 62 % empty (empty 15, walking 9); thresholds fast +0.018, slow +0.092 | 2026-12-20_222340: 100 % empty (empty 10); thresholds fast -0.006, slow -0.002 | 2026-12-21_223210: 4 % empty (empty 2, lying 46, sitting 2); thresholds fast -0.001, slow +0.001
+  3DO:
+    (i) quietest 5 min: empty 0 of 90 (0 %, 0-4); walking 51 of 51 (100 %, 93-100); sitting 18 of 47 (38 %, 25-54); lying 0 of 64 (0 %, 0-6)
+        chosen: d1: 0 % empty (sitting 51); thresholds fast +0.479, slow +0.687 | d2: 0 % empty (lying 51); thresholds fast +0.238, slow +0.657 | d3: 0 % empty (lying 51); thresholds fast +0.397, slow +0.622
+    (ii) lowest 10 %: empty 0 of 87 (0 %, 0-4); walking 27 of 36 (75 %, 58-88); sitting 19 of 43 (44 %, 29-60); lying 2 of 52 (4 %, 0-13)
+        chosen: d1: 22 % empty (empty 15, lying 22, sitting 25, walking 6); thresholds fast +0.771, slow +0.701 | d2: 18 % empty (empty 15, lying 16, sitting 2, walking 50); thresholds fast +1.218, slow +0.595 | d3: 22 % empty (empty 15, lying 37, sitting 9, walking 8); thresholds fast +0.694, slow +0.587
+  Wallhack:
+    (i) quietest 5 min: empty 0 of 0; walking 0 of 0
+        chosen: LOS/BQ: no stretch | LOS/PIFA: no stretch | NLOS/BQ: no stretch | NLOS/PIFA: no stretch
+    (ii) lowest 10 %: empty 18 of 37 (49 %, 32-66); walking 68 of 69 (99 %, 92-100)
+        chosen: LOS/BQ: 0 % empty (walking 18); thresholds fast +0.956, slow +0.422 | LOS/PIFA: 47 % empty (empty 9, walking 10); thresholds fast +2.317, slow +0.314 | NLOS/BQ: 61 % empty (empty 11, walking 7); thresholds fast +0.060, slow +0.570 | NLOS/PIFA: 67 % empty (empty 12, walking 6); thresholds fast +0.120, slow +0.703
+
+=== empty time kept in the pool: 1 min
+  ours:
+    (i) quietest 5 min: empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0
+        chosen: 2026-12-20_013941: no stretch | 2026-12-20_020702: no stretch | 2026-12-20_222340: no stretch | 2026-12-21_223210: no stretch
+    (ii) lowest 10 %: empty 3 of 24 (12 %, 3-32); walking 15 of 17 (88 %, 64-99); standing 24 of 24 (100 %, 86-100); sitting 4 of 5 (80 %, 28-99); lying 0 of 0
+        chosen: 2026-12-20_013941: 30 % empty (empty 3, walking 7); thresholds fast +0.140, slow +0.435 | 2026-12-20_020702: 14 % empty (empty 3, walking 19); thresholds fast +0.202, slow +0.578 | 2026-12-20_222340: 30 % empty (empty 3, walking 7); thresholds fast +0.236, slow +1.350 | 2026-12-21_223210: 0 % empty (lying 47, sitting 2); thresholds fast +0.000, slow +0.000
+  3DO:
+    (i) quietest 5 min: empty 0 of 90 (0 %, 0-4); walking 51 of 51 (100 %, 93-100); sitting 18 of 47 (38 %, 25-54); lying 0 of 64 (0 %, 0-6)
+        chosen: d1: 0 % empty (sitting 51); thresholds fast +0.479, slow +0.687 | d2: 0 % empty (lying 51); thresholds fast +0.238, slow +0.657 | d3: 0 % empty (lying 51); thresholds fast +0.397, slow +0.622
+    (ii) lowest 10 %: empty 0 of 90 (0 %, 0-4); walking 20 of 35 (57 %, 39-74); sitting 31 of 42 (74 %, 58-86); lying 10 of 50 (20 %, 10-34)
+        chosen: d1: 4 % empty (empty 3, lying 27, sitting 29, walking 8); thresholds fast +1.241, slow +0.611 | d2: 4 % empty (empty 3, lying 21, sitting 3, walking 55); thresholds fast +1.133, slow +0.521 | d3: 4 % empty (empty 3, lying 47, sitting 9, walking 9); thresholds fast +0.466, slow +0.551
+  Wallhack:
+    (i) quietest 5 min: empty 0 of 0; walking 0 of 0
+        chosen: LOS/BQ: no stretch | LOS/PIFA: no stretch | NLOS/BQ: no stretch | NLOS/PIFA: no stretch
+    (ii) lowest 10 %: empty 19 of 40 (48 %, 32-64); walking 63 of 66 (95 %, 87-99)
+        chosen: LOS/BQ: 0 % empty (walking 17); thresholds fast +0.939, slow +0.421 | LOS/PIFA: 0 % empty (walking 17); thresholds fast +0.930, slow +0.312 | NLOS/BQ: 12 % empty (empty 2, walking 15); thresholds fast +0.612, slow +0.497 | NLOS/PIFA: 12 % empty (empty 2, walking 15); thresholds fast +0.689, slow +0.462
+
+=== empty time kept in the pool: 0 min
+  ours:
+    (i) quietest 5 min: empty 0 of 0; walking 0 of 0; standing 0 of 0; sitting 0 of 0; lying 0 of 0
+        chosen: 2026-12-20_013941: no stretch | 2026-12-20_020702: no stretch | 2026-12-20_222340: no stretch | 2026-12-21_223210: no stretch
+    (ii) lowest 10 %: empty 3 of 24 (12 %, 3-32); walking 13 of 16 (81 %, 54-96); standing 24 of 24 (100 %, 86-100); sitting 4 of 5 (80 %, 28-99); lying 0 of 0
+        chosen: 2026-12-20_013941: 0 % empty (walking 10); thresholds fast +0.126, slow +0.403 | 2026-12-20_020702: 0 % empty (walking 22); thresholds fast +0.158, slow +0.396 | 2026-12-20_222340: 0 % empty (walking 10); thresholds fast +0.580, slow +0.848 | 2026-12-21_223210: 0 % empty (lying 47, sitting 2); thresholds fast +0.000, slow +0.000
+  3DO:
+    (i) quietest 5 min: empty 0 of 90 (0 %, 0-4); walking 51 of 51 (100 %, 93-100); sitting 18 of 47 (38 %, 25-54); lying 0 of 64 (0 %, 0-6)
+        chosen: d1: 0 % empty (sitting 51); thresholds fast +0.479, slow +0.687 | d2: 0 % empty (lying 51); thresholds fast +0.238, slow +0.657 | d3: 0 % empty (lying 51); thresholds fast +0.397, slow +0.622
+    (ii) lowest 10 %: empty 0 of 90 (0 %, 0-4); walking 22 of 35 (63 %, 45-79); sitting 32 of 41 (78 %, 62-89); lying 12 of 47 (26 %, 14-40)
+        chosen: d1: 0 % empty (lying 28, sitting 31, walking 8); thresholds fast +1.262, slow +0.603 | d2: 0 % empty (lying 23, sitting 3, walking 56); thresholds fast +1.133, slow +0.504 | d3: 0 % empty (lying 47, sitting 10, walking 11); thresholds fast +0.513, slow +0.553
+  Wallhack:
+    (i) quietest 5 min: empty 0 of 0; walking 0 of 0
+        chosen: LOS/BQ: no stretch | LOS/PIFA: no stretch | NLOS/BQ: no stretch | NLOS/PIFA: no stretch
+    (ii) lowest 10 %: empty 20 of 40 (50 %, 34-66); walking 65 of 66 (98 %, 92-100)
+        chosen: LOS/BQ: 0 % empty (walking 17); thresholds fast +0.939, slow +0.421 | LOS/PIFA: 0 % empty (walking 17); thresholds fast +0.930, slow +0.312 | NLOS/BQ: 0 % empty (walking 16); thresholds fast +0.547, slow +0.492 | NLOS/PIFA: 0 % empty (walking 16); thresholds fast +0.680, slow +0.442
+
+=== 3DO: day 1's self-chosen thresholds on days 2 and 3 (full pools)
+  (i): empty 1 of 60 (2 %, 0-9); walking 38 of 38 (100 %, 91-100); sitting 37 of 37 (100 %, 91-100); lying 50 of 50 (100 %, 93-100)
+  (ii): empty 7 of 60 (12 %, 5-23); walking 38 of 38 (100 %, 91-100); sitting 37 of 37 (100 %, 91-100); lying 50 of 50 (100 %, 93-100)
+
+=== VERDICT (plan): matches the labelled baseline if false alarms <= max(5 %, labelled's) and every resting class >= labelled's minus a tenth of its windows (at least 1), walking >= labelled's minus 1
+  (i) matches (ours/3DO/Wallhack) by empty time kept: all: yes/NO/NO; 5 min: yes/yes/yes; 2 min: NO/NO/NO; 1 min: NO/NO/NO; 0 min: NO/NO/NO -> does not clearly work
+  (ii) matches (ours/3DO/Wallhack) by empty time kept: all: NO/NO/NO; 5 min: NO/NO/NO; 2 min: NO/NO/NO; 1 min: NO/NO/NO; 0 min: NO/NO/NO -> does not clearly work
+exit 0

@@ -1,0 +1,75 @@
+PLAN RA-2, added after RA's outcome was seen (plan a82f0b7). RA's procedure unchanged.
+
+=== 1. LEAKAGE AUDIT (code: phase1/analysis/2026-12-27_ra.py)
+  - feats() (line 42): each trial's features come from its own packets between t_start + 30 s and t_start + 100 s (line 44, ts.sel);
+    t_start is the recording's start (the START sound), after the start delay, so the delay never enters a feature.
+    No feature uses main 2, SW_A, the list, the trial's number, its clock time or another trial.
+  - Lengths 120.0-120.2 s: every 30-100 s and 30-120 s window is complete. Start delays [10.0, 20.0, 30.0, 90.0] s: before t_start.
+  - Scaling: Centroid.fit (line 96) takes the means and spreads of the rows it is given. fitpred (line 111) fits a new model
+    on the training rows only. improved (line 122) refits inside each inner fold on the inner training rounds only.
+    LDA's covariance and shrinkage are estimated inside fit, so on the training rows only.
+  - C5: 4 + 6 = 10 features against 21 training trials of 5 classes. LDA solver lsqr with shrinkage 'auto' (Ledoit-Wolf, line 107);
+    no other reduction.
+  - Order in the session: Spearman of each feature against the trial number within each class (empty, walking, standing, sitting, lying):
+      F1: +0.80, +0.01, +0.20, +0.40, +0.20
+      F2: +1.00, +0.39, +0.40, -1.00, +0.60
+      F3: -1.00, +0.29, +0.40, +0.00, +0.60
+      F4: +1.00, +0.52, +0.20, +1.00, +1.00
+
+=== 2. SHUFFLE TEST of the whole nested procedure (labels shuffled within each round)
+  the real labels: 28/28 (inner choices ['C3', 'C5', 'C5', 'C5']); presence 28/28
+  1000 runs, five classes right: median 7, 95th percentile 12, largest 16; runs at or above 28: 0 -> p = 0.0010
+  presence right: median 20, 95th percentile 24, largest 26; runs at or above 28: 0 -> p = 0.0010
+  distribution of right of 28: 0:1, 1:4, 2:13, 3:35, 4:73, 5:98, 6:140, 7:148, 8:151, 9:131, 10:97, 11:55, 12:30, 13:12, 14:8, 15:3, 16:1
+  lying against empty (nearest centroid, F1-F4), all 16 swaps within rounds: right of 8 = [8, 5, 5, 4, 5, 0, 0, 5, 5, 0, 0, 5, 4, 5, 5, 8]; the real labels 8; swaps at or above it: 2 of 16 -> exact p = 0.1250
+
+=== 3. LESS TRAINING
+  forward: trained on rounds [1], tested on rounds [2, 3, 4] (21 trials)
+    C1: 16/21 (0.76; 95 % 0.53-0.92); empty 3/3, walking 9/9, standing 1/3, sitting 3/3, lying 0/3
+    C2: 19/21 (0.90; 95 % 0.70-0.99); empty 3/3, walking 9/9, standing 1/3, sitting 3/3, lying 3/3
+    C3: 20/21 (0.95; 95 % 0.76-1.00); empty 3/3, walking 9/9, standing 2/3, sitting 3/3, lying 3/3
+    C4: 15/21 (0.71; 95 % 0.48-0.89); empty 3/3, walking 9/9, standing 0/3, sitting 0/3, lying 3/3
+    C5: 19/21 (0.90; 95 % 0.70-0.99); empty 3/3, walking 9/9, standing 2/3, sitting 2/3, lying 3/3
+    C6: 19/21 (0.90; 95 % 0.70-0.99); empty 3/3, walking 9/9, standing 1/3, sitting 3/3, lying 3/3 | cuts fast +0.030 | empty at or under -25.3 dB | lying at or under -3.3 dB | sitting r at or under 0.792
+    improved: needs at least two training rounds
+  forward: trained on rounds [1, 2], tested on rounds [3, 4] (14 trials)
+    C1: 10/14 (0.71; 95 % 0.42-0.92); empty 2/2, walking 6/6, standing 0/2, sitting 2/2, lying 0/2
+    C2: 14/14 (1.00; 95 % 0.77-1.00); empty 2/2, walking 6/6, standing 2/2, sitting 2/2, lying 2/2
+    C3: 13/14 (0.93; 95 % 0.66-1.00); empty 2/2, walking 6/6, standing 1/2, sitting 2/2, lying 2/2
+    C4: 10/14 (0.71; 95 % 0.42-0.92); empty 2/2, walking 6/6, standing 0/2, sitting 0/2, lying 2/2
+    C5: 14/14 (1.00; 95 % 0.77-1.00); empty 2/2, walking 6/6, standing 2/2, sitting 2/2, lying 2/2
+    C6: 12/14 (0.86; 95 % 0.57-0.98); empty 2/2, walking 6/6, standing 0/2, sitting 2/2, lying 2/2 | cuts fast +0.030 | empty at or under -27.1 dB | lying at or under -4.0 dB | sitting r at or under 0.792
+    improved: (chose C5) 14/14 (1.00; 95 % 0.77-1.00); empty 2/2, walking 6/6, standing 2/2, sitting 2/2, lying 2/2
+  forward: trained on rounds [1, 2, 3], tested on rounds [4] (7 trials)
+    C1: 5/7 (0.71; 95 % 0.29-0.96); empty 1/1, walking 3/3, standing 0/1, sitting 1/1, lying 0/1
+    C2: 7/7 (1.00; 95 % 0.59-1.00); empty 1/1, walking 3/3, standing 1/1, sitting 1/1, lying 1/1
+    C3: 7/7 (1.00; 95 % 0.59-1.00); empty 1/1, walking 3/3, standing 1/1, sitting 1/1, lying 1/1
+    C4: 5/7 (0.71; 95 % 0.29-0.96); empty 1/1, walking 3/3, standing 0/1, sitting 1/1, lying 0/1
+    C5: 7/7 (1.00; 95 % 0.59-1.00); empty 1/1, walking 3/3, standing 1/1, sitting 1/1, lying 1/1
+    C6: 6/7 (0.86; 95 % 0.42-1.00); empty 1/1, walking 3/3, standing 0/1, sitting 1/1, lying 1/1 | cuts fast +0.029 | empty at or under -27.1 dB | lying at or under -1.9 dB | sitting r at or under 0.723
+    improved: (chose C5) 7/7 (1.00; 95 % 0.59-1.00); empty 1/1, walking 3/3, standing 1/1, sitting 1/1, lying 1/1
+  every choice of 1 training round(s), pooled (4 choices x 21 tests):
+    C1: 65/84 (0.77; 95 % 0.67-0.86); empty 12/12, walking 36/36, standing 6/12, sitting 11/12, lying 0/12
+    C2: 74/84 (0.88; 95 % 0.79-0.94); empty 12/12, walking 36/36, standing 5/12, sitting 9/12, lying 12/12
+    C3: 79/84 (0.94; 95 % 0.87-0.98); empty 12/12, walking 36/36, standing 8/12, sitting 11/12, lying 12/12
+    C4: 59/84 (0.70; 95 % 0.59-0.80); empty 12/12, walking 35/36, standing 0/12, sitting 0/12, lying 12/12
+    C5: 80/84 (0.95; 95 % 0.88-0.99); empty 12/12, walking 36/36, standing 9/12, sitting 11/12, lying 12/12
+    C6: 74/84 (0.88; 95 % 0.79-0.94); empty 12/12, walking 36/36, standing 7/12, sitting 8/12, lying 11/12
+    improved: not computable (4 choices could not be fitted)
+  every choice of 2 training round(s), pooled (6 choices x 14 tests):
+    C1: 64/84 (0.76; 95 % 0.66-0.85); empty 12/12, walking 36/36, standing 6/12, sitting 10/12, lying 0/12
+    C2: 79/84 (0.94; 95 % 0.87-0.98); empty 12/12, walking 36/36, standing 7/12, sitting 12/12, lying 12/12
+    C3: 79/84 (0.94; 95 % 0.87-0.98); empty 12/12, walking 36/36, standing 7/12, sitting 12/12, lying 12/12
+    C4: 58/84 (0.69; 95 % 0.58-0.79); empty 12/12, walking 34/36, standing 0/12, sitting 0/12, lying 12/12
+    C5: 82/84 (0.98; 95 % 0.92-1.00); empty 12/12, walking 36/36, standing 10/12, sitting 12/12, lying 12/12
+    C6: 76/84 (0.90; 95 % 0.82-0.96); empty 12/12, walking 36/36, standing 6/12, sitting 10/12, lying 12/12
+    improved: 81/84 (0.96; 95 % 0.90-0.99); empty 12/12, walking 36/36, standing 9/12, sitting 12/12, lying 12/12
+
+=== 4. THE PLAIN RULE C6, leave one round out, cuts per fold
+    test round 1: fast +0.026 | empty at or under -27.1 dB | lying at or under -2.2 dB | sitting r at or under 0.685
+    test round 2: fast +0.029 | empty at or under -25.3 dB | lying at or under -2.2 dB | sitting r at or under 0.723
+    test round 3: fast +0.030 | empty at or under -27.1 dB | lying at or under -3.4 dB | sitting r at or under 0.792
+    test round 4: fast +0.029 | empty at or under -27.1 dB | lying at or under -1.9 dB | sitting r at or under 0.723
+  C6, leave one round out: 25/28 (0.89; 95 % 0.72-0.98); empty 4/4, walking 12/12, standing 2/4, sitting 3/4, lying 4/4
+    confusion (truth: answers): empty: empty 4; walking: walking 12; standing: walking 1, standing 2, sitting 1; sitting: standing 1, sitting 3; lying: lying 4
+  C6 fitted on all 28 (for the report's picture, not a test): fast +0.029 | empty at or under -27.1 dB | lying at or under -2.2 dB | sitting r at or under 0.723

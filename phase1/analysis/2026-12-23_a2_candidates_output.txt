@@ -1,0 +1,123 @@
+==============================================================================================================
+A2.1 SITTING: the larger of the plain slow and the projection J1b-z z (best board) above c; c chosen on one round of 21 December, scored on the other
+==============================================================================================================
+
+  50 s windows
+    choose on R1 (c = 2.0: the lowest cut with no false alarm on R1's 8 nobody-home windows), score on R2: sitting found 6 of 6; false alarms 3 of 4 (R2's nobody home) and 8 of 12 on 20 December (4 of 4 in the 01:39 baseline; without it 4 of 8)
+      A1 on the same windows: registered J1b-z sitting 0 of 6, false alarms 0 of 16; the projection's rule (z > 5) sitting 2 of 6, false alarms 2 of 16
+      at c = 2.0 also found: standing 24 of 24
+      at c = 2.0 also found: lying 1 of 6
+      at c = 2.0 also found: walking 17 of 17
+    choose on R2 (c = 3.75: the lowest cut with no false alarm on R2's 4 nobody-home windows), score on R1: sitting found 5 of 6; false alarms 0 of 8 (R1's nobody home) and 4 of 12 on 20 December (3 of 4 in the 01:39 baseline; without it 1 of 8)
+      A1 on the same windows: registered J1b-z sitting 0 of 6, false alarms 0 of 20; the projection's rule (z > 5) sitting 4 of 6, false alarms 2 of 20
+      at c = 3.75 also found: standing 6 of 6
+      at c = 3.75 also found: lying 0 of 6
+      at c = 3.75 also found: walking 8 of 8
+
+  100 s windows
+    choose on R1 (c = 2.5: the lowest cut with no false alarm on R1's 4 nobody-home windows), score on R2: sitting found 3 of 3; false alarms 2 of 2 (R2's nobody home) and 3 of 6 on 20 December (2 of 2 in the 01:39 baseline; without it 1 of 4)
+      A1 on the same windows: registered J1b-z sitting 0 of 3, false alarms 0 of 8; the projection's rule (z > 5) sitting 3 of 3, false alarms 3 of 8
+      at c = 2.5 also found: standing 3 of 3
+      at c = 2.5 also found: lying 0 of 3
+      at c = 2.5 also found: walking 4 of 4
+    choose on R2 (c = 4.25: the lowest cut with no false alarm on R2's 2 nobody-home windows), score on R1: sitting found 3 of 3; false alarms 0 of 4 (R1's nobody home) and 3 of 6 on 20 December (2 of 2 in the 01:39 baseline; without it 1 of 4)
+      A1 on the same windows: registered J1b-z sitting 0 of 3, false alarms 0 of 10; the projection's rule (z > 5) sitting 3 of 3, false alarms 3 of 10
+      at c = 4.25 also found: standing 3 of 3
+      at c = 4.25 also found: lying 0 of 3
+      at c = 4.25 also found: walking 4 of 4
+
+==============================================================================================================
+A2.2 ROOM OF A STANDING OR SITTING PERSON (50 s windows): (i) each board's plain slow statistic as z against its own baseline windows; (ii) rule H's ranks among the session's walking windows
+==============================================================================================================
+  standing (30 windows), slow: registered (fast, raw) 0.77 (A 0.40, B 1.00, C 0.90) | (i) own-spread z 0.83 (A 0.80, B 0.80, C 0.90) | (ii) ranks 0.73 (A 0.30, B 1.00, C 0.90)
+  sitting  (12 windows), slow: registered (fast, raw) 0.33 (A 0.00, B 0.50, C 0.50) | (i) own-spread z 0.75 (A 0.75, B 1.00, C 0.50) | (ii) ranks 0.75 (A 1.00, B 1.00, C 0.25)
+  standing (30 windows), proj: registered (fast, raw) 0.77 (A 0.40, B 1.00, C 0.90) | (i) own-spread z 0.57 (A 0.10, B 0.60, C 1.00) | (ii) ranks 0.57 (A 0.00, B 0.70, C 1.00)
+  sitting  (12 windows), proj: registered (fast, raw) 0.33 (A 0.00, B 0.50, C 0.50) | (i) own-spread z 0.67 (A 0.50, B 0.50, C 1.00) | (ii) ranks 0.67 (A 0.50, B 0.50, C 1.00)
+  Room A's standing windows, board by board (fast; plain slow as z against the baseline):
+    12-21_22321 #29 10 s: fast orange -0.009 / white -0.008 / yellow -0.024 | slow z orange +20.5 / white +26.5 / yellow +31.3
+    12-21_22321 #29 60 s: fast orange -0.011 / white -0.013 / yellow -0.014 | slow z orange +24.5 / white +20.9 / yellow +12.4
+    12-21_22321 #31 10 s: fast orange -0.001 / white -0.004 / yellow -0.007 | slow z orange +25.0 / white +49.2 / yellow +75.7
+    12-21_22321 #31 60 s: fast orange -0.006 / white -0.009 / yellow +0.006 | slow z orange +28.9 / white +48.1 / yellow +68.0
+    12-21_22321 #34 10 s: fast orange -0.021 / white -0.004 / yellow -0.034 | slow z orange +0.3 / white +47.7 / yellow +43.9
+    12-21_22321 #40 10 s: fast orange -0.016 / white -0.004 / yellow -0.012 | slow z orange +17.3 / white +36.2 / yellow +72.9
+    12-21_22321 #44 10 s: fast orange -0.008 / white +0.015 / yellow +0.060 | slow z orange +8.5 / white +65.6 / yellow +103.7
+    12-21_22321 #57 10 s: fast orange +0.001 / white -0.009 / yellow +0.035 | slow z orange +13.9 / white +42.3 / yellow +97.7
+    12-21_22321 #60 10 s: fast orange +0.002 / white +0.021 / yellow +0.013 | slow z orange +20.0 / white +41.1 / yellow +45.2
+    12-21_22321 #63 10 s: fast orange -0.003 / white +0.056 / yellow +0.121 | slow z orange +21.2 / white +61.9 / yellow +83.1
+
+==============================================================================================================
+A2.3 THREE-LEVEL ANSWER for 'empty' (50 s windows): moving / someone at rest / nobody, with each posture's rate
+==============================================================================================================
+  registered J1b-z only:
+    walking  ( 66): moving 60, at rest 6, nobody 0
+    standing ( 30): moving 3, at rest 26, nobody 1
+    sitting  ( 12): moving 0, at rest 0, nobody 12
+    lying    ( 12): moving 0, at rest 0, nobody 12
+    empty    ( 24): moving 0, at rest 0, nobody 24
+  with A2.1 rest rule (c = 2.0, chosen on round 1):
+    walking  ( 66): moving 60, at rest 6, nobody 0
+    standing ( 30): moving 3, at rest 27, nobody 0
+    sitting  ( 12): moving 0, at rest 12, nobody 0
+    lying    ( 12): moving 0, at rest 5, nobody 7
+    empty    ( 24): moving 0, at rest 11, nobody 13
+
+==============================================================================================================
+A2.4 ONE AGAINST TWO OR MORE (built scenes, S35's halves; 50 s; 719 scenes); cut or model chosen on one half, scored on the other, both directions pooled
+==============================================================================================================
+  family 2, train H1: quiet-share cut q = 0.860; logistic weights [4.26, -3.15, -0.04]
+  family 2, train H2: quiet-share cut q = 0.840; logistic weights [24.0, -2.6, 7.04]
+  family 2, quiet-second share alone: accuracy 0.64, balanced 0.66; 'two or more' precision 0.93, recall 0.63, F1 0.75 (n 285: 39 one, 246 two or more)
+     called 'two or more' per scene kind: one walker 12 of 39; two in one room 17 of 21; two rooms 72 of 99; walker + stander, same room 23 of 42; walker + stander, two rooms 43 of 84
+  family 2, quiet share + total motion power (logistic): accuracy 0.75, balanced 0.57; 'two or more' precision 0.88, recall 0.81, F1 0.85 (n 285: 39 one, 246 two or more)
+     called 'two or more' per scene kind: one walker 26 of 39; two in one room 20 of 21; two rooms 91 of 99; walker + stander, same room 28 of 42; walker + stander, two rooms 61 of 84
+  family 3, train H1: quiet-share cut q = 0.860; logistic weights [12.56, -3.5, 2.51]
+  family 3, train H2: quiet-share cut q = 0.880; logistic weights [24.11, -3.05, 6.99]
+  family 3, quiet-second share alone: accuracy 0.77, balanced 0.85; 'two or more' precision 0.99, recall 0.76, F1 0.86 (n 412: 39 one, 373 two or more)
+     called 'two or more' per scene kind: one walker 2 of 39; two in one room 10 of 21; two rooms 51 of 99; three rooms 77 of 91; two in one room + one 139 of 156; three in one room 5 of 6
+  family 3, quiet share + total motion power (logistic): accuracy 0.89, balanced 0.66; 'two or more' precision 0.94, recall 0.94, F1 0.94 (n 412: 39 one, 373 two or more)
+     called 'two or more' per scene kind: one walker 24 of 39; two in one room 19 of 21; two rooms 87 of 99; three rooms 87 of 91; two in one room + one 152 of 156; three in one room 6 of 6
+
+==============================================================================================================
+A2.5 DECISIONS OVER CONSECUTIVE WINDOWS: J1b-z presence (fast or plain slow, z > 5) per window; a decision fires if k of n consecutive non-overlapping windows fire
+==============================================================================================================
+  configuration: reaction time = n x window; recall per posture over decisions (each block of n windows inside one step); false alarms per hour of nobody-home time
+
+  ALL FOUR SESSIONS
+       10 s windows, 1 of 1 (reaction    10 s): walking 339/357, standing 142/156, sitting 2/66, lying 0/66, empty 0/144; false alarms 0.0 per hour
+       10 s windows, 2 of 3 (reaction    30 s): walking 88/93, standing 35/36, sitting 0/18, lying 0/18, empty 0/48; false alarms 0.0 per hour
+       10 s windows, 3 of 5 (reaction    50 s): walking 62/66, standing 29/30, sitting 0/12, lying 0/12, empty 0/24; false alarms 0.0 per hour
+       20 s windows, 1 of 1 (reaction    20 s): walking 155/159, standing 64/66, sitting 1/30, lying 0/30, empty 1/72; false alarms 2.5 per hour
+       20 s windows, 2 of 3 (reaction    60 s): walking 27/27, standing 6/6, sitting 0/6, lying 0/6, empty 0/24; false alarms 0.0 per hour
+       20 s windows, 3 of 5 (reaction   100 s): walking 18/18, standing 6/6, sitting 0/6, lying 0/6, empty 0/12; false alarms 0.0 per hour
+       50 s windows, 1 of 1 (reaction    50 s): walking 66/66, standing 29/30, sitting 0/12, lying 0/12, empty 0/24; false alarms 0.0 per hour
+       50 s windows, 2 of 3 (reaction   150 s): walking 9/9, empty 0/6; false alarms 0.0 per hour
+      100 s windows, 1 of 1 (reaction   100 s): walking 18/18, standing 6/6, sitting 0/6, lying 0/6, empty 0/12; false alarms 0.0 per hour
+
+  2026-12-21 (where a configuration would be chosen)
+       10 s windows, 1 of 1 (reaction    10 s): walking 133/133, standing 142/156, sitting 2/66, lying 0/66, empty 0/72; false alarms 0.0 per hour
+       10 s windows, 2 of 3 (reaction    30 s): walking 33/33, standing 35/36, sitting 0/18, lying 0/18, empty 0/24; false alarms 0.0 per hour
+       10 s windows, 3 of 5 (reaction    50 s): walking 25/25, standing 29/30, sitting 0/12, lying 0/12, empty 0/12; false alarms 0.0 per hour
+       20 s windows, 1 of 1 (reaction    20 s): walking 58/58, standing 64/66, sitting 1/30, lying 0/30, empty 0/36; false alarms 0.0 per hour
+       20 s windows, 2 of 3 (reaction    60 s): walking 8/8, standing 6/6, sitting 0/6, lying 0/6, empty 0/12; false alarms 0.0 per hour
+       20 s windows, 3 of 5 (reaction   100 s): walking 8/8, standing 6/6, sitting 0/6, lying 0/6, empty 0/6; false alarms 0.0 per hour
+       50 s windows, 1 of 1 (reaction    50 s): walking 25/25, standing 29/30, sitting 0/12, lying 0/12, empty 0/12; false alarms 0.0 per hour
+       50 s windows, 2 of 3 (reaction   150 s): empty 0/3; false alarms 0.0 per hour
+      100 s windows, 1 of 1 (reaction   100 s): walking 8/8, standing 6/6, sitting 0/6, lying 0/6, empty 0/6; false alarms 0.0 per hour
+
+  THE THREE 20 DECEMBER SESSIONS (held out; walking and nobody home only)
+       10 s windows, 1 of 1 (reaction    10 s): walking 206/224, empty 0/72; false alarms 0.0 per hour
+       10 s windows, 2 of 3 (reaction    30 s): walking 55/60, empty 0/24; false alarms 0.0 per hour
+       10 s windows, 3 of 5 (reaction    50 s): walking 37/41, empty 0/12; false alarms 0.0 per hour
+       20 s windows, 1 of 1 (reaction    20 s): walking 97/101, empty 1/36; false alarms 5.0 per hour
+       20 s windows, 2 of 3 (reaction    60 s): walking 19/19, empty 0/12; false alarms 0.0 per hour
+       20 s windows, 3 of 5 (reaction   100 s): walking 10/10, empty 0/6; false alarms 0.0 per hour
+       50 s windows, 1 of 1 (reaction    50 s): walking 41/41, empty 0/12; false alarms 0.0 per hour
+       50 s windows, 2 of 3 (reaction   150 s): walking 9/9, empty 0/3; false alarms 0.0 per hour
+      100 s windows, 1 of 1 (reaction   100 s): walking 10/10, empty 0/6; false alarms 0.0 per hour
+
+==============================================================================================================
+A2.6 THE RECEIVER'S FIXED PATTERN REMOVED (estimated on the other sessions' nobody-home recordings; A1's 50 s windows; registered J1b-z and walking cut)
+==============================================================================================================
+  A1 (as registered): walking present 66/66 (with the projection 66), called walking 60; standing present 29/30 (with the projection 30), called walking 3; sitting present 0/12 (with the projection 6), called walking 0; lying present 0/12 (with the projection 0), called walking 0; empty present 0/24 (with the projection 2), called walking 0
+  pattern removed: walking present 66/66 (with the projection 66), called walking 61; standing present 30/30 (with the projection 30), called walking 6; sitting present 2/12 (with the projection 6), called walking 0; lying present 0/12 (with the projection 0), called walking 0; empty present 1/24 (with the projection 3), called walking 0
+

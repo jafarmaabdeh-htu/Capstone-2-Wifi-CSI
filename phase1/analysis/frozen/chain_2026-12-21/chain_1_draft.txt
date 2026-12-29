@@ -1,0 +1,77 @@
+DRAFT step map (main) written to /private/tmp/claude-501/s/441199467075/scratchpad/chain_draft_main.json: 37 steps mapped, 7 not found, 23 extra
+
+TO CONFIRM (57):
+  1. step 4 = #2 (test, truth Empty, 300 s, loss TX1 1 %, TX2 1 %, TX3 1 %) follows step 2, but 3 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  2. step 3 = #3 (teach, Room A, sitting, 120 s, loss TX1 1 %, TX2 2 %, TX3 2 %) was recorded after step 4, against the plan's order: to confirm
+  3. step 15 = #4 (teach, Room C, standing, 120 s, loss TX1 2 %, TX2 0 %, TX3 1 %) follows step 3, but 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  4. step 8 = #5 (teach, Room B, lying, 120 s, loss TX1 2 %, TX2 0 %, TX3 1 %) was recorded after step 15, against the plan's order: to confirm
+  5. step 10 = #6 (teach, Room A, walking, 120 s, loss TX1 1 %, TX2 1 %, TX3 1 %) follows step 8, but 9 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  6. step 5 = #7 (teach, Room B, sitting, 120 s, loss TX1 1 %, TX2 0 %, TX3 1 %) was recorded after step 10, against the plan's order: to confirm
+  7. segment #8 (teach, Room C, lying, 120 s, loss TX1 1 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  8. step 14 = #10 (teach, Room B, walking, 120 s, loss TX1 1 %, TX2 1 %, TX3 1 %) follows step 5, but 6, 7, 9, 11, 12, 13 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  9. step 6 = #11 (teach, Room C, sitting, 120 s, loss TX1 2 %, TX2 1 %, TX3 2 %) was recorded after step 14, against the plan's order: to confirm
+  10. segment #12 (teach, Room A, lying, 120 s, loss TX1 1 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  11. step 12 = #14 (teach, Room C, walking, 120 s, loss TX1 1 %, TX2 1 %, TX3 2 %) follows step 6, but 7, 9, 11 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  12. step 15a = #15 (teach, Hallway, walking, 120 s, loss TX1 1 %, TX2 0 %, TX3 0 %) follows step 12, but 13 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  13. step D_lie = #16 (teach, Room B, lying, 120 s, loss TX1 3 %, TX2 1 %, TX3 2 %) by the recording order; it could also be D2_high_lie, D2_low_lie (same labels, another block): to confirm
+  14. step D_lie = #16 (teach, Room B, lying, 120 s, loss TX1 3 %, TX2 1 %, TX3 2 %) follows step 15a, but 16, 17, 18, 19, 20, 21, 22, 23, 24 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  15. step D_sit = #19 (teach, Room B, sitting, 120 s, loss TX1 4 %, TX2 7 %, TX3 0 %) was recorded after step D_lie, against the plan's order: to confirm
+  16. step 20 = #20 (teach, Room C, standing, 120 s, loss TX1 2 %, TX2 4 %, TX3 0 %) was recorded after step D_sit, against the plan's order: to confirm
+  17. segment #21 (teach, Room A, lying, 120 s, loss TX1 2 %, TX2 1 %, TX3 2 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  18. segment #22 (teach, Room C, sitting, 120 s, loss TX1 2 %, TX2 1 %, TX3 0 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  19. step 11 = #24 (teach, Room B, standing, 120 s, loss TX1 1 %, TX2 1 %, TX3 2 %) was recorded after step 21, against the plan's order: to confirm
+  20. segment #25 (teach, Room C, lying, 120 s, loss TX1 1 %, TX2 0 %, TX3 0 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  21. step 9a = #26 (teach, Room A, sitting, 120 s, loss TX1 2 %, TX2 1 %, TX3 2 %) was recorded after step 11, against the plan's order: to confirm
+  22. step 19 = #27 (teach, Room B, walking, 120 s, loss TX1 1 %, TX2 0 %, TX3 0 %) follows step 9a, but 13, 16, 17, 18 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  23. step 22a = #28 (teach, Hallway, walking, 120 s, loss TX1 1 %, TX2 1 %, TX3 0 %) follows step 19, but 22 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  24. step 13 = #29 (teach, Room A, standing, 120 s, loss TX1 1 %, TX2 1 %, TX3 2 %) was recorded after step 22a, against the plan's order: to confirm
+  25. step 22 = #30 (teach, Room B, standing, 120 s, loss TX1 1 %, TX2 0 %, TX3 0 %) follows step 13, but 16, 17, 18 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  26. step 18 = #31 (teach, Room A, standing, 120 s, loss TX1 2 %, TX2 1 %, TX3 2 %) was recorded after step 22, against the plan's order: to confirm
+  27. step 17 = #32 (teach, Room C, walking, 120 s, loss TX1 1 %, TX2 0 %, TX3 0 %) was recorded after step 18, against the plan's order: to confirm
+  28. step 7 = #33 (test, truth Empty, 300 s, loss TX1 1 %, TX2 1 %, TX3 1 %) was recorded after step 17, against the plan's order: to confirm
+  29. segment #34 (teach, Room A, standing, mark A1, 60 s, loss TX1 1 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  30. segment #35 (teach, Room C, standing, mark C3, 60 s, loss TX1 0 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  31. step D_probe1 = #36 (teach, Room B, standing, mark B2, 60 s, loss TX1 0 %, TX2 0 %, TX3 0 %) follows step 7, but 9, 16, 23, 24 came between them in the plan and have no recording yet: to confirm (skipped, or recorded out of order)
+  32. segment #38 (teach, Entrance, standing, mark E1, 60 s, loss TX1 0 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  33. segment #39 (teach, Room C, standing, mark C1, 60 s, loss TX1 0 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  34. segment #40 (teach, Room A, standing, mark A3, 60 s, loss TX1 0 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  35. segment #42 (teach, Room C, standing, mark C2, 60 s, loss TX1 1 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  36. segment #43 (teach, Entrance, standing, mark E2, 60 s, loss TX1 0 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  37. segment #44 (teach, Room A, standing, mark A2, 60 s, loss TX1 1 %, TX2 0 %, TX3 0 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  38. step G8 = #46 (teach, Room C, walking, mark C2, 60 s, loss TX1 0 %, TX2 2 %, TX3 3 %) was recorded after step D_probe3, against the plan's order: to confirm
+  39. step G4 = #48 (teach, Room B, walking, mark B3, 60 s, loss TX1 1 %, TX2 0 %, TX3 1 %) was recorded after step G9, against the plan's order: to confirm
+  40. step G3 = #50 (teach, Room A, walking, mark A2, 60 s, loss TX1 0 %, TX2 0 %, TX3 1 %) was recorded after step G5, against the plan's order: to confirm
+  41. step G1 = #51 (teach, Room B, walking, mark B1, 60 s, loss TX1 0 %, TX2 0 %, TX3 1 %) was recorded after step G3, against the plan's order: to confirm
+  42. segment #56 (teach, Room C, standing, mark C1, 60 s, loss TX1 0 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  43. segment #57 (teach, Room A, standing, mark A1, 60 s, loss TX1 1 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  44. segment #58 (teach, Entrance, standing, mark E1, 60 s, loss TX1 0 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  45. segment #59 (teach, Room C, standing, mark C3, 60 s, loss TX1 0 %, TX2 2 %, TX3 2 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  46. segment #60 (teach, Room A, standing, mark A3, 60 s, loss TX1 1 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  47. segment #61 (teach, Room C, standing, mark C2, 60 s, loss TX1 2 %, TX2 0 %, TX3 2 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  48. segment #62 (teach, Room B, standing, mark B1, 60 s, loss TX1 0 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  49. segment #63 (teach, Room A, standing, mark A2, 60 s, loss TX1 1 %, TX2 0 %, TX3 0 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  50. segment #64 (teach, Entrance, standing, mark E2, 60 s, loss TX1 1 %, TX2 0 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  51. segment #65 (teach, Room B, standing, mark B3, 60 s, loss TX1 0 %, TX2 1 %, TX3 1 %) matches no step of the plan that is still open: declare it extra with a reason, or map it by hand
+  52. plan step 9 (test) has no recording: declare it lost with the reason, or map it by hand
+  53. plan step 16 (test) has no recording: declare it lost with the reason, or map it by hand
+  54. plan step 23 (test) has no recording: declare it lost with the reason, or map it by hand
+  55. plan step 24 (test) has no recording: declare it lost with the reason, or map it by hand
+  56. optional block G partly found (G1, G2, G3, G4, G5, G6, G7, G8, G9; missing G_empty): map the rest or declare it lost (a block is scored whole or not at all)
+  57. optional block D partly found (D_probe1, D_probe2, D_probe3, D_probe4, D_sit, D_lie; missing D_baseline, D_empty): map the rest or declare it lost (a block is scored whole or not at all)
+
+notes (no action needed):
+  - step 3 = #3 (teach, Room A, sitting, 120 s, loss TX1 1 %, TX2 2 %, TX3 2 %): the registered length is 600 s (cut short or longer: the scorer notes it)
+  - step 8 = #5 (teach, Room B, lying, 120 s, loss TX1 2 %, TX2 0 %, TX3 1 %): the registered length is 600 s (cut short or longer: the scorer notes it)
+  - step 5 = #7 (teach, Room B, sitting, 120 s, loss TX1 1 %, TX2 0 %, TX3 1 %): the registered length is 600 s (cut short or longer: the scorer notes it)
+  - segment #9 (teach, Room A, standing, 120 s, loss TX1 4 %, TX2 4 %, TX3 1 %) was replaced by #29 in the corrections file: left out (the scorers do the same)
+  - step 6 = #11 (teach, Room C, sitting, 120 s, loss TX1 2 %, TX2 1 %, TX3 2 %): the registered length is 600 s (cut short or longer: the scorer notes it)
+  - segment #13 (teach, Room B, standing, 120 s, loss TX1 3 %, TX2 2 %, TX3 2 %) was replaced by #30 in the corrections file: left out (the scorers do the same)
+  - step D_lie = #16 (teach, Room B, lying, 120 s, loss TX1 3 %, TX2 1 %, TX3 2 %): the registered length is 300 s (cut short or longer: the scorer notes it)
+  - segment #17 (teach, Room A, standing, 120 s, loss TX1 10 %, TX2 0 %, TX3 0 %) was replaced by #31 in the corrections file: left out (the scorers do the same)
+  - segment #18 (teach, Room C, walking, 120 s, loss TX1 12 %, TX2 9 %, TX3 2 %) was replaced by #32 in the corrections file: left out (the scorers do the same)
+  - step D_sit = #19 (teach, Room B, sitting, 120 s, loss TX1 4 %, TX2 7 %, TX3 0 %): the registered length is 300 s (cut short or longer: the scorer notes it)
+  - step 9a = #26 (teach, Room A, sitting, 120 s, loss TX1 2 %, TX2 1 %, TX3 2 %): the registered length is 600 s (cut short or longer: the scorer notes it)
+  - optional D2: not recorded
+  - optional H: not recorded
+
+This is a draft: no scorer was run. Next: settle the items above in the file, then confirm_step_map.py.

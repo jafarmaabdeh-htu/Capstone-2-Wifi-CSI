@@ -1,0 +1,19 @@
+S9.10. A ROOM FOR A RESTING PERSON, NO WALK FIRST (exploratory; plan addendum e9e0e64). 85 s windows; plain slow statistic per board, and its z over the night's baseline 85 s windows
+
+  21 December (one 85 s window per step, 30-115 s): strongest board on the slow statistic | largest z (zone)
+    standing in Room A: strongest board 0/2 (named C 2) | zone 0/2 (named C 2)
+    standing in Room B: strongest board 2/2 (named B 2) | zone 1/2 (named C 1, B 1)
+    standing in Room C: strongest board 2/2 (named C 2) | zone 2/2 (named C 2)
+    standing, all rooms: strongest board 4/6, zone 3/6
+    sitting in Room A: strongest board 2/2 (named A 2) | zone 2/2 (named A 2)
+    sitting in Room B: strongest board 1/2 (named C 1, B 1) | zone 2/2 (named B 2)
+    sitting in Room C: strongest board 2/2 (named C 2) | zone 1/2 (named C 1, B 1)
+    sitting, all rooms: strongest board 5/6, zone 5/6
+    lying in Room A: strongest board 1/2 (named B 1, A 1) | zone 1/2 (named B 1, A 1)
+    lying in Room B: strongest board 1/2 (named B 1, C 1) | zone 2/2 (named B 2)
+    lying in Room C: strongest board 0/2 (named B 2) | zone 0/2 (named B 2)
+    lying, all rooms: strongest board 2/6, zone 3/6
+
+  tonight's PM (truth Room B; 85 s windows at 60-145, 145-230, 230-315, 315-400 s)
+    sitting: strongest board names C 3, B 1; zone names C 4; strongest cue response: Room C (median cue s orange 9.4, white 5.4, yellow 2.8)
+    lying: strongest board names C 4; zone names C 4; strongest cue response: Room C (median cue s orange 8.5, white 1.9, yellow 1.1)

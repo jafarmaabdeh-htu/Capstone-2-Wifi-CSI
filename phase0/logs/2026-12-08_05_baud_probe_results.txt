@@ -1,0 +1,12 @@
+# Console-speed probe (script: 2026-12-08_05_baud_probe_script.py). The pink RX ran
+# firmware 0.1.0 with its console at 921600; for each host speed the script rebooted
+# the board and read for 6 s. No host speed gave readable lines, which pointed at the
+# driver rather than the firmware.
+
+  115200 baud:    735 bytes,  51.2% printable, protocol lines: 0
+  230400 baud:   1237 bytes,  40.6% printable, protocol lines: 0
+  460800 baud:   2459 bytes,  34.4% printable, protocol lines: 0
+  921600 baud:   4023 bytes,  16.9% printable, protocol lines: 0
+ 1000000 baud:   4957 bytes,  47.9% printable, protocol lines: 0
+ 1500000 baud:   6289 bytes,  27.6% printable, protocol lines: 0
+ 2000000 baud:   7134 bytes,   8.0% printable, protocol lines: 0

@@ -1,0 +1,81 @@
+the list: 28 trials (seed 9677799476723891981); Empty 4, walking 12, standing 4, sitting 4, lying 4
+TRUTH JOIN, the Room A blind test on yellow alone, 27 December 2026. Answers: 2026-12-27_roomA_answers.json (scorer sha256 48e778569191); constants: line -12.16 dB, standing cut 0.5157, house cut 0.2178
+
+EVERY TRIAL (n · round · truth · serial · the scorer's answer · right?)
+   1 r1 walking A2 (near, close)           serial  10 -> walking · near / close (secondary near)              RIGHT (three classes right)
+   2 r1 standing                           serial   1 -> standing                                             RIGHT
+   3 r1 Empty                              serial   9 -> empty                                                RIGHT
+   4 r1 lying                              serial  17 -> sitting                                              wrong
+   5 r1 walking A3 (far, far)              serial  19 -> walking · far / far (secondary far)                  RIGHT (three classes right)
+   6 r1 sitting                            serial  23 -> standing                                             wrong
+   7 r1 walking A1 (near, very close)      serial  24 -> walking · near / close (secondary near)              RIGHT (three classes wrong)
+   8 r2 sitting                            serial  26 -> standing                                             wrong
+   9 r2 walking A3 (far, far)              serial  22 -> walking · far / far (secondary far)                  RIGHT (three classes right)
+  10 r2 lying                              serial  27 -> empty                                                wrong
+  11 r2 walking A1 (near, very close)      serial   7 -> walking · near / close (secondary near)              RIGHT (three classes wrong)
+  12 r2 standing                           serial  14 -> standing                                             RIGHT
+  13 r2 walking A2 (near, close)           serial   5 -> walking · near / close (secondary near)              RIGHT (three classes right)
+  14 r2 Empty                              serial  25 -> empty                                                RIGHT
+  15 r3 walking A1 (near, very close)      serial  28 -> walking · near / close (secondary near)              RIGHT (three classes wrong)
+  16 r3 lying                              serial  21 -> sitting                                              wrong
+  17 r3 walking A3 (far, far)              serial  13 -> walking · far / far (secondary far)                  RIGHT (three classes right)
+  18 r3 walking A2 (near, close)           serial  18 -> walking · near / close (secondary near)              RIGHT (three classes right)
+  19 r3 Empty                              serial   8 -> empty                                                RIGHT
+  20 r3 standing                           serial   2 -> standing                                             RIGHT
+  21 r3 sitting                            serial  20 -> standing                                             wrong
+  22 r4 Empty                              serial  15 -> empty                                                RIGHT
+  23 r4 walking A3 (far, far)              serial  16 -> walking · far / far (secondary far)                  RIGHT (three classes right)
+  24 r4 sitting                            serial   3 -> standing                                             wrong
+  25 r4 standing                           serial   4 -> walking · far / far (secondary far)                  wrong
+  26 r4 walking A2 (near, close)           serial  12 -> walking · near / close (secondary near)              RIGHT (three classes right)
+  27 r4 lying                              serial  11 -> sitting                                              wrong
+  28 r4 walking A1 (near, very close)      serial   6 -> walking · near / close (secondary near)              RIGHT (three classes wrong)
+
+ENDPOINTS (exact 95 % intervals; trials not counted are left out of the denominators and listed above)
+  Empty called empty: 4/4 (1.00; 95 % 0.40-1.00)
+  person found, walking: 12/12 (1.00; 95 % 0.74-1.00)
+  person found, standing: 4/4 (1.00; 95 % 0.40-1.00)
+  person found, sitting: 4/4 (1.00; 95 % 0.40-1.00)
+  person found, lying: 3/4 (0.75; 95 % 0.19-0.99)
+  walking called walking: 12/12 (1.00; 95 % 0.74-1.00)
+  far against near right, primary: 12/12 (1.00; 95 % 0.74-1.00); secondary (house cut): 12/12 (1.00; 95 % 0.74-1.00)
+  three classes right, primary: 8/12 (0.67; 95 % 0.35-0.90)
+  whole answer right (with far / near): Empty 4/4; walking 12/12; standing 3/4; sitting 0/4; lying 0/4; in all 19/28 (0.68; 95 % 0.48-0.84)
+  whole answer right (with the three classes): Empty 4/4; walking 8/12; standing 3/4; sitting 0/4; lying 0/4; in all 15/28 (0.54; 95 % 0.34-0.72)
+  (the room is not an endpoint: with one board every present answer names Room A)
+
+POSTURE LABEL: truth (rows) against the answer (columns)
+                 empty   walking  standing   sitting     lying      none
+  Empty              4         0         0         0         0         0
+  walking            0        12         0         0         0         0
+  standing           0         1         3         0         0         0
+  sitting            0         0         4         0         0         0
+  lying              1         0         0         3         0         0
+  diagonal: 19/28 (0.68; 95 % 0.48-0.84)
+
+THREE CLASSES (walking trials): truth -> answer: close -> close: 4; far -> far: 4; very close -> close: 4
+
+BY ROUND (descriptive; the stop rule allows stopping after any complete round)
+  round 1: whole answer 5/7
+  round 2: whole answer 5/7
+  round 3: whole answer 5/7
+  round 4: whole answer 4/7
+
+DESCRIPTIVE (no claim)
+  answers from the first 30 s: Empty called empty 4/4; walking found 12/12; standing found 4/4; sitting found 4/4; lying found 3/4; whole answer 20/28
+  answers from the first 60 s: Empty called empty 4/4; walking found 12/12; standing found 4/4; sitting found 4/4; lying found 4/4; whole answer 19/28
+  the Empty trials per 30 s window (present = a false alarm): #3 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty; #14 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty; #19 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty; #22 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty
+  the distance stage alone (yellow's level of every walking trial, the same rules; from the stored values):
+    #1 A2: level +0.571 -> near / close (house cut near)
+    #5 A3: level +0.077 -> far / far (house cut far)
+    #7 A1: level +0.547 -> near / close (house cut near)
+    #9 A3: level +0.094 -> far / far (house cut far)
+    #11 A1: level +0.502 -> near / close (house cut near)
+    #13 A2: level +0.591 -> near / close (house cut near)
+    #15 A1: level +0.507 -> near / close (house cut near)
+    #17 A3: level +0.076 -> far / far (house cut far)
+    #18 A2: level +0.598 -> near / close (house cut near)
+    #23 A3: level +0.090 -> far / far (house cut far)
+    #26 A2: level +0.532 -> near / close (house cut near)
+    #28 A1: level +0.523 -> near / close (house cut near)
+    far against near 12/12, three classes 8/12, house cut 12/12

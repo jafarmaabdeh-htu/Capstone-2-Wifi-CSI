@@ -1,0 +1,1 @@
+confirmed step map written to /private/tmp/claude-501/s/441199467075/scratchpad/chain_confirmed_main.json. Next, the scorer (docs/after_the_session.md).

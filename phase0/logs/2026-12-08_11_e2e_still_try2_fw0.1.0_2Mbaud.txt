@@ -1,0 +1,52 @@
+== Board ==
+  fw=csi_rx, ver=0.1.0, idf=v5.5.6, board_mac=88:13:bf:00:26:28, tx_mac=1a:00:00:00:00:01, channel=11, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, format=CSI1, country=01, country_channels=1-11
+  survey_aps_found=22
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    7    -44 dBm     2
+   2    0          -     0
+   3    0          -     0
+   4    0          -     0
+   5    2    -48 dBm     0
+   6    2    -61 dBm     0
+   7    0          -     0
+   8    4    -58 dBm     3
+   9    1    -57 dBm     0
+  10    1    -57 dBm     0
+  11    5    -56 dBm     0   <- link channel
+  12    0          -     0
+  13    0          -     0
+
+== RX device counters (last STAT line) ==
+  CSI records from our TX: 1837, lost (seq gaps): 65, queue drops: 0, missing seq: 0, queue high-water: 0/64
+  frames from other devices on the link channel: 6/s
+
+== CSI stream (20.0 s) ==
+  packets: 1752  ->  87.6/s (expected 100)
+  packet loss from seq gaps: 12.40 %  (1752 of 2000)   TX reboots seen: 0
+  RSSI: mean -45.1 dBm, std 0.3, range -50..-45; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   CSI length 256 bytes: 100.0 %   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 11.41 ms, std 6.69 ms, max 79.9 ms
+  malformed CSI lines: 176
+    e.g. (393 chars) CSI,36684,3111609,-46,-96,11,1,0,0,0,11,0,0,1,256,MzADABL7FPsT+hX6FPkU+BT4FPcU9xX1FfUV9RbzFvQY8hjzGv
+    e.g. (393 chars) CSI,36695,3221622,-45,-96,11,1,0,0,0,11,0,0,1,256,MzADAAr0CvMK9ArzCvIK8gryCfEJ8AnvCO8I7wntCe0K7ArsC+
+    e.g. (393 chars) CSI,36696,3236026,-46,-96,11,1,0,0,0,11,0,0,1,256,MzADABD3EfYQ9hL1EfUS9BH0EfMR8hHvEO8R7xLuEu8U7RPtFu
+
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26; '·' = invalid):
+    -26 ▁▁▁▂▂▂▂▂▂▂▃▂▂▂▂▂▂▂▃▃▃▃▃▃▄▅ | ·▄▅▄▅▅▅▅▅▅▆▆▆▇▇▇▇██▇█▇▇█▇▇ +26
+  temporal variation (median over subcarriers, per-packet normalised): 0.029   <- compare: everyone still vs. someone walking between the boards
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  FAIL  packet rate 87.6/s >= 90/s
+  PASS  sequence number present in 100.0 % of packets
+  FAIL  packet loss 12.40 % < 5 %
+  PASS  TX did not reboot during the capture (0 reboots)
+  PASS  HT 20 MHz frames 100.0 % >= 99 %
+  PASS  CSI length 256 bytes (LLTF + HT-LTF) in 100.0 % >= 99 %
+  FAIL  malformed lines 176 <= 1 % of 1752
+
+RESULT: FAIL

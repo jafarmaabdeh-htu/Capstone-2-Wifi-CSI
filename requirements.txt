@@ -1,0 +1,5 @@
+# Python packages for tools/*.py
+# Environment: ~/.venvs/csi-wifi (Python 3.14), see docs/phase0_setup.md
+#   ~/.venvs/csi-wifi/bin/python -m pip install -r requirements.txt
+pyserial>=3.5
+numpy>=2.0

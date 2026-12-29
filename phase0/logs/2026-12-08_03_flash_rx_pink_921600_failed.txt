@@ -1,0 +1,15 @@
+# First flash of the pink board at 921600 baud: failed right after esptool switched speed.
+# Excerpt of the esptool output (the full log file was overwritten by the next, successful flash).
+# Cause: macOS's built-in CH340 driver can't do 921600. Fix: flash at 460800 (D-009).
+
+esptool.py --chip esp32 -p /dev/cu.usbserial-1240 -b 921600 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 csi_rx.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.14.0
+Connecting....
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 921600
+Changed.
+A fatal error occurred: Unable to verify flash chip connection (Packet content transfer stopped (received 6 bytes)).
+CMake Error at run_serial_tool.cmake:67 (message):

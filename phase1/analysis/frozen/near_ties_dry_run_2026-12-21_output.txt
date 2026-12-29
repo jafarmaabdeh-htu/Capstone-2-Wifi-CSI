@@ -1,0 +1,6 @@
+near ties of dry_run_map_2026-12-21.json (main, DRY RUN): decisions within 0.5 of the cut z = 5.0
+  plain reading (fast or plain slow z, any link): decisions within 0.5 of the cut: 0 of 15
+  the projection's z (any link): decisions within 0.5 of the cut: 3 of 39
+    step 9a (#26), 60-120 s: z 4.87 (does not fire)
+    step H2 (#33), 60-130 s: z 4.86 (does not fire)
+    step H2 (#33), 60-180 s: z 4.55 (does not fire)

@@ -1,0 +1,13 @@
+S22: 2026-12-21, per field; the cold-start rule J1b-z with 20 seeds; A = the registered 100 fast and 500 slow shuffles, B = 100 fast and 2,000 slow
+
+| Decision | windows | count per seed, A: lowest / median / highest | decisions that change with the seed, A | the same, B (2,000) | within 0.5 of the cut (A, median z) |
+|---|---|---|---|---|---|
+| walks present | 6 | 6 / 6 / 6 | 0 | 0 (counts 6-6) | 0 |
+| standing present | 24 | 23 / 23 / 23 | 0 | 0 (counts 23-23) | 0 |
+| sitting, plain statistic | 6 | 0 / 0 / 0 | 0 | 0 (counts 0-0) | 0 |
+| sitting, projection | 6 | 3 / 3 / 4 | 1 | 1 (counts 3-4) | 1 |
+| nobody home, rule fires (fast or plain) | 15 | 0 / 0 / 0 | 0 | 0 (counts 0-0) | 0 |
+| nobody home, projection fires | 15 | 0 / 0 / 0 | 0 | 0 (counts 0-0) | 0 |
+
+the windows whose decision depends on the seed (A), with their deciding z over the 20 seeds (lowest / median / highest):
+  sitting, projection: segment #19 at 0 s into its windows: A 4.52 / 4.98 / 5.78; B 4.88 / 5.08 / 5.35; fires in 10 of 20 seeds (A), 13 of 20 (B)

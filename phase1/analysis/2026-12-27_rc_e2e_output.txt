@@ -1,0 +1,83 @@
+1. The stop rule (BT_24..BT_28 not recorded)
+  PASS: the export lists BT_24..BT_28 as not recorded and exports 23 trials
+stage 1: wrote /private/tmp/claude-501/s/441199467075/scratchpad/rc_e2e/stage1.json (23 serials)
+stage 2: wrote /private/tmp/claude-501/s/441199467075/scratchpad/rc_e2e/stage2.json (16 serials; fitted on 7)
+RC JOIN. Every exported trial: n, round, truth -> fixed / M27 / M27-z / one-round / M27+R1 | edge | breath
+  complete rounds [1, 2, 3] of [1, 2, 3, 4]; not recorded: [24, 25, 26, 27, 28]; recorded but not counted: none
+  round 1's counted trials hold all five classes
+   1 r1 walking  A2 -> walking / walking / walking / (round 1) / (round 1) | close | -
+   2 r1 standing    -> standing / standing / standing / (round 1) / (round 1) | None | -
+   3 r1 empty       -> empty / empty / empty / (round 1) / (round 1) | None | -
+   4 r1 lying       -> sitting / lying / lying / (round 1) / (round 1) | None | breath
+   5 r1 walking  A3 -> walking / walking / walking / (round 1) / (round 1) | far | -
+   6 r1 sitting     -> standing / sitting / sitting / (round 1) / (round 1) | None | breath
+   7 r1 walking  A1 -> walking / walking / walking / (round 1) / (round 1) | very close | -
+   8 r2 sitting     -> standing / sitting / sitting / sitting / sitting | None | breath
+   9 r2 walking  A3 -> walking / walking / walking / walking / walking | far | -
+  10 r2 lying       -> empty / lying / lying / lying / lying | None | breath
+  11 r2 walking  A1 -> walking / walking / walking / walking / walking | very close | -
+  12 r2 standing    -> standing / standing / standing / standing / standing | None | -
+  13 r2 walking  A2 -> walking / walking / walking / walking / walking | close | -
+  14 r2 empty       -> empty / empty / empty / empty / empty | None | -
+  15 r3 walking  A1 -> walking / walking / walking / walking / walking | very close | -
+  16 r3 lying       -> sitting / lying / lying / lying / lying | None | breath
+  17 r3 walking  A3 -> walking / walking / walking / walking / walking | far | -
+  18 r3 walking  A2 -> walking / walking / walking / walking / walking | close | -
+  19 r3 empty       -> empty / empty / empty / empty / empty | None | -
+  20 r3 standing    -> standing / standing / standing / sitting / standing | None | -
+  21 r3 sitting     -> standing / sitting / sitting / sitting / sitting | None | breath
+  22 r4 empty       -> empty / empty / empty / empty / empty | None | -   (its round is not complete: outside the endpoints)
+  23 r4 walking  A3 -> walking / walking / walking / walking / walking | far | -   (its round is not complete: outside the endpoints)
+
+ENDPOINTS on the counted trials of the complete rounds [1, 2, 3]; one-round and M27+R1 on those of rounds 2 onwards (exact 95 % intervals)
+  fixed: five classes 15/21 (0.71; 95 % 0.48-0.89); empty or not 20/21 (0.95; 95 % 0.76-1.00); empty 3/3, walking 9/9, standing 3/3, sitting 0/3, lying 0/3
+  M27: five classes 21/21 (1.00; 95 % 0.84-1.00); empty or not 21/21 (1.00; 95 % 0.84-1.00); empty 3/3, walking 9/9, standing 3/3, sitting 3/3, lying 3/3
+  M27z: five classes 21/21 (1.00; 95 % 0.84-1.00); empty or not 21/21 (1.00; 95 % 0.84-1.00); empty 3/3, walking 9/9, standing 3/3, sitting 3/3, lying 3/3
+  one_round: five classes 13/14 (0.93; 95 % 0.66-1.00); empty or not 14/14 (1.00; 95 % 0.77-1.00); empty 2/2, walking 6/6, standing 1/2, sitting 2/2, lying 2/2
+  m27_plus_r1: five classes 14/14 (1.00; 95 % 0.77-1.00); empty or not 14/14 (1.00; 95 % 0.77-1.00); empty 2/2, walking 6/6, standing 2/2, sitting 2/2, lying 2/2
+  distance, walking trials: spectral edge three classes 9/9 (1.00; 95 % 0.66-1.00), far against near 9/9 (1.00; 95 % 0.66-1.00); registered fast-level rule three classes 6/9 (0.67; 95 % 0.30-0.93), far against near 9/9 (1.00; 95 % 0.66-1.00)
+  breathing: lying called breathing 3/3 (1.00; 95 % 0.29-1.00); nobody-home called not breathing 3/3 (1.00; 95 % 0.29-1.00); (descriptive) sitting 3/3, standing 0/3
+
+  PASS: the join: rounds 1-3 complete, round 4 not
+  PASS: the join: exactly trials 22 and 23 outside the endpoints
+  PASS: the join: fixed rules over 21 trials, one-round over 14
+  PASS: every stage-1 answer equals the dry run's for the same trial (23 trials)
+  PASS: every stage-2 answer equals the dry run's for the same trial (16 trials)
+2. The commit guards
+  PASS: stage 2 refuses an output that is not committed
+  PASS: the join refuses an output that is not committed
+  PASS: the end block refuses an output that is not committed
+  PASS: a committed, unchanged file passes the guard (2026-12-27_rc_M27.json)
+3. The end block (stand-ins: EB_1 = trial 25's window, EB_3 = trial 27's, main 3 = main 2's)
+  PASS: EB_1 and EB_3 exported, EB_2 and EB_4 not recorded, main 3 given
+  PASS: no breath count found (none was typed on 27 December)
+RC END BLOCK (not blind; outside the blind endpoints). Not counted or not recorded: ['EB_2 (not recorded)', 'EB_4 (not recorded)']
+  EB_1: fixed walking / M27 standing / M27-z standing / one-round standing / M27+R1 standing | edge far | -
+  EB_3: fixed sitting / M27 lying / M27-z lying / one-round lying / M27+R1 lying | edge None | breath | detector 18.5, counted None breaths = None per minute, met (within 2): None
+  main 3: 0 of 17 windows called breathing (largest S1 5.397 against main 2's 5.397)
+  PASS: EB_1's answers equal the dry run's for trial 25 (fixed, M27, M27-z, edge, breath; one-round, M27+R1)
+  PASS: EB_3's answers equal the dry run's for trial 27 (fixed, M27, M27-z, edge, breath; one-round, M27+R1)
+  PASS: EB_3: a detector rate, no count, so the criterion is not decided
+  PASS: main 3 (main 2 itself): no false alarm, the same largest S1
+4. The typed breath counts
+  notes [(900.0, 'breaths 10'), (1010.0, 'breaths 35'), (1020.0, 'Set-up measurements: 3 m'), (1290.0, 'EB_4 breaths 99'), (1310.0, 'EB_3 breaths 36'), (1320.0, 'breath count 33'), (1330.0, 'breaths EB_3 37'), (1400.0, '34')] -> {'EB_3': 37, 'EB_4': 34}
+  PASS: before EB_3's stop ignored; by time; by name; a number alone; the last note counts: EB_3 37, EB_4 34
+  PASS: only EB_3 recorded: a note after its stop goes to EB_3
+5. Amendment 1 (round 1's lying trial, BT_04, cut to 100 s: not counted, so round 1 lacks lying)
+RC JOIN. Every exported trial: n, round, truth -> fixed / M27 / M27-z / one-round / M27+R1 | edge | breath
+  complete rounds [1, 2, 3, 4] of [1, 2, 3, 4]; not recorded: none; recorded but not counted: ['4 (100.0 s long (last of 1 take(s)))']
+  round 1's counted trials hold no lying: one-round and M27+R1 are descriptive only (amendment 1)
+
+ENDPOINTS on the counted trials of the complete rounds [1, 2, 3, 4]; one-round and M27+R1 on those of rounds 2 onwards (exact 95 % intervals)
+  fixed: five classes 19/27 (0.70; 95 % 0.50-0.86); empty or not 26/27 (0.96; 95 % 0.81-1.00); empty 4/4, walking 12/12, standing 3/4, sitting 0/4, lying 0/3
+  M27: five classes 27/27 (1.00; 95 % 0.87-1.00); empty or not 27/27 (1.00; 95 % 0.87-1.00); empty 4/4, walking 12/12, standing 4/4, sitting 4/4, lying 3/3
+  M27z: five classes 27/27 (1.00; 95 % 0.87-1.00); empty or not 27/27 (1.00; 95 % 0.87-1.00); empty 4/4, walking 12/12, standing 4/4, sitting 4/4, lying 3/3
+  one_round: five classes 16/21 (0.76; 95 % 0.53-0.92); empty or not 21/21 (1.00; 95 % 0.84-1.00); empty 3/3, walking 9/9, standing 2/3, sitting 2/3, lying 0/3   DESCRIPTIVE ONLY, not an endpoint (amendment 1: round 1 has no counted trial of lying)
+  m27_plus_r1: five classes 21/21 (1.00; 95 % 0.84-1.00); empty or not 21/21 (1.00; 95 % 0.84-1.00); empty 3/3, walking 9/9, standing 3/3, sitting 3/3, lying 3/3   DESCRIPTIVE ONLY, not an endpoint (amendment 1: round 1 has no counted trial of lying)
+  distance, walking trials: spectral edge three classes 12/12 (1.00; 95 % 0.74-1.00), far against near 12/12 (1.00; 95 % 0.74-1.00); registered fast-level rule three classes 8/12 (0.67; 95 % 0.35-0.90), far against near 12/12 (1.00; 95 % 0.74-1.00)
+  breathing: lying called breathing 3/3 (1.00; 95 % 0.29-1.00); nobody-home called not breathing 4/4 (1.00; 95 % 0.40-1.00); (descriptive) sitting 3/4, standing 0/4
+  PASS: trial 4 recorded but not counted; all four rounds still complete
+  PASS: round 1 lacks lying: one-round and M27+R1 marked descriptive only, the other methods not
+  PASS: part 1 (all five classes in round 1): nothing marked
+
+RC E2E: 21/21 checks passed

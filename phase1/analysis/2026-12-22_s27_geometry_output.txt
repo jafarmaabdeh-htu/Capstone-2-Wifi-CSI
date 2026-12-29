@@ -1,0 +1,22 @@
+S27 (exploratory): the geometry with the true positions
+
+1. The model's error against the measured walking profiles (dB^2; the scan's best was 61 at x = +2.5, y = -1.0)
+  boards as in the sketch, pink at (+3.05, -0.5): error 109; Room A -2/+0/-2; Room B -14/+0/-28; Room C +0/-20/-19; Hallway -2/+0/-14
+  boards as in the sketch, pink at (+3.05, -1.0): error 66; Room A +0/-5/-5; Room B -7/+0/-26; Room C +0/-27/-24; Hallway +0/-5/-17
+  boards as in the sketch, pink at (+2.50, -1.0): error 61; Room A +0/-6/-3; Room B -6/+0/-23; Room C +0/-28/-23; Hallway +0/-6/-16
+  antennas on the doors, pink at (+3.05, -0.5): error 171; Room A -2/+0/-1; Room B -15/+0/-29; Room C +0/-13/-20; Hallway -3/+0/-14
+  antennas on the doors, pink at (+3.05, -1.0): error 58; Room A +0/-5/-4; Room B -8/+0/-27; Room C +0/-20/-25; Hallway +0/-4/-17
+  antennas on the doors, pink at (+2.50, -1.0): error 53; Room A +0/-5/-2; Room B -7/+0/-24; Room C +0/-21/-24; Hallway +0/-5/-15
+
+2. Block D: a person at Room B's bed, pink moved under it to the Entrance side of Room B's south wall
+  the registered formula (shared leg): median +14.7 dB, range +9.5 to +27.3 over 96 bed and pink positions
+  the full model, white: median +15.6 dB (+5.4 to +30.7); orange: median +31.6 dB (+20.8 to +46.8)
+  bed near the middle of Room B (-2.2, +1.5), pink now -0.5 m into the Entrance: shared leg +12.9 dB; full model white +13.5, orange +32.0
+  bed near the middle of Room B (-2.2, +1.5), pink now -1.0 m into the Entrance: shared leg +13.2 dB; full model white +13.3, orange +24.6
+
+3. Lying: cos a1 (vertical chest movement against the direction to the antenna), chest at 0.85-0.95 m
+  antenna at 0.8 m: cos a1 0.01-0.06 (bed 2.5-4 m from the door); against the earlier assumption 0.10-0.15: -11 dB on the breath's path change
+  antenna at 1.0 m: cos a1 0.01-0.06 (bed 2.5-4 m from the door); against the earlier assumption 0.10-0.15: -11 dB on the breath's path change
+  antenna at 1.2 m: cos a1 0.06-0.14 (bed 2.5-4 m from the door); against the earlier assumption 0.10-0.15: -2 dB on the breath's path change
+  antenna at 1.5 m: cos a1 0.14-0.25 (bed 2.5-4 m from the door); against the earlier assumption 0.10-0.15: +4 dB on the breath's path change
+  antenna at 2.0 m: cos a1 0.25-0.42 (bed 2.5-4 m from the door); against the earlier assumption 0.10-0.15: +9 dB on the breath's path change

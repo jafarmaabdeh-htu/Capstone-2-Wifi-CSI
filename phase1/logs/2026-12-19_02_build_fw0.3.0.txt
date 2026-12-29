@@ -1,0 +1,36 @@
+# Firmware 0.3.0 builds, 2026-12-19 (D-025). Full logs were not kept; per build: command, warning count, last lines.
+# Each TX ID has its own build folder in the mirror (~/esp/build/csi-wifi-fw/csi_tx/build-txN).
+
+$ tools/fw.sh build rx
+  output lines: 40, lines containing 'warning': 0, lines containing 'error:': 0
+  Bootloader binary size 0x65a0 bytes. 0xa60 bytes (9%) free.
+  csi_rx.bin binary size 0xb4290 bytes. Smallest app partition is 0x100000 bytes. 0x4bd70 bytes (30%) free.
+  Project build complete. To flash, run:
+  EXIT=0
+
+$ tools/fw.sh build tx --id 1
+  output lines: 1290, lines containing 'warning': 0, lines containing 'error:': 0
+  cmake define: -DCSI_TX_ID=1
+  Bootloader binary size 0x65a0 bytes. 0xa60 bytes (9%) free.
+  csi_tx.bin binary size 0xb44a0 bytes. Smallest app partition is 0x100000 bytes. 0x4bb60 bytes (30%) free.
+  Project build complete. To flash, run:
+  EXIT=0
+
+$ tools/fw.sh build tx --id 2
+  output lines: 1290, lines containing 'warning': 0, lines containing 'error:': 0
+  cmake define: -DCSI_TX_ID=2
+  Bootloader binary size 0x65a0 bytes. 0xa60 bytes (9%) free.
+  csi_tx.bin binary size 0xb44a0 bytes. Smallest app partition is 0x100000 bytes. 0x4bb60 bytes (30%) free.
+  Project build complete. To flash, run:
+  EXIT=0
+
+$ tools/fw.sh build tx --id 3
+  output lines: 1290, lines containing 'warning': 0, lines containing 'error:': 0
+  cmake define: -DCSI_TX_ID=3
+  Bootloader binary size 0x65a0 bytes. 0xa60 bytes (9%) free.
+  csi_tx.bin binary size 0xb44a0 bytes. Smallest app partition is 0x100000 bytes. 0x4bb60 bytes (30%) free.
+  Project build complete. To flash, run:
+  EXIT=0
+
+(The RX build was incremental: only main.c depends on the changed files, and it compiled without warnings. The TX builds were full builds in new folders.)
+TX binaries: 3 distinct files for the 3 IDs.

@@ -1,0 +1,104 @@
+1. score_next_session.py (the main session), real mode
+  ok   the synthetic session as planned (every block, a loss redo, a replaced step) passes the checks
+  ok   a step that is not in the plan                                           STOP: step '99' is not a step of the registered plan Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a rea
+  ok   a registered step neither mapped nor declared lost                       STOP: registered step 3 (A) is neither mapped nor declared lost Nothing is scored. Fix the step map (or declare the step lost / the segment extra,
+  ok   an optional block mapped in part (G without G5)                          STOP: optional block G is partly mapped (G1, G2, G3, G4, G6, G7, G8, G9, G_empty); map all of its steps or none: G1, G2, G3, G4, G5, G6, G7, G8, G
+  ok   H1 declared as step 9 while step 9 is lost                               STOP: H1 is declared as step 9, but step 9 is not mapped Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a
+  ok   a segment id that is not a number                                        STOP: step 3: segment id must be a number, got '2' Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a reaso
+  ok   a segment that does not exist                                            STOP: step 3: segment #9999 does not exist (or was replaced by a redo, or is deleted) Nothing is scored. Fix the step map (or declare the step los
+  ok   a segment that was replaced by a redo                                    STOP: step 13: segment #14 does not exist (or was replaced by a redo, or is deleted) Nothing is scored. Fix the step map (or declare the step lost
+  ok   a segment mapped twice                                                   STOP: segment #5 is mapped twice (4 and 7) Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a reason) and r
+  ok   a step mapped to a recording of another kind                             STOP: step 3 expects a teach, segment #5 is a test Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a reaso
+  ok   a step mapped to another place                                           STOP: step 5 expects Room B sitting, segment #4 is Room C sitting Nothing is scored. Fix the step map (or declare the step lost / the segment extr
+  ok   a step mapped to another activity                                        STOP: step 10 expects Room A walking, segment #15 is Room A standing Nothing is scored. Fix the step map (or declare the step lost / the segment e
+  ok   a loss redo naming no mapped step                                        STOP: segment #12: a loss redo must name the plan step it was redone for, as "loss_redo <step>" with that step mapped Nothing is scored. Fix the s
+  ok   a loss redo with no step at all                                          STOP: segment #12: a loss redo must name the plan step it was redone for, as "loss_redo <step>" with that step mapped Nothing is scored. Fix the s
+  ok   a loss redo of another step's recording                                  STOP: loss redo original #12 is not a recording of step 14 Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with
+  ok   a loss-redo original that does not exist                                 STOP: loss redo original #9999 does not exist Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a reason) an
+  ok   two originals declared for one redo                                      STOP: step 12 has more than one original declared as loss_redo; the rule allows one redo per step Nothing is scored. Fix the step map (or declare 
+  ok   a step not recorded at its plan's truth (test without truth)             STOP: step 4 expects a blind test with truth Empty, segment #5 has truth None Nothing is scored. Fix the step map (or declare the step lost / the 
+  ok   a circle on the wrong floor mark                                         STOP: step G1 expects floor mark B1, segment #28 has C3 Nothing is scored. Fix the step map (or declare the step lost / the segment extra, with a 
+  ok   a loss-redo original that was not lossy                                  STOP: segment #12 is declared a loss redo of step 12, but no link lost more than 10 % over it (sidecar: {'1': 1.0, '2': 1.0, '3': 1.0}) Nothing is
+  ok   a loss-redo original recorded after its redo                             STOP: the redo of step 12 (#13) was recorded before its original #12 Nothing is scored. Fix the step map (or declare the step lost / the segment e
+  ok   a segment that is neither a step nor extra                               STOP: segment #24 (teach, Entrance, standing) is neither a plan step nor declared extra Nothing is scored. Fix the step map (or declare the step l
+  ok   block G out of its registered order                                      STOP: block G: the circles were not recorded in the registered order B1, C3, A2, B3, C1, A3, B2, C2, A1 Nothing is scored. Fix the step map (or de
+  ok   a step cut short is noted, not stopped (as registered)                   passes the checks; note: ['step 3 (#2) cut short: 500 s of 600 s; the registered handling applies']
+
+2. score_helper_and_second_place.py, block E, real mode
+  ok   the synthetic block E as planned (options included, a loss redo)         passes the checks
+  ok   a step that is not in the plan                                           STOP: step 'E99' is not a step of block E Nothing is scored.
+  ok   a required step neither mapped nor declared lost                         STOP: step E4 is neither mapped nor declared lost Nothing is scored.
+  ok   a list of segments for one step (dry runs only)                          STOP: step E1: one segment per step (a list is allowed only for F2 in a dry run) Nothing is scored.
+  ok   a segment id that is not a number                                        STOP: step E1: segment id must be a number, got '2' Nothing is scored.
+  ok   a segment that does not exist                                            STOP: step E1: segment #9999 does not exist (or was replaced, or deleted) Nothing is scored.
+  ok   a segment mapped twice                                                   STOP: segment #7 is mapped twice (E4 and E7) Nothing is scored.
+  ok   a step mapped to a recording of another kind                             STOP: step E1 expects a teach, segment #7 is a test Nothing is scored.
+  ok   a step mapped to another place or activity                               STOP: step E1 expects Room A walking, segment #8 is Room A sitting Nothing is scored.
+  ok   a blind test without its truth                                           STOP: step E4 expects a blind test with truth Empty, segment #7 has None Nothing is scored.
+  ok   a loss redo naming no mapped step                                        STOP: segment #3: a loss redo must name a mapped step, as "loss_redo <step>" Nothing is scored.
+  ok   a loss redo of another step's recording                                  STOP: loss redo original #3 is not a recording of step E4 Nothing is scored.
+  ok   two originals declared for one redo                                      STOP: step E2: at most one redo per step Nothing is scored.
+  ok   a loss-redo original that was not lossy                                  STOP: segment #3 is declared a loss redo, but no link lost more than 10 % (sidecar {'1': 1.0, '2': 1.0, '3': 1.0}) Nothing is scored.
+  ok   a loss-redo original recorded after its redo                             STOP: the redo of step E2 was recorded before its original #3 Nothing is scored.
+  ok   a segment that is neither a step nor extra                               STOP: segment #5 is neither a step of block E nor declared extra Nothing is scored.
+  ok   a scene recorded with another number of people                           STOP: step E2 expects People 2, segment #4 has 1 Nothing is scored.
+  ok   a step cut short is noted, not stopped (as registered)                   passes the checks; note: ['step E1 (#2) lasted 30 s, registered 360 s; cut short: the windows that fit are used (the registered handling)']
+
+3. score_helper_and_second_place.py, block F, real mode
+  ok   the synthetic block F as planned (options included, a loss redo)         passes the checks
+  ok   a step that is not in the plan                                           STOP: step 'F99' is not a step of block F Nothing is scored.
+  ok   a required step neither mapped nor declared lost                         STOP: step F11 is neither mapped nor declared lost Nothing is scored.
+  ok   a list of segments for one step (dry runs only)                          STOP: step F3: one segment per step (a list is allowed only for F2 in a dry run) Nothing is scored.
+  ok   a segment id that is not a number                                        STOP: step F3: segment id must be a number, got '3' Nothing is scored.
+  ok   a segment that does not exist                                            STOP: step F3: segment #9999 does not exist (or was replaced, or deleted) Nothing is scored.
+  ok   a segment mapped twice                                                   STOP: segment #13 is mapped twice (F11 and F22) Nothing is scored.
+  ok   a step mapped to a recording of another kind                             STOP: step F3 expects a teach, segment #13 is a test Nothing is scored.
+  ok   a step mapped to another place or activity                               STOP: step F3 expects Room A walking, segment #7 is Room C walking Nothing is scored.
+  ok   a blind test without its truth                                           STOP: step F11 expects a blind test with truth Empty, segment #13 has None Nothing is scored.
+  ok   a loss redo naming no mapped step                                        STOP: segment #6: a loss redo must name a mapped step, as "loss_redo <step>" Nothing is scored.
+  ok   a loss redo of another step's recording                                  STOP: loss redo original #6 is not a recording of step F11 Nothing is scored.
+  ok   two originals declared for one redo                                      STOP: step F5: at most one redo per step Nothing is scored.
+  ok   a loss-redo original that was not lossy                                  STOP: segment #6 is declared a loss redo, but no link lost more than 10 % (sidecar {'1': 1.0, '2': 1.0, '3': 1.0}) Nothing is scored.
+  ok   a loss-redo original recorded after its redo                             STOP: the redo of step F5 was recorded before its original #6 Nothing is scored.
+  ok   a segment that is neither a step nor extra                               STOP: segment #4 is neither a step of block F nor declared extra Nothing is scored.
+  ok   a step cut short is noted, not stopped (as registered)                   passes the checks; note: ['step F3 (#3) lasted 30 s, registered 60 s; cut short: the windows that fit are used (the registered handling)']
+  ok   walks out of the registered order are noted                              passes the checks; note: ['the walks were not recorded in the registered order (the map is taken as the statement)']
+
+4. the draft and confirm helpers (draft_step_map.py, confirm_step_map.py) on synthetic sessions recorded as the sheets say
+  ok   the main scorer refuses an unconfirmed draft (a '_draft' key)            STOP: this step map is an unconfirmed draft (draft_step_map.py): settle every item it lists, then run confirm_step_map.py Nothing is scored. Fix t
+  ok   the E/F scorer refuses an unconfirmed draft (a '_to_confirm' key)        STOP: this step map is an unconfirmed draft (draft_step_map.py): settle every item it lists, then run confirm_step_map.py Nothing is scored.
+  ok   draft, main session, blocks 0-C with 9a, H, 15a and 22a                   29 steps as recorded: True; to confirm 0: []
+  ok   confirm accepts a draft with nothing open                          written
+  ok   the confirmed map passes the scorer's checks                                ok 
+  ok   draft, main session with a lossy step 12 recorded again                   29 steps as recorded: True; to confirm 1: ['step 12: #15 (teach, Room C, walking, 121 s, loss TX1 15 %, TX2 1 %, TX3 1 %) lost more th']
+  ok   confirm refuses while items are open                               refused
+  ok   the confirmed map passes the scorer's checks                                ok 
+  ok   draft, main session with every optional block (D and D2 share labels)     51 steps as recorded: True; to confirm 3: ['step G_empty = #41 (test, truth Empty, 301 s, loss TX1 1 %, TX2 1 %, TX3 1 %) by the recor', 'step D_lie = #46 (teach, Room B, lying, 301 s, loss TX1 1 %, TX2 1 %, TX3 1 %) by the reco', 'step D_empty = #47 (test, truth Empty, 301 s, loss TX1 1 %, TX2 1 %, TX3 1 %) by the recor']
+  ok   confirm refuses while items are open                               refused
+  ok   the confirmed map passes the scorer's checks                                ok 
+  ok   draft, block E with E0 and E8                                             9 steps as recorded: True; to confirm 0: []
+  ok   confirm accepts a draft with nothing open                          written
+  ok   the confirmed map passes the scorer's checks                                ok 
+  ok   draft, block F                                                            22 steps as recorded: True; to confirm 0: []
+  ok   confirm accepts a draft with nothing open                          written
+  ok   the confirmed map passes the scorer's checks                                ok 
+
+5. option P, the helper alone (its own script; the draft helper tells the helper's steps by the Person field)
+  ok   the helper alone as planned passes the checks                            ok
+  ok   a P step mapped to the walk of the user stops                            STOP
+  ok   a P step recorded with Person P1 stops                                   STOP
+  ok   draft E: the steps of the helper go to extra as option P; E1 stays       yes
+  ok   draft P: P1-P6 found by the Person field, nothing to confirm             yes
+
+6. the rate seatbelt (both scorers call score_next_session.rates_or_stop after loading)
+  ok   three links at 100 a second pass                                         ok (TX1 100/s, TX2 100/s, TX3 100/s)
+  ok   white at 200 a second stops, with the remedy named                       stop
+  ok   a link at 125 a second (all-board option) passes                         ok (TX1 125/s, TX2 125/s, TX3 125/s)
+
+7. the unbroken real maps still run end to end (dry runs on 2026-12-21)
+  ok   main session                                                             exit 0, 1.3 min
+  ok   block E                                                                  exit 0, 1.1 min
+  ok   block F                                                                  exit 0, 2.9 min
+
+ALL CHECKS PASSED
+exit 0

@@ -1,0 +1,322 @@
+{
+  "description": "CSI session (docs/session.md). Raw stream: the .csi.txt of the same name.",
+  "started": "2026-12-20T01:39:41",
+  "updated": "2026-12-20T02:05:37",
+  "stopped": "2026-12-20T02:05:37",
+  "raw_file": "2026-12-20_013941_session.csi.txt",
+  "raw_lines": 466300,
+  "run_log": "session_2026-12-20_013941.log",
+  "git": {
+    "commit": "86c61f88f19443e13deed488b6e5e99de4a60287",
+    "dirty": true
+  },
+  "doors": "closed",
+  "rooms": {
+    "1": "Room C",
+    "2": "Room B",
+    "3": "Room A"
+  },
+  "boards": {
+    "1": "orange",
+    "2": "white",
+    "3": "yellow"
+  },
+  "board_banner": {
+    "fw": "csi_rx",
+    "ver": "0.4.0",
+    "idf": "v5.5.6",
+    "board_mac": "88:13:bf:00:26:28",
+    "n_tx": "3",
+    "tx_macs": "1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03",
+    "tx_rate_hz": "100",
+    "channel": "6",
+    "bw": "HT20",
+    "lltf": "1",
+    "htltf": "1",
+    "ltf_merge": "0",
+    "chan_filter": "0",
+    "payload": "CSI2",
+    "serial_format": "4",
+    "country": "01",
+    "country_channels": "1-11"
+  },
+  "baseline": {
+    "id": 1,
+    "segment": 1,
+    "time": "01:46:11",
+    "links": {
+      "1": {
+        "still_median": 0.0446,
+        "p95": 0.0553,
+        "threshold": 0.1107,
+        "thresholds_by_window": {
+          "0.5": 0.1131,
+          "0.75": 0.1124,
+          "1.0": 0.1107
+        },
+        "rssi": -61.0,
+        "packets": 29875
+      },
+      "3": {
+        "still_median": 0.038,
+        "p95": 0.0497,
+        "threshold": 0.0994,
+        "thresholds_by_window": {
+          "0.5": 0.0962,
+          "0.75": 0.0966,
+          "1.0": 0.0994
+        },
+        "rssi": -55.0,
+        "packets": 29548
+      },
+      "2": {
+        "still_median": 0.0215,
+        "p95": 0.0456,
+        "threshold": 0.0911,
+        "thresholds_by_window": {
+          "0.5": 0.0861,
+          "0.75": 0.0878,
+          "1.0": 0.0911
+        },
+        "rssi": -57.9,
+        "packets": 29799
+      }
+    }
+  },
+  "segments": [
+    {
+      "id": 1,
+      "kind": "baseline",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 300.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": null,
+      "delay": 20.0,
+      "t_start": 1797720071.7749708,
+      "start_wall": "01:41:11",
+      "t_stop": 1797720371.946482,
+      "stop_wall": "01:46:11",
+      "stopped_by": "auto",
+      "duration": 300.2,
+      "links": {
+        "1": {
+          "packets": 29876,
+          "rate": 99.5,
+          "loss": 0.5
+        },
+        "2": {
+          "packets": 29799,
+          "rate": 99.3,
+          "loss": 0.7
+        },
+        "3": {
+          "packets": 29548,
+          "rate": 98.4,
+          "loss": 1.6
+        }
+      },
+      "trim_suggested": null,
+      "used": 300.2,
+      "baseline": {
+        "1": {
+          "still_median": 0.0446,
+          "p95": 0.0553,
+          "threshold": 0.1107,
+          "thresholds_by_window": {
+            "0.5": 0.1131,
+            "0.75": 0.1124,
+            "1.0": 0.1107
+          },
+          "rssi": -61.0,
+          "packets": 29875
+        },
+        "3": {
+          "still_median": 0.038,
+          "p95": 0.0497,
+          "threshold": 0.0994,
+          "thresholds_by_window": {
+            "0.5": 0.0962,
+            "0.75": 0.0966,
+            "1.0": 0.0994
+          },
+          "rssi": -55.0,
+          "packets": 29548
+        },
+        "2": {
+          "still_median": 0.0215,
+          "p95": 0.0456,
+          "threshold": 0.0911,
+          "thresholds_by_window": {
+            "0.5": 0.0861,
+            "0.75": 0.0878,
+            "1.0": 0.0911
+          },
+          "rssi": -57.9,
+          "packets": 29799
+        }
+      },
+      "quality": [],
+      "windows": 0
+    },
+    {
+      "id": 2,
+      "kind": "teach",
+      "place": "Room A",
+      "activity": "walking",
+      "people": "1",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 180.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": null,
+      "delay": 20.0,
+      "t_start": 1797720608.972043,
+      "start_wall": "01:50:08",
+      "t_stop": 1797720789.174322,
+      "stop_wall": "01:53:09",
+      "stopped_by": "auto",
+      "duration": 180.2,
+      "links": {
+        "1": {
+          "packets": 17921,
+          "rate": 99.5,
+          "loss": 0.6
+        },
+        "2": {
+          "packets": 18008,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "3": {
+          "packets": 17957,
+          "rate": 99.7,
+          "loss": 0.4
+        }
+      },
+      "trim_suggested": null,
+      "used": 180.2,
+      "moving_share": 0.01,
+      "reaction": {
+        "1": 1.02,
+        "2": 1.02,
+        "3": 1.4
+      },
+      "quality": [
+        "motion seen only 1 % of the time: this place may be hard to see"
+      ],
+      "windows": 360
+    },
+    {
+      "id": 3,
+      "kind": "teach",
+      "place": "Room A",
+      "activity": "walking",
+      "people": "1",
+      "mark": "",
+      "note": "yellow inside the Room A on the far side ",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 120.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": null,
+      "delay": 10.0,
+      "t_start": 1797721053.312299,
+      "start_wall": "01:57:33",
+      "t_stop": 1797721173.331095,
+      "stop_wall": "01:59:33",
+      "stopped_by": "auto",
+      "duration": 120.0,
+      "links": {
+        "1": {
+          "packets": 11906,
+          "rate": 99.2,
+          "loss": 0.8
+        },
+        "2": {
+          "packets": 11897,
+          "rate": 99.1,
+          "loss": 0.9
+        },
+        "3": {
+          "packets": 11897,
+          "rate": 99.1,
+          "loss": 0.9
+        }
+      },
+      "trim_suggested": null,
+      "used": 120.0,
+      "moving_share": 0.0,
+      "reaction": {
+        "1": 0.97,
+        "2": 1.4,
+        "3": 0.89
+      },
+      "quality": [
+        "motion seen only 0 % of the time: this place may be hard to see"
+      ],
+      "windows": 241
+    }
+  ],
+  "model": null,
+  "events": [
+    {
+      "time": "01:59:33",
+      "kind": "segment",
+      "text": "#3 teach: Room A, walking, 1 people finished after 120.0 s. 241 windows, motion seen 0 % of the time. Check: motion seen only 0 % of the time: this place may be hard to see",
+      "segment": 3
+    },
+    {
+      "time": "01:57:33",
+      "kind": "segment",
+      "text": "#3 teach: Room A, walking, 1 people started, stops by itself after 2:00 min",
+      "segment": 3
+    },
+    {
+      "time": "01:53:09",
+      "kind": "segment",
+      "text": "#2 teach: Room A, walking, 1 people finished after 180.2 s. 360 windows, motion seen 1 % of the time. Check: motion seen only 1 % of the time: this place may be hard to see",
+      "segment": 2
+    },
+    {
+      "time": "01:50:08",
+      "kind": "segment",
+      "text": "#2 teach: Room A, walking, 1 people started, stops by itself after 3:00 min",
+      "segment": 2
+    },
+    {
+      "time": "01:46:11",
+      "kind": "segment",
+      "text": "#1 baseline (house empty) finished after 300.2 s. baseline in use: TX1 threshold 0.1107; TX2 threshold 0.0911; TX3 threshold 0.0994",
+      "segment": 1
+    },
+    {
+      "time": "01:41:11",
+      "kind": "segment",
+      "text": "#1 baseline (house empty) started, stops by itself after 5:00 min",
+      "segment": 1
+    }
+  ]
+}

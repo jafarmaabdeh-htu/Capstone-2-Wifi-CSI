@@ -1,0 +1,49 @@
+RB-3, after the test (plan 0dee99b). Very close (A1) against close (A2), yellow alone.
+
+  empty-house RSSI median: 24 Dec -52 dBm, today -50 dBm
+
+=== Per mark (median of four): K1 | K2 | K5 | K10 | K25 | SPREAD | LEVEL | FADE | DOPPLER | packet spacing spread ms | loss %
+  24 Dec A1: K1 +0.372  K2 +0.361  K5 +0.303  K10 +0.164  K25 -0.025  SPREAD +0.597  LEVEL +0.877  FADE -1.000  DOPPLER +4.492  | 2.08 | 0.54
+  24 Dec A2: K1 +0.261  K2 +0.257  K5 +0.162  K10 +0.060  K25 -0.015  SPREAD +0.602  LEVEL +0.791  FADE -1.000  DOPPLER +7.812  | 2.22 | 1.21
+  24 Dec A3: K1 +0.057  K2 +0.050  K5 +0.033  K10 -0.002  K25 +0.001  SPREAD +0.286  LEVEL +0.918  FADE -1.000  DOPPLER +39.844  | 2.38 | 2.32
+  27 Dec A1: K1 +0.515  K2 +0.513  K5 +0.445  K10 +0.234  K25 -0.013  SPREAD +0.607  LEVEL -0.105  FADE -1.000  DOPPLER +4.492  | 1.57 | 0.04
+  27 Dec A2: K1 +0.581  K2 +0.541  K5 +0.345  K10 +0.104  K25 +0.006  SPREAD +0.724  LEVEL -0.218  FADE -1.000  DOPPLER +7.031  | 1.56 | 0.03
+  27 Dec A3: K1 +0.084  K2 +0.094  K5 +0.067  K10 -0.023  K25 +0.030  SPREAD +0.047  LEVEL -0.002  FADE +0.000  DOPPLER +36.133  | 1.57 | 0.05
+
+=== Per walk (K1, K2, K5, K10, K25):
+  24 Dec A1 DM1_A1   +0.377 +0.365 +0.315 +0.178 -0.011  spread 0.64 level +0.9 fade -1.0 doppler 4.3
+  24 Dec A1 DM2_A1   +0.344 +0.330 +0.276 +0.148 -0.012  spread 0.60 level +0.9 fade -1.0 doppler 4.7
+  24 Dec A1 DM3_A1   +0.367 +0.357 +0.297 +0.168 -0.038  spread 0.57 level +0.7 fade -1.0 doppler 5.1
+  24 Dec A1 DM4_A1   +0.380 +0.369 +0.310 +0.160 -0.045  spread 0.59 level +0.9 fade -1.0 doppler 4.3
+  24 Dec A2 DM1_A2   +0.271 +0.271 +0.168 +0.060 -0.001  spread 0.60 level +0.9 fade -1.0 doppler 9.8
+  24 Dec A2 DM2_A2   +0.279 +0.266 +0.160 +0.059 -0.014  spread 0.60 level +0.6 fade -1.0 doppler 8.2
+  24 Dec A2 DM3_A2   +0.248 +0.248 +0.164 +0.048 -0.017  spread 0.58 level +0.8 fade -1.0 doppler 7.4
+  24 Dec A2 DM4_A2   +0.251 +0.234 +0.161 +0.061 -0.016  spread 0.63 level +0.8 fade -1.0 doppler 7.0
+  24 Dec A3 DM1_A3   +0.040 +0.044 +0.030 -0.006 -0.000  spread 0.28 level +0.9 fade -1.0 doppler 41.4
+  24 Dec A3 DM2_A3   +0.078 +0.072 +0.036 +0.006 +0.003  spread 0.25 level +0.9 fade -1.0 doppler 35.5
+  24 Dec A3 DM3_A3   +0.068 +0.055 +0.047 -0.002 +0.003  spread 0.33 level +0.9 fade -1.0 doppler 39.1
+  24 Dec A3 DM4_A3   +0.046 +0.044 +0.028 -0.002 -0.020  spread 0.29 level +0.9 fade -1.0 doppler 40.6
+  27 Dec A1 #11      +0.502 +0.500 +0.422 +0.202 -0.025  spread 0.59 level -0.0 fade -1.0 doppler 4.7
+  27 Dec A1 #15      +0.507 +0.505 +0.448 +0.249 -0.014  spread 0.63 level +0.0 fade -1.0 doppler 3.9
+  27 Dec A1 #28      +0.523 +0.521 +0.442 +0.229 +0.000  spread 0.66 level -0.3 fade -1.0 doppler 4.3
+  27 Dec A1 #7       +0.547 +0.541 +0.461 +0.239 -0.012  spread 0.56 level -0.2 fade -1.0 doppler 4.7
+  27 Dec A2 #1       +0.571 +0.539 +0.335 +0.095 +0.007  spread 0.70 level -0.4 fade -1.0 doppler 7.0
+  27 Dec A2 #13      +0.591 +0.543 +0.356 +0.143 +0.006  spread 0.75 level -0.1 fade -1.0 doppler 7.4
+  27 Dec A2 #18      +0.598 +0.564 +0.383 +0.083 -0.009  spread 0.76 level -0.3 fade -2.0 doppler 6.2
+  27 Dec A2 #26      +0.532 +0.495 +0.331 +0.112 +0.035  spread 0.67 level -0.2 fade -1.0 doppler 7.0
+  27 Dec A3 #17      +0.076 +0.087 +0.060 -0.025 +0.039  spread 0.05 level -0.0 fade +0.0 doppler 36.7
+  27 Dec A3 #23      +0.090 +0.095 +0.070 -0.021 +0.029  spread 0.04 level -0.0 fade +0.0 doppler 35.5
+  27 Dec A3 #5       +0.077 +0.092 +0.075 -0.022 +0.030  spread 0.11 level -0.0 fade +0.0 doppler 36.7
+  27 Dec A3 #9       +0.094 +0.097 +0.064 -0.036 +0.031  spread 0.04 level -0.0 fade +0.0 doppler 34.4
+
+=== Fitted on one night (A1 against A2, 4 against 4), tested on the other night's 8 walks
+  candidate | 24 Dec -> 27 Dec: train right / test right (side, cut) | 27 Dec -> 24 Dec: train right / test right (side, cut)
+  K1       | 8/8 / 4/8 (A1 above, +0.312) | 6/8 / 4/8 (A1 below, +0.543)
+  K2       | 8/8 / 4/8 (A1 above, +0.300) | 6/8 / 4/8 (A1 below, +0.536)
+  K5       | 8/8 / 4/8 (A1 above, +0.222) | 8/8 / 4/8 (A1 above, +0.403)
+  K10      | 8/8 / 6/8 (A1 above, +0.104) | 8/8 / 5/8 (A1 above, +0.173)
+  K25      | 6/8 / 4/8 (A1 below, -0.028) | 6/8 / 5/8 (A1 below, -0.004)
+  SPREAD   | 6/8 / 6/8 (A1 below, +0.601) | 8/8 / 4/8 (A1 below, +0.664)
+  LEVEL    | 6/8 / 4/8 (A1 above, +0.847) | 4/8 / 4/8 (A1 above, -0.169)
+  FADE     | 4/8 / 4/8 (A1 above, -1.000) | 5/8 / 4/8 (A1 above, -1.500)
+  DOPPLER  | 8/8 / 8/8 (A1 below, +6.055) | 8/8 / 8/8 (A1 below, +5.469)

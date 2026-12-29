@@ -1,0 +1,11 @@
+# session.py pipeline headless on the live stream (2026-12-19 ~00:11 local, at home), right after the 3-link check.
+# Pink RX 0.4.0 on USB; three TXs at 100 Hz on cells. 12 s baseline (everyone still), then 20 s at the Balanced setting.
+
+baseline: TX1 threshold 0.0594 (still median 0.027, RSSI -45); TX2 0.0488 (0.0221, -42); TX3 0.0726 (0.0319, -43)
+baseline check: TX3 lost 12 % of packets
+CPU used by the whole pipeline (serial reading + parsing + scoring): 15 % of one core over 32 s
+lag between the newest packet and now: median 4 ms, 95th pct 9 ms, max 13 ms; 0 bad lines
+TX1 orange:  98.5/s, loss 1.5 %, RSSI -45 dBm, score/threshold while running: median 0.45, max 0.53
+TX2 white : 100.0/s, loss 0.5 %, RSSI -42 dBm, score/threshold while running: median 0.47, max 0.62
+TX3 yellow:  95.0/s, loss 5.0 %, RSSI -43 dBm, score/threshold while running: median 0.63, max 0.74
+no motion and no warnings while everyone was still

@@ -1,0 +1,18 @@
+L2 POST HOC: is 24 December's high gated S1 the 20 s cue grid? (orange, white, yellow; gated as in L2)
+
+  orange: gated nulls (136): S1 max at a comb line in 0.37 of windows (chance about 0.27)
+    PM_sit: S1 AUC 0.94, comb-free S1 AUC 0.94; S1 maxima at comb lines 0.27; peak frequencies 0.229 0.150 0.150 0.171 0.212 0.283 0.225 0.167 0.225 0.212 0.154
+    PM_lie: S1 AUC 0.91, comb-free S1 AUC 0.92; S1 maxima at comb lines 0.18; peak frequencies 0.212 0.221 0.150 0.163 0.225 0.275 0.150 0.258 0.212 0.229 0.275
+
+  white: gated nulls (136): S1 max at a comb line in 0.27 of windows (chance about 0.27)
+    PM_sit: S1 AUC 0.79, comb-free S1 AUC 0.79; S1 maxima at comb lines 0.27; peak frequencies 0.312 0.171 0.225 0.150 0.237 0.229 0.217 0.150 0.300 0.329 0.217
+    PM_lie: S1 AUC 0.61, comb-free S1 AUC 0.64; S1 maxima at comb lines 0.18; peak frequencies 0.408 0.325 0.150 0.221 0.367 0.429 0.200 0.221 0.438 0.208 0.163
+
+  yellow: gated nulls (136): S1 max at a comb line in 0.21 of windows (chance about 0.27)
+    PM_sit: S1 AUC 0.87, comb-free S1 AUC 0.87; S1 maxima at comb lines 0.36; peak frequencies 0.287 0.308 0.150 0.150 0.150 0.229 0.212 0.204 0.175 0.225 0.221
+    PM_lie: S1 AUC 0.71, comb-free S1 AUC 0.69; S1 maxima at comb lines 0.45; peak frequencies 0.150 0.150 0.217 0.163 0.204 0.196 0.150 0.158 0.229 0.388 0.237
+
+  21 December, natural steps (no cue grid), orange: share of S1 maxima at comb lines, S1 and comb-free S1 AUC against all nulls
+    lying: comb share 0.17; S1 AUC 0.59; comb-free AUC 0.62; peaks 0.358 0.362 0.333 0.317 0.192 0.404 0.150 0.217 0.242 0.342 0.325 0.229
+    sitting: comb share 0.08; S1 AUC 0.68; comb-free AUC 0.68; peaks 0.342 0.408 0.317 0.163 0.267 0.150 0.321 0.333 0.388 0.467 0.258 0.358
+    standing: comb share 0.33; S1 AUC 1.00; comb-free AUC 1.00; peaks 0.154 0.150 0.150 0.192 0.175 0.167 0.150 0.163 0.212 0.175 0.179 0.183

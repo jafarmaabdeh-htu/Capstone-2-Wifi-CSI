@@ -1,0 +1,65 @@
+========================================================================================================================
+B6: the line from a new place's empty recording: V1 (median + 5 spreads) against B6.1 (the base's largest value + 1 spread); scored on the windows not in the base
+========================================================================================================================
+
+  Our house  (base: 10 empty windows; scored: 14 empty, 120 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 0.83, false alarms 2/14; found: lying 0/12; sitting 1/12; standing 29/30; walking 66/66
+    B6.1 (largest + 1 spread)   : balanced 0.85, false alarms 2/14; found: lying 0/12; sitting 5/12; standing 30/30; walking 66/66
+    (hindsight) own best spreads: 9.0 -> balanced 0.90
+
+  3DO d1  (base: 12 empty windows; scored: 18 empty, 31 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/18; found: lying 5/5; sitting 13/13; walking 13/13
+    B6.1 (largest + 1 spread)   : balanced 1.00, false alarms 0/18; found: lying 5/5; sitting 13/13; walking 13/13
+    (hindsight) own best spreads: 10.0 -> balanced 1.00
+
+  3DO d2  (base: 12 empty windows; scored: 18 empty, 38 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/18; found: lying 5/5; sitting 19/19; walking 14/14
+    B6.1 (largest + 1 spread)   : balanced 0.97, false alarms 1/18; found: lying 5/5; sitting 19/19; walking 14/14
+    (hindsight) own best spreads: 10.0 -> balanced 1.00
+
+  3DO d3  (base: 12 empty windows; scored: 18 empty, 44 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/18; found: lying 3/3; sitting 17/17; walking 24/24
+    B6.1 (largest + 1 spread)   : balanced 1.00, false alarms 0/18; found: lying 3/3; sitting 17/17; walking 24/24
+    (hindsight) own best spreads: 10.0 -> balanced 1.00
+
+  Brescia 20 MHz  (base: 31 empty windows; scored: 47 empty, 55 with people; statistics: slow)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/47; found: 4 people 31/31; sitting 24/24
+    B6.1 (largest + 1 spread)   : balanced 0.87, false alarms 0/47; found: 4 people 17/31; sitting 24/24
+    (hindsight) own best spreads: 6.5 -> balanced 1.00
+
+  Brescia 40 MHz  (base: 12 empty windows; scored: 18 empty, 85 with people; statistics: slow)
+    V1 (5 spreads)              : balanced 0.50, false alarms 0/18; found: 2 people 0/22; 3 people 0/10; 4 people 0/22; 5 people 0/20; sitting 0/11
+    B6.1 (largest + 1 spread)   : balanced 0.70, false alarms 0/18; found: 2 people 17/22; 3 people 1/10; 4 people 1/22; 5 people 10/20; sitting 5/11
+    (hindsight) own best spreads: 1.0 -> balanced 1.00
+
+  Brescia 80 MHz  (base: 4 empty windows; scored: 6 empty, 52 with people; statistics: slow)
+    V1 (5 spreads)              : balanced 0.92, false alarms 1/6; found: 2 people 21/21; 3 people 10/10; 4 people 9/9; 5 people 1/1; sitting 11/11
+    B6.1 (largest + 1 spread)   : balanced 0.92, false alarms 1/6; found: 2 people 21/21; 3 people 10/10; 4 people 9/9; 5 people 1/1; sitting 11/11
+    (hindsight) own best spreads: 6.5 -> balanced 0.99
+
+  Intel  (base: 2 empty windows; scored: 3 empty, 11 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 0.53, false alarms 2/3; found: sitting 6/9; sitting + walking 2/2
+    B6.1 (largest + 1 spread)   : balanced 0.53, false alarms 2/3; found: sitting 6/9; sitting + walking 2/2
+    (hindsight) own best spreads: 6.0 -> balanced 0.53
+
+  TU Wien DP_LOS  (base: 30 empty windows; scored: 45 empty, 317 with people; statistics: fast)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/45; found: room 1 57/58; room 2 63/63; room 3 65/65; room 4 66/66; room 5 65/65
+    B6.1 (largest + 1 spread)   : balanced 1.00, false alarms 0/45; found: room 1 58/58; room 2 63/63; room 3 65/65; room 4 66/66; room 5 65/65
+    (hindsight) own best spreads: 4.5 -> balanced 1.00
+
+  TU Wien DP_NLOS  (base: 28 empty windows; scored: 42 empty, 314 with people; statistics: fast)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/42; found: room 1 60/60; room 2 60/61; room 3 64/65; room 4 65/65; room 5 63/63
+    B6.1 (largest + 1 spread)   : balanced 0.87, false alarms 0/42; found: room 1 60/60; room 2 33/61; room 3 10/65; room 4 65/65; room 5 62/63
+    (hindsight) own best spreads: 4.5 -> balanced 1.00
+
+  Wallhack LOS  (base: 8 empty windows; scored: 12 empty, 40 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/12; found: walking 40/40
+    B6.1 (largest + 1 spread)   : balanced 1.00, false alarms 0/12; found: walking 40/40
+    (hindsight) own best spreads: 8.0 -> balanced 1.00
+
+  Wallhack NLOS  (base: 8 empty windows; scored: 12 empty, 40 with people; statistics: fast, slow)
+    V1 (5 spreads)              : balanced 1.00, false alarms 0/12; found: walking 40/40
+    B6.1 (largest + 1 spread)   : balanced 1.00, false alarms 0/12; found: walking 40/40
+    (hindsight) own best spreads: 10.0 -> balanced 1.00
+
+  TOTAL false alarms over all places: V1 (5 spreads) 5/253; B6.1 (largest + 1 spread) 6/253

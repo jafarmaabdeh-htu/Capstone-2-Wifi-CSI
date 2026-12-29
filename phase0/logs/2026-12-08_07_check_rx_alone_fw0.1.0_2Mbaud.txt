@@ -1,0 +1,35 @@
+# tools/check_stream.py --port /dev/cu.usbserial-1240 --seconds 6
+# Pink RX, firmware 0.1.0, console at 2 Mbaud, no TX running yet. Expected: one FAIL (no CSI).
+
+== Board ==
+  fw=csi_rx, ver=0.1.0, idf=v5.5.6, board_mac=88:13:bf:00:26:28, tx_mac=1a:00:00:00:00:01, channel=11, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, format=CSI1, country=01, country_channels=1-11
+  survey_aps_found=29
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    5    -51 dBm     1
+   2    1    -75 dBm     0
+   3    0          -     0
+   4    1    -92 dBm     0
+   5    2    -65 dBm     0
+   6    3    -72 dBm     0
+   7    0          -     0
+   8    8    -48 dBm     7
+   9    2    -62 dBm     0
+  10    1    -58 dBm     0
+  11    5    -52 dBm     1   <- link channel
+  12    0          -     0
+  13    1    -95 dBm     0
+
+== RX device counters (last STAT line) ==
+  CSI records from our TX: 0, lost (seq gaps): 0, queue drops: 0, missing seq: 0, queue high-water: 0/64
+  frames from other devices on the link channel: 10/s
+
+The RX is alive but hears no CSI from our TX. Check that the TX is powered, flashed with csi_tx, and built with the same channel (INFO channel=).
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  FAIL  CSI packets received from the TX
+
+RESULT: FAIL

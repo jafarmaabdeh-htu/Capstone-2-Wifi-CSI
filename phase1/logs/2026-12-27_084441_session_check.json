@@ -1,0 +1,58 @@
+{
+  "result": false,
+  "board": {
+    "fw": "csi_rx",
+    "ver": "0.4.0",
+    "idf": "v5.5.6",
+    "board_mac": "88:13:bf:00:26:28",
+    "n_tx": "3",
+    "tx_macs": "1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03",
+    "tx_rate_hz": "100",
+    "channel": "6",
+    "bw": "HT20",
+    "lltf": "1",
+    "htltf": "1",
+    "ltf_merge": "0",
+    "chan_filter": "0",
+    "payload": "CSI2",
+    "serial_format": "4",
+    "country": "01",
+    "country_channels": "1-11",
+    "survey_aps_found": "3",
+    "status": "streaming"
+  },
+  "rx_alive": true,
+  "expect_hz": 100.0,
+  "tx": {
+    "1": {
+      "heard": false,
+      "ok": false,
+      "fails": [
+        "TX1 not heard"
+      ]
+    },
+    "2": {
+      "heard": false,
+      "ok": false,
+      "fails": [
+        "TX2 not heard"
+      ]
+    },
+    "3": {
+      "heard": true,
+      "packets": 998,
+      "rate": 99.7,
+      "loss": 0.003,
+      "reboots": 0,
+      "rssi": -58.4,
+      "ok": true,
+      "fails": []
+    }
+  },
+  "fails": [
+    "TX1 heard (--expect-tx)",
+    "TX2 heard (--expect-tx)"
+  ],
+  "serial_lines": 1054,
+  "bad_lines": 0
+}

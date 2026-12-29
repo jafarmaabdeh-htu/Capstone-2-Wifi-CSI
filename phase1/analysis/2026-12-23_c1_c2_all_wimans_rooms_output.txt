@@ -1,0 +1,76 @@
+========================================================================================================================
+C1 (a): THE CHECK OF THE EMPTY RECORDING: flag if packet noise > a or busy share > b; truth: V1 (five spreads) below 0.90 balanced accuracy on the scored windows
+========================================================================================================================
+  3DO d1                             packet noise 0.034  busy 0.25 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 1.00: works  (right)
+  3DO d2                             packet noise 0.035  busy 0.25 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 1.00: works  (right)
+  3DO d3                             packet noise 0.035  busy 0.25 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 1.00: works  (right)
+  Brescia 20 MHz                     packet noise 0.010  busy 0.19 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 1.00: works  (right)
+  Brescia 40 MHz                     packet noise 0.010  busy 0.83 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.50: fails  (WRONG)
+  Brescia 80 MHz                     packet noise 0.012  busy 0.25 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.92: works  (right)
+  CSI-Bench E09 LOS_FanOff EchoPlus  packet noise 0.132  busy 0.00 | cut (from the other sets) noise > 0.132 or busy > inf -> passed  | V1 balanced 0.54: fails  (WRONG)
+  CSI-Bench E09 LOS_FanOff EchoDot_2gen packet noise 0.010  busy 0.27 | cut (from the other sets) noise > 0.132 or busy > inf -> passed  | V1 balanced 0.62: fails  (WRONG)
+  CSI-Bench E09 LOS_FanOff GoogleNestHub packet noise 0.129  busy 0.00 | cut (from the other sets) noise > 0.132 or busy > inf -> passed  | V1 balanced 0.50: fails  (WRONG)
+  CSI-Bench E09 LOS_FanOff EchoDot_3gen packet noise 0.007  busy 0.11 | cut (from the other sets) noise > 0.132 or busy > inf -> passed  | V1 balanced 0.72: fails  (WRONG)
+  Intel                              packet noise 0.010  busy 0.00 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.53: fails  (WRONG)
+  Our house                          packet noise 0.047  busy 0.00 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.83: fails  (WRONG)
+  TU Wien DP_LOS                     packet noise 0.075  busy 0.20 | cut (from the other sets) noise > 0.045 or busy > 0.25 -> FLAGGED | V1 balanced 1.00: works  (WRONG)
+  TU Wien DP_NLOS                    packet noise 0.065  busy 0.25 | cut (from the other sets) noise > 0.045 or busy > 0.25 -> FLAGGED | V1 balanced 1.00: works  (WRONG)
+  Wallhack LOS                       packet noise 0.048  busy 1.00 | cut (from the other sets) noise > 0.075 or busy > 0.25 -> FLAGGED | V1 balanced 1.00: works  (WRONG)
+  Wallhack NLOS                      packet noise 0.033  busy 1.00 | cut (from the other sets) noise > 0.075 or busy > 0.25 -> FLAGGED | V1 balanced 1.00: works  (WRONG)
+  WiMANS classroom 2.4 GHz           packet noise 0.476  busy 0.00 | cut (from the other sets) noise > 0.075 or busy > inf -> FLAGGED | V1 balanced 0.50: fails  (right)
+  WiMANS classroom 5 GHz             packet noise 0.043  busy 0.05 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.96: works  (right)
+  WiMANS empty room 2.4 GHz          packet noise 0.484  busy 0.00 | cut (from the other sets) noise > 0.075 or busy > inf -> FLAGGED | V1 balanced 0.50: fails  (right)
+  WiMANS empty room 5 GHz            packet noise 0.044  busy 0.05 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.99: works  (right)
+  WiMANS meeting room 2.4 GHz        packet noise 0.532  busy 0.03 | cut (from the other sets) noise > 0.075 or busy > inf -> FLAGGED | V1 balanced 0.50: fails  (right)
+  WiMANS meeting room 5 GHz          packet noise 0.045  busy 0.00 | cut (from the other sets) noise > 0.075 or busy > inf -> passed  | V1 balanced 0.99: works  (right)
+  right in 11 of 22 places
+
+========================================================================================================================
+C1 (b): A BETTER LINE? per place: balanced accuracy / false-alarm share / recall on the scored windows
+========================================================================================================================
+  k chosen leaving each set out: 3DO: (i) 3, (iii) 5; Brescia 14651521: (i) 3, (iii) 8; CSI-Bench: (i) 3, (iii) 8; Intel 20122379: (i) 3, (iii) 8; Our house: (i) 3, (iii) 8; TU Wien 8021099: (i) 2, (iii) 5; Wallhack1.8k: (i) 3, (iii) 6; WiMANS: (i) 3, (iii) 8
+  Our house                          V1 0.83 / 0.14 / 0.80 | (i) 0.85 / 0.14 / 0.85 | (ii) 0.84 / 0.21 / 0.89 | (iii) 0.85 / 0.14 / 0.84
+  3DO d1                             V1 1.00 / 0.00 / 1.00 | (i) 1.00 / 0.00 / 1.00 | (ii) 0.94 / 0.11 / 1.00 | (iii) 0.94 / 0.11 / 1.00
+  3DO d2                             V1 1.00 / 0.00 / 1.00 | (i) 1.00 / 0.00 / 1.00 | (ii) 0.92 / 0.17 / 1.00 | (iii) 0.92 / 0.17 / 1.00
+  3DO d3                             V1 1.00 / 0.00 / 1.00 | (i) 1.00 / 0.00 / 1.00 | (ii) 0.86 / 0.28 / 1.00 | (iii) 0.86 / 0.28 / 1.00
+  Wallhack LOS                       V1 1.00 / 0.00 / 1.00 | (i) 1.00 / 0.00 / 1.00 | (ii) 1.00 / 0.00 / 1.00 | (iii) 1.00 / 0.00 / 1.00
+  Wallhack NLOS                      V1 1.00 / 0.00 / 1.00 | (i) 1.00 / 0.00 / 1.00 | (ii) 0.83 / 0.33 / 1.00 | (iii) 0.83 / 0.33 / 1.00
+  TU Wien DP_LOS                     V1 1.00 / 0.00 / 1.00 | (i) 0.97 / 0.07 / 1.00 | (ii) 1.00 / 0.00 / 1.00 | (iii) 1.00 / 0.00 / 1.00
+  TU Wien DP_NLOS                    V1 1.00 / 0.00 / 0.99 | (i) 0.81 / 0.38 / 1.00 | (ii) 0.74 / 0.52 / 1.00 | (iii) 0.74 / 0.52 / 1.00
+  Intel                              V1 0.53 / 0.67 / 0.73 | (i) 0.53 / 0.67 / 0.73 | (ii) 0.53 / 0.67 / 0.73 | (iii) 0.48 / 0.67 / 0.64
+  Brescia 20 MHz                     V1 1.00 / 0.00 / 1.00 | (i) 1.00 / 0.00 / 1.00 | (ii) 1.00 / 0.00 / 1.00 | (iii) 1.00 / 0.00 / 1.00
+  Brescia 40 MHz                     V1 0.50 / 0.00 / 0.00 | (i) 0.88 / 0.00 / 0.76 | (ii) 1.00 / 0.00 / 1.00 | (iii) 0.99 / 0.00 / 0.99
+  Brescia 80 MHz                     V1 0.92 / 0.17 / 1.00 | (i) 0.92 / 0.17 / 1.00 | (ii) 0.92 / 0.17 / 1.00 | (iii) 0.99 / 0.00 / 0.98
+  WiMANS classroom 2.4 GHz           V1 0.50 / 0.00 / 0.00 | (i) 0.51 / 0.00 / 0.01 | (ii) 0.52 / 0.03 / 0.07 | (iii) 0.50 / 0.00 / 0.00
+  WiMANS classroom 5 GHz             V1 0.96 / 0.00 / 0.93 | (i) 0.98 / 0.00 / 0.96 | (ii) 0.97 / 0.03 / 0.98 | (iii) 0.97 / 0.00 / 0.94
+  WiMANS empty room 2.4 GHz          V1 0.50 / 0.00 / 0.00 | (i) 0.50 / 0.02 / 0.02 | (ii) 0.50 / 0.00 / 0.01 | (iii) 0.50 / 0.00 / 0.00
+  WiMANS empty room 5 GHz            V1 0.99 / 0.00 / 0.99 | (i) 1.00 / 0.00 / 0.99 | (ii) 0.98 / 0.03 / 0.99 | (iii) 1.00 / 0.00 / 0.99
+  WiMANS meeting room 2.4 GHz        V1 0.50 / 0.00 / 0.00 | (i) 0.51 / 0.00 / 0.01 | (ii) 0.50 / 0.03 / 0.03 | (iii) 0.50 / 0.00 / 0.00
+  WiMANS meeting room 5 GHz          V1 0.99 / 0.00 / 0.99 | (i) 1.00 / 0.00 / 0.99 | (ii) 0.98 / 0.03 / 0.99 | (iii) 1.00 / 0.00 / 0.99
+  CSI-Bench E09 LOS_FanOff EchoPlus  V1 0.54 / 0.00 / 0.08 | (i) 0.62 / 0.00 / 0.25 | (ii) 0.62 / 0.00 / 0.25 | (iii) 0.50 / 0.00 / 0.00
+  CSI-Bench E09 LOS_FanOff EchoDot_2gen V1 0.62 / 0.00 / 0.25 | (i) 0.84 / 0.00 / 0.69 | (ii) 0.88 / 0.00 / 0.75 | (iii) 0.70 / 0.00 / 0.41
+  CSI-Bench E09 LOS_FanOff GoogleNestHub V1 0.50 / 0.00 / 0.00 | (i) 0.50 / 0.00 / 0.00 | (ii) 0.58 / 0.00 / 0.17 | (iii) 0.50 / 0.00 / 0.00
+  CSI-Bench E09 LOS_FanOff EchoDot_3gen V1 0.72 / 0.00 / 0.44 | (i) 0.80 / 0.15 / 0.75 | (ii) 0.58 / 0.00 / 0.16 | (iii) 0.52 / 0.00 / 0.03
+  V1 (5 spreads)                  : mean balanced 0.800; failing places repaired 0 of 10 (none); places with false alarms up by more than 0.05: none
+  (i) k spreads                   : mean balanced 0.828; failing places repaired 0 of 10 (none); places with false alarms up by more than 0.05: TU Wien DP_LOS, TU Wien DP_NLOS, CSI-Bench E09 LOS_FanOff EchoDot_3gen
+  (ii) quietest half, 5 spreads   : mean balanced 0.804; failing places repaired 1 of 10 (Brescia 40 MHz); places with false alarms up by more than 0.05: Our house, 3DO d1, 3DO d2, 3DO d3, Wallhack NLOS, TU Wien DP_NLOS
+  (iii) quietest half, k spreads  : mean balanced 0.786; failing places repaired 1 of 10 (Brescia 40 MHz); places with false alarms up by more than 0.05: 3DO d1, 3DO d2, 3DO d3, Wallhack NLOS, TU Wien DP_NLOS
+
+========================================================================================================================
+C2: THE WALKING CUT from the place's empty recording (median + k spreads of the fast statistic) or a short unlabelled walk (empty median + q x (walk median - empty median)); balanced accuracy on the scored windows (one person or nobody)
+========================================================================================================================
+  3DO d1                       ours 0.05: 0.75 | (i) empty + 6 spreads (cut +0.081): 0.76 | (ii) walk, q 0.3 (cut +0.221): 0.89 | own best (hindsight) 1.00
+  3DO d2                       ours 0.05: 0.73 | (i) empty + 6 spreads (cut +0.065): 0.73 | (ii) walk, q 0.3 (cut +0.239): 0.89 | own best (hindsight) 1.00
+  3DO d3                       ours 0.05: 0.74 | (i) empty + 6 spreads (cut +0.069): 0.74 | (ii) walk, q 0.3 (cut +0.247): 0.96 | own best (hindsight) 1.00
+  Our house                    ours 0.05: 0.97 | (i) empty + 5 spreads (cut -0.004): 0.83 | (ii) walk, q 0.5 (cut +0.154): 0.93 | own best (hindsight) 0.98
+  TU Wien DA_LOS               ours 0.05: 0.79 | (i) empty + 10 spreads (cut +0.932): 0.50 | (ii) walk, q 0.5 (cut +0.436): 1.00 | own best (hindsight) 1.00
+  TU Wien DA_NLOS              ours 0.05: 0.99 | (i) empty + 10 spreads (cut +0.252): 0.87 | (ii) walk, q 0.5 (cut +0.151): 0.96 | own best (hindsight) 1.00
+  Wallhack LOS                 ours 0.05: 1.00 | (i) empty + 6 spreads (cut +0.365): 1.00 | (ii) walk, q 0.5 (cut +0.454): 1.00 | own best (hindsight) 1.00
+  Wallhack NLOS                ours 0.05: 1.00 | (i) empty + 6 spreads (cut +0.043): 1.00 | (ii) walk, q 0.5 (cut +0.185): 1.00 | own best (hindsight) 1.00
+  WiMANS classroom 5 GHz       ours 0.05: 0.67 | (i) empty + 6 spreads (cut +0.186): 0.79 | (ii) walk, q 0.5 (cut +0.400): 0.82 | own best (hindsight) 0.87
+  WiMANS empty room 5 GHz      ours 0.05: 0.72 | (i) empty + 6 spreads (cut +0.159): 0.77 | (ii) walk, q 0.5 (cut +0.367): 0.80 | own best (hindsight) 0.87
+  WiMANS meeting room 5 GHz    ours 0.05: 0.71 | (i) empty + 6 spreads (cut +0.146): 0.75 | (ii) walk, q 0.5 (cut +0.367): 0.83 | own best (hindsight) 0.85
+  mean over buildings, ours 0.05                     : 0.859
+  mean over buildings, (i) from the empty recording  : 0.806
+  mean over buildings, (ii) from a short walk        : 0.927
+  mean over buildings, own best (hindsight)          : 0.969

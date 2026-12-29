@@ -1,0 +1,21 @@
+guard OFF: 0 interference events, e.g. 
+guard ON : 12 interference events, e.g. ['Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links', 'radio interference over (clear for 10 s): results back', 'Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links']
+
+test | truth | guard OFF: said (share, named %) | guard ON: said (share, named %, paused %)
+# 2 | Room B   | Room B   (100 %, named  99 %, paused   0 %) | Room B   (100 %, named  99 %, paused   0 %)
+# 3 | Hallway  | Hallway  (100 %, named 100 %, paused   0 %) | Hallway  (100 %, named 100 %, paused   0 %)
+# 4 | Room C   | Room C   (100 %, named  87 %, paused   0 %) | Room C   (100 %, named  87 %, paused   0 %)
+# 5 | Room A   | Room A   ( 79 %, named 100 %, paused   0 %) | Room A   ( 80 %, named  90 %, paused  10 %)
+# 6 | Room C   | Room C   ( 94 %, named 100 %, paused   0 %) | Room C   ( 94 %, named 100 %, paused   0 %)
+# 7 | Room B   | Room B   ( 96 %, named  94 %, paused   0 %) | Room B   ( 96 %, named  94 %, paused   0 %)
+# 8 | Hallway  | Hallway  ( 85 %, named 100 %, paused   0 %) | Hallway  ( 64 %, named  42 %, paused  58 %)
+# 9 | Empty    | Room C   (100 %, named  12 %, paused   0 %) | Empty    (  0 %, named   0 %, paused 100 %)
+#10 | Empty    | Room B   (100 %, named  18 %, paused   0 %) | Empty    (  0 %, named   0 %, paused 100 %)
+#11 | Room A   | Room A   ( 63 %, named 100 %, paused   0 %) | Room A   ( 46 %, named  46 %, paused  54 %)
+#12 | Room B   | Room B   (100 %, named 100 %, paused   0 %) | Room B   (100 %, named 100 %, paused   0 %)
+#13 | Room A   | Room A   ( 76 %, named 100 %, paused   0 %) | Room A   ( 73 %, named  88 %, paused  12 %)
+#14 | Hallway  | Hallway  ( 98 %, named 100 %, paused   0 %) | Hallway  ( 98 %, named 100 %, paused   0 %)
+#15 | Room C   | Room C   (100 %, named  38 %, paused   0 %) | Room C   (100 %, named  38 %, paused   0 %)
+#16 | Empty    | Empty    (  0 %, named   0 %, paused   0 %) | Empty    (  0 %, named   0 %, paused   0 %)
+
+right: guard off 13 of 15, guard on 15 of 15

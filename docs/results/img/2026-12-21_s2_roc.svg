@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="460" fill="white"/>
+<text x="330.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Study 2: still person vs nobody home (ROC)</text>
+<line x1="70.0" y1="40" x2="70.0" y2="405" stroke="#eee"/><text x="70.0" y="422" text-anchor="middle" font-size="11">0</text>
+<line x1="174.0" y1="40" x2="174.0" y2="405" stroke="#eee"/><text x="174.0" y="422" text-anchor="middle" font-size="11">0.2</text>
+<line x1="278.0" y1="40" x2="278.0" y2="405" stroke="#eee"/><text x="278.0" y="422" text-anchor="middle" font-size="11">0.4</text>
+<line x1="382.0" y1="40" x2="382.0" y2="405" stroke="#eee"/><text x="382.0" y="422" text-anchor="middle" font-size="11">0.6</text>
+<line x1="486.0" y1="40" x2="486.0" y2="405" stroke="#eee"/><text x="486.0" y="422" text-anchor="middle" font-size="11">0.8</text>
+<line x1="590.0" y1="40" x2="590.0" y2="405" stroke="#eee"/><text x="590.0" y="422" text-anchor="middle" font-size="11">1</text>
+<line x1="70" y1="405.0" x2="590" y2="405.0" stroke="#eee"/><text x="64" y="409.0" text-anchor="end" font-size="11">0</text>
+<line x1="70" y1="332.0" x2="590" y2="332.0" stroke="#eee"/><text x="64" y="336.0" text-anchor="end" font-size="11">0.2</text>
+<line x1="70" y1="259.0" x2="590" y2="259.0" stroke="#eee"/><text x="64" y="263.0" text-anchor="end" font-size="11">0.4</text>
+<line x1="70" y1="186.0" x2="590" y2="186.0" stroke="#eee"/><text x="64" y="190.0" text-anchor="end" font-size="11">0.6</text>
+<line x1="70" y1="113.0" x2="590" y2="113.0" stroke="#eee"/><text x="64" y="117.0" text-anchor="end" font-size="11">0.8</text>
+<line x1="70" y1="40.0" x2="590" y2="40.0" stroke="#eee"/><text x="64" y="44.0" text-anchor="end" font-size="11">1</text>
+<rect x="70" y="40" width="520" height="365" fill="none" stroke="#999"/>
+<text x="330.0" y="446" text-anchor="middle" font-size="12">false positive rate (share of the 18 empty chunks)</text>
+<text transform="translate(16,222.5) rotate(-90)" text-anchor="middle" font-size="12">true positive rate (share of the 40 still chunks)</text>
+<polyline points="70.0,405.0 590.0,40.0" fill="none" stroke="#AAAAAA" stroke-width="1" stroke-dasharray="4,4"/>
+<polyline points="70.0,405.0 70.0,395.9 70.0,386.8 70.0,377.6 70.0,368.5 70.0,359.4 70.0,350.2 70.0,341.1 70.0,332.0 70.0,322.9 70.0,313.8 70.0,304.6 70.0,295.5 70.0,286.4 70.0,277.2 70.0,268.1 70.0,259.0 70.0,249.9 70.0,240.8 70.0,231.6 70.0,222.5 70.0,213.4 70.0,204.2 70.0,195.1 70.0,186.0 98.9,186.0 98.9,176.9 127.8,176.9 127.8,167.8 156.7,167.8 185.6,167.8 185.6,158.6 214.4,158.6 214.4,149.5 243.3,149.5 272.2,149.5 301.1,149.5 301.1,140.4 301.1,131.2 330.0,131.2 358.9,131.2 358.9,122.1 358.9,113.0 358.9,103.9 358.9,94.8 358.9,85.6 387.8,85.6 387.8,76.5 416.7,76.5 445.6,76.5 474.4,76.5 503.3,76.5 503.3,67.4 532.2,67.4 532.2,58.2 561.1,58.2 590.0,58.2 590.0,49.1 590.0,40.0" fill="none" stroke="#009E73" stroke-width="2.5"/>
+<polyline points="70.0,405.0 70.0,395.9 70.0,386.8 70.0,377.6 70.0,368.5 70.0,359.4 70.0,350.2 70.0,341.1 70.0,332.0 70.0,322.9 70.0,313.8 70.0,304.6 70.0,295.5 70.0,286.4 70.0,277.2 70.0,268.1 70.0,259.0 70.0,249.9 98.9,249.9 98.9,240.8 127.8,240.8 156.7,240.8 185.6,240.8 214.4,240.8 214.4,231.6 214.4,222.5 214.4,213.4 243.3,213.4 243.3,204.2 243.3,195.1 243.3,186.0 272.2,186.0 301.1,186.0 301.1,176.9 301.1,167.8 301.1,158.6 301.1,149.5 301.1,140.4 330.0,140.4 330.0,131.2 358.9,131.2 358.9,122.1 358.9,113.0 387.8,113.0 387.8,103.9 416.7,103.9 445.6,103.9 445.6,94.8 445.6,85.6 474.4,85.6 474.4,76.5 474.4,67.4 474.4,58.2 503.3,58.2 532.2,58.2 532.2,49.1 561.1,49.1 590.0,49.1 590.0,40.0" fill="none" stroke="#0072B2" stroke-width="2.5"/>
+<polyline points="70.0,405.0 70.0,395.9 70.0,386.8 70.0,377.6 70.0,368.5 70.0,359.4 70.0,350.2 70.0,341.1 70.0,332.0 70.0,322.9 70.0,313.8 70.0,304.6 70.0,295.5 70.0,286.4 70.0,277.2 70.0,268.1 70.0,259.0 70.0,249.9 98.9,249.9 98.9,240.8 98.9,231.6 98.9,222.5 127.8,222.5 127.8,213.4 156.7,213.4 156.7,204.2 156.7,195.1 156.7,186.0 156.7,176.9 185.6,176.9 185.6,167.8 185.6,158.6 185.6,149.5 214.4,149.5 214.4,140.4 214.4,131.2 214.4,122.1 214.4,113.0 214.4,103.9 243.3,103.9 272.2,103.9 301.1,103.9 330.0,103.9 358.9,103.9 358.9,94.8 358.9,85.6 358.9,76.5 387.8,76.5 416.7,76.5 416.7,67.4 416.7,58.2 416.7,49.1 445.6,49.1 474.4,49.1 503.3,49.1 532.2,49.1 561.1,49.1 590.0,49.1 590.0,40.0" fill="none" stroke="#D55E00" stroke-width="2.5"/>
+<text x="579.6" y="332.0" font-size="10" fill="#333" text-anchor="end">primary: CSI ratio, max link: AUC 0.783, p 0.0005</text>
+<text x="579.6" y="353.9" font-size="10" fill="#333" text-anchor="end">secondary (original text), max link: amplitude 0.700, phase 0.808</text>
+<text x="579.6" y="375.8" font-size="10" fill="#333" text-anchor="end">pre-registered pass: AUC &gt;= 0.8, p &lt; 0.01, rates 10-25 per min</text>
+<line x1="604" y1="52" x2="622" y2="52" stroke="#AAAAAA" stroke-width="3"/><text x="628" y="56" font-size="11">chance</text>
+<line x1="604" y1="72" x2="622" y2="72" stroke="#009E73" stroke-width="3"/><text x="628" y="76" font-size="11">primary (0.78)</text>
+<line x1="604" y1="92" x2="622" y2="92" stroke="#0072B2" stroke-width="3"/><text x="628" y="96" font-size="11">amplitude PCA (0.70)</text>
+<line x1="604" y1="112" x2="622" y2="112" stroke="#D55E00" stroke-width="3"/><text x="628" y="116" font-size="11">phase PCA (0.81)</text>
+</svg>

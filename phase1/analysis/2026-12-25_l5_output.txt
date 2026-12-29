@@ -1,0 +1,40 @@
+L5. SITTING, ONE CONSOLIDATED NUMBER (plan 71c8d1c): lines from the other nights only; best of 3 boards; dB of m
+
+  WINDOWS OF 30 s (null windows: 2026-12-20 013941 8, 2026-12-20 020702 8, 2026-12-20 222340 8, 2026-12-21 223210 24, 2026-12-24 205425 32)
+    plain:
+      21 Dec natural sittings: found 4/18 windows, 4/6 recordings; false alarms 0/24 own null windows = 0.0/h (95 % up to 17.1/h); line -13.1
+      24 Dec PM_sit (cued): found 13/13 windows, 1/1 recordings; false alarms 0/32 own null windows = 0.0/h (95 % up to 13.1/h); line -13.1
+    projection:
+      21 Dec natural sittings: found 7/18 windows, 4/6 recordings; false alarms 0/24 own null windows = 0.0/h (95 % up to 17.1/h); line -5.8
+      24 Dec PM_sit (cued): found 13/13 windows, 1/1 recordings; false alarms 0/32 own null windows = 0.0/h (95 % up to 13.1/h); line -5.8
+    CM2 projection:
+      21 Dec natural sittings: found 5/18 windows, 3/6 recordings; false alarms 0/24 own null windows = 0.0/h (95 % up to 17.1/h); line -8.6
+      24 Dec PM_sit (cued): found 12/13 windows, 1/1 recordings; false alarms 0/32 own null windows = 0.0/h (95 % up to 13.1/h); line -8.6
+
+  WINDOWS OF 60 s (null windows: 2026-12-20 013941 4, 2026-12-20 020702 4, 2026-12-20 222340 4, 2026-12-21 223210 12, 2026-12-24 205425 15)
+    plain:
+      21 Dec natural sittings: found 4/6 windows, 4/6 recordings; false alarms 0/12 own null windows = 0.0/h (95 % up to 15.9/h); line -15.6
+      24 Dec PM_sit (cued): found 6/6 windows, 1/1 recordings; false alarms 0/15 own null windows = 0.0/h (95 % up to 13.1/h); line -15.6
+    projection:
+      21 Dec natural sittings: found 5/6 windows, 5/6 recordings; false alarms 0/12 own null windows = 0.0/h (95 % up to 15.9/h); line -7.0
+      24 Dec PM_sit (cued): found 6/6 windows, 1/1 recordings; false alarms 0/15 own null windows = 0.0/h (95 % up to 13.1/h); line -7.0
+    CM2 projection:
+      21 Dec natural sittings: found 3/6 windows, 3/6 recordings; false alarms 0/12 own null windows = 0.0/h (95 % up to 15.9/h); line -8.8
+      24 Dec PM_sit (cued): found 6/6 windows, 1/1 recordings; false alarms 0/15 own null windows = 0.0/h (95 % up to 13.1/h); line -8.8
+
+  WINDOWS OF 100 s (null windows: 2026-12-20 013941 2, 2026-12-20 020702 2, 2026-12-20 222340 2, 2026-12-21 223210 6, 2026-12-24 205425 7)
+    plain:
+      21 Dec natural sittings: found 5/6 windows, 5/6 recordings; false alarms 0/6 own null windows = 0.0/h (95 % up to 16.5/h); line -39.3
+      24 Dec PM_sit (cued): found 4/4 windows, 1/1 recordings; false alarms 1/7 own null windows = 5.1/h (95 % up to 20.8/h); line floor
+    projection:
+      21 Dec natural sittings: found 6/6 windows, 6/6 recordings; false alarms 0/6 own null windows = 0.0/h (95 % up to 16.5/h); line -8.7
+      24 Dec PM_sit (cued): found 4/4 windows, 1/1 recordings; false alarms 0/7 own null windows = 0.0/h (95 % up to 14.7/h); line -8.7
+    CM2 projection:
+      21 Dec natural sittings: found 5/6 windows, 5/6 recordings; false alarms 0/6 own null windows = 0.0/h (95 % up to 16.5/h); line -10.8
+      24 Dec PM_sit (cued): found 4/4 windows, 1/1 recordings; false alarms 0/7 own null windows = 0.0/h (95 % up to 14.7/h); line -10.8
+
+  NATURAL RATE, 21 December (8 s windows every 8 s; s = max(z_fast, z_slow) on the night's own baseline scale; any board): one-per-hour line 4.2 (extrapolated), high line 9.8
+    from 60 s, sitting: 42 windows (5.6 min); above the 1/h line 1 (0.18/min), above the high line 1 (0.18/min); median s +1.7, max +10.8
+    from 60 s, lying: 42 windows (5.6 min); above the 1/h line 0 (0.00/min), above the high line 0 (0.00/min); median s +1.3, max +2.1
+    from 10 s, sitting: 78 windows (10.4 min); above the 1/h line 3 (0.29/min), above the high line 0 (0.00/min); median s +1.6, max +6.3
+    from 10 s, lying: 78 windows (10.4 min); above the 1/h line 0 (0.00/min), above the high line 0 (0.00/min); median s +1.2, max +3.2

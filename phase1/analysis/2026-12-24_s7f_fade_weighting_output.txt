@@ -1,0 +1,17 @@
+STUDY 7 (exploratory; plan fb83376): fade-weighted slow statistic. Windows: 18 nobody-home, sitting 6, lying 6 (raw lag-1 scale)
+
+empty spread (robust spread over the nobody-home windows) per board, orange / white / yellow:
+  p0            : 0.0117 / 0.0208 / 0.0192
+  p1            : 0.0119 / 0.0251 / 0.0206
+  p2            : 0.0115 / 0.0254 / 0.0208
+  faded_quarter : 0.0156 / 0.0299 / 0.0317
+
+AUC against the nobody-home windows (own board / highest board):
+  sitting  p0            : 0.93 / 0.83
+  sitting  p1            : 0.87 / 0.84
+  sitting  p2            : 0.87 / 0.86
+  sitting  faded_quarter : 0.83 / 0.77
+  lying    p0            : 0.30 / 0.14
+  lying    p1            : 0.31 / 0.13
+  lying    p2            : 0.35 / 0.16
+  lying    faded_quarter : 0.41 / 0.13

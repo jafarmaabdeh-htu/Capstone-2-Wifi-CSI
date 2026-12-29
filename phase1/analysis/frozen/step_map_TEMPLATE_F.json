@@ -1,0 +1,30 @@
+{
+ "_comment": "Block F step map, filled in after the second place (frozen/step_map_TEMPLATE_F.json); the steps are those of docs/test_day_second_place.md: F1 baseline (out of the place); F2 calibration walk (Teach, Hallway, walking, note 'calibration walk'); F3-F10 walks in the order Room A, Hallway, Room C, Room B, Hallway, Room A, Room B, Room C; F11 Empty test; F12 sitting Room A; F13-F20 walks in the order Hallway, Room C, Room A, Room B, Room B, Hallway, Room C, Room A; F21 sitting Room C; F22 Empty test. Every segment is a step or extra; lost steps under lost; loss redos as \"loss_redo <step>\" under extra.",
+ "session": "phase1/data/<stamp>_session.json",
+ "steps": {
+  "F1": 0,
+  "F2": 0,
+  "F3": 0,
+  "F4": 0,
+  "F5": 0,
+  "F6": 0,
+  "F7": 0,
+  "F8": 0,
+  "F9": 0,
+  "F10": 0,
+  "F11": 0,
+  "F12": 0,
+  "F13": 0,
+  "F14": 0,
+  "F15": 0,
+  "F16": 0,
+  "F17": 0,
+  "F18": 0,
+  "F19": 0,
+  "F20": 0,
+  "F21": 0,
+  "F22": 0
+ },
+ "lost": {},
+ "extra": {}
+}

@@ -1,0 +1,2 @@
+Cannot open /dev/cu.usbserial-1240: [Errno 16] could not open port /dev/cu.usbserial-1240: [Errno 16] Resource busy: '/dev/cu.usbserial-1240'
+Is another program (e.g. idf.py monitor) using the port?

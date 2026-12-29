@@ -1,0 +1,15 @@
+DM marks forecast (exploratory, before the distance test): two-leg model, own board, person at body height 1.1 m.
+Values in dB of the moving part against the direct path; the model's error about 2.6 dB per value, about 3.7 dB per difference.
+
+Room A: model value at marks 1/2/3 (median) -8.9 / -23.5 / -33.7 dB
+   drop mark 1 -> 2: +14.6 dB (geometry range +7.4 to +28.2); drop 2 -> 3: +10.2 dB (-3.6 to +17.2)
+   walls on the person-to-pink leg at marks 1/2/3 (dB, over the geometries): [(6, 6, 13), (6, 13, 13), (6, 20, 6), (13, 6, 13), (13, 13, 13), (13, 20, 6)]
+   for comparison, the 21 December circles in dB of m = rho/(1-rho): +1.4 / +0.6 / -11.3 (drops +0.8, +11.9)
+Room B: model value at marks 1/2/3 (median) -1.0 / -10.9 / -20.2 dB
+   drop mark 1 -> 2: +10.2 dB (geometry range +3.6 to +20.0); drop 2 -> 3: +9.3 dB (-0.7 to +9.4)
+   walls on the person-to-pink leg at marks 1/2/3 (dB, over the geometries): [(13, 10, 10), (13, 20, 10), (20, 10, 10)]
+   for comparison, the 21 December circles in dB of m = rho/(1-rho): -3.3 / -1.6 / -5.9 (drops -1.7, +4.3)
+Room C: model value at marks 1/2/3 (median) -17.4 / -29.2 / -37.4 dB
+   drop mark 1 -> 2: +11.8 dB (geometry range +11.8 to +11.9); drop 2 -> 3: +8.1 dB (+1.2 to +8.2)
+   walls on the person-to-pink leg at marks 1/2/3 (dB, over the geometries): [(30, 30, 23), (30, 30, 30)]
+   for comparison, the 21 December circles in dB of m = rho/(1-rho): -0.5 / -5.1 / -7.7 (drops +4.5, +2.7)

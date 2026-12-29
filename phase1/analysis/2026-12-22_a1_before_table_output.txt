@@ -1,0 +1,150 @@
+======================================================================================================================
+A1: the registered flow as it stands, four sessions, 50 s windows (RE-ANALYSIS: the rules were set after these sessions were looked at)
+======================================================================================================================
+windows by session and truth: 12-20_01394: empty 4, walking 5; 12-20_02070: empty 4, walking 24; 12-20_22234: empty 4, empty, 60 s test 3, walking 12; 12-21_22321: empty 12, lying 12, sitting 12, standing 30, walking 25
+V1 thresholds (fast / plain slow, best of three) per session: 12-20_01394 -0.003 / +0.106 (baseline #1); 12-20_02070 +0.009 / +0.041 (baseline #2); 12-20_22234 -0.001 / +0.093 (baseline #1); 12-21_22321 +0.015 / +0.059 (baseline #1)
+J1b-z values within 0.05 of the cut: 1 of 882 (float16 cache: these may differ from the raw-file scorer)
+
+1. EMPTY OR NOT (the whole house)
+
+  J1b-z, fast or plain slow (block C, no baseline)   [re-analysis]
+    truth \ answer              empty      someone
+    empty                          24            0
+    someone                        25           95
+    n 144 windows (81 steps); accuracy 0.826 [0.732, 0.906]; balanced accuracy 0.896 [0.843, 0.942]
+    empty               : precision 0.490, recall 1.000 (Wilson 0.86-1.00), F1 0.658  (n 24)
+    someone             : precision 1.000, recall 0.792 (Wilson 0.71-0.85), F1 0.884  (n 120)
+    false alarms: 0 of 24 nobody-home windows = 0.00 per hour of nobody-home time (20 min; Wilson 0.000-0.138 of windows)
+      found present: walking  66 of 66 (1.00)
+      found present: standing 29 of 30 (0.97)
+      found present: sitting  0 of 12 (0.00)
+      found present: lying    0 of 12 (0.00)
+
+  J1b-z with the projection added (block A's sitter rule)   [re-analysis]
+    truth \ answer              empty      someone
+    empty                          22            2
+    someone                        18          102
+    n 144 windows (81 steps); accuracy 0.861 [0.782, 0.933]; balanced accuracy 0.883 [0.778, 0.956]
+    empty               : precision 0.550, recall 0.917 (Wilson 0.74-0.98), F1 0.687  (n 24)
+    someone             : precision 0.981, recall 0.850 (Wilson 0.78-0.90), F1 0.911  (n 120)
+    false alarms: 2 of 24 nobody-home windows = 6.00 per hour of nobody-home time (20 min; Wilson 0.023-0.258 of windows)
+      found present: walking  66 of 66 (1.00)
+      found present: standing 30 of 30 (1.00)
+      found present: sitting  6 of 12 (0.50)
+      found present: lying    0 of 12 (0.00)
+
+  V1, the session's own baseline (its windows left out)   [re-analysis]
+    truth \ answer              empty      someone
+    empty                           8            0
+    someone                        23           97
+    n 128 windows (77 steps); accuracy 0.820 [0.725, 0.910]; balanced accuracy 0.904 [0.763, 0.949]
+    empty               : precision 0.258, recall 1.000 (Wilson 0.68-1.00), F1 0.410  (n 8)
+    someone             : precision 1.000, recall 0.808 (Wilson 0.73-0.87), F1 0.894  (n 120)
+    false alarms: 0 of 8 = 0.00 per hour
+      found present: walking  66 of 66 (1.00)
+      found present: standing 29 of 30 (0.97)
+      found present: sitting  2 of 12 (0.17)
+      found present: lying    0 of 12 (0.00)
+  the 60 s Empty tests of 22:23 (10-60 s, the user may still have been leaving): J1b-z fires in 0 of 3
+  per room: a person in one room raises boards at other doors (S21), so 'Room X is empty' is not measured; it follows only from 'the house is empty', or from naming the person's room (2)
+
+2. WHICH ROOM (the registered room rule: the board with the highest fast statistic), by activity
+
+  walking (person windows, whatever the presence call)   [re-analysis]
+    truth \ answer             Room A       Room B       Room C      Hallway
+    Room A                         21            0            0            0
+    Room B                          3           12            1            0
+    Room C                          1            0           15            0
+    Hallway                         6            3            4            0
+    n 66 windows (39 steps); accuracy 0.727 [0.569, 0.870]; balanced accuracy 0.672 [0.583, 0.750]
+    Room A              : precision 0.677, recall 1.000 (Wilson 0.85-1.00), F1 0.808  (n 21)
+    Room B              : precision 0.800, recall 0.750 (Wilson 0.51-0.90), F1 0.774  (n 16)
+    Room C              : precision 0.750, recall 0.938 (Wilson 0.72-0.99), F1 0.833  (n 16)
+    Hallway             : precision nan, recall 0.000 (Wilson 0.00-0.23), F1 nan  (n 13)
+
+  standing (person windows, whatever the presence call)   [re-analysis]
+    truth \ answer             Room A       Room B       Room C      Hallway
+    Room A                          4            4            2            0
+    Room B                          0           10            0            0
+    Room C                          1            0            9            0
+    n 30 windows (24 steps); accuracy 0.767 [0.586, 0.906]; balanced accuracy 0.767 [0.639, 0.889]
+    Room A              : precision 0.800, recall 0.400 (Wilson 0.17-0.69), F1 0.533  (n 10)
+    Room B              : precision 0.714, recall 1.000 (Wilson 0.72-1.00), F1 0.833  (n 10)
+    Room C              : precision 0.818, recall 0.900 (Wilson 0.60-0.98), F1 0.857  (n 10)
+
+  sitting (person windows, whatever the presence call)   [re-analysis]
+    truth \ answer             Room A       Room B       Room C      Hallway
+    Room A                          0            4            0            0
+    Room B                          0            2            2            0
+    Room C                          1            1            2            0
+    n 12 windows (6 steps); accuracy 0.333 [0.000, 0.667]; balanced accuracy 0.333 [0.000, 0.667]
+    Room A              : precision 0.000, recall 0.000 (Wilson 0.00-0.49), F1 nan  (n 4)
+    Room B              : precision 0.286, recall 0.500 (Wilson 0.15-0.85), F1 0.364  (n 4)
+    Room C              : precision 0.500, recall 0.500 (Wilson 0.15-0.85), F1 0.500  (n 4)
+
+  lying (person windows, whatever the presence call)   [re-analysis]
+    truth \ answer             Room A       Room B       Room C      Hallway
+    Room A                          0            2            2            0
+    Room B                          0            1            3            0
+    Room C                          0            2            2            0
+    n 12 windows (6 steps); accuracy 0.250 [0.083, 0.417]; balanced accuracy 0.250 [0.083, 0.417]
+    Room A              : precision nan, recall 0.000 (Wilson 0.00-0.49), F1 nan  (n 4)
+    Room B              : precision 0.200, recall 0.250 (Wilson 0.05-0.70), F1 0.222  (n 4)
+    Room C              : precision 0.286, recall 0.500 (Wilson 0.15-0.85), F1 0.364  (n 4)
+
+  all (person windows, whatever the presence call)   [re-analysis]
+    truth \ answer             Room A       Room B       Room C      Hallway
+    Room A                         25           10            4            0
+    Room B                          3           25            6            0
+    Room C                          3            3           28            0
+    Hallway                         6            3            4            0
+    n 120 windows (75 steps); accuracy 0.650 [0.537, 0.763]; balanced accuracy 0.550 [0.472, 0.625]
+    Room A              : precision 0.676, recall 0.641 (Wilson 0.48-0.77), F1 0.658  (n 39)
+    Room B              : precision 0.610, recall 0.735 (Wilson 0.57-0.85), F1 0.667  (n 34)
+    Room C              : precision 0.667, recall 0.824 (Wilson 0.66-0.92), F1 0.737  (n 34)
+    Hallway             : precision nan, recall 0.000 (Wilson 0.00-0.23), F1 nan  (n 13)
+
+  the page's live answers in the blind tests (its installed model; one answer per test)   [BLIND TEST]
+    Empty     : Room B 1, Room C 3
+    Hallway   : Hallway 3
+    Room A    : Room A 3
+    Room B    : Room B 3
+    Room C    : Room C 3
+    right 12 of 16
+
+3. WALKING OR NOT (present by J1b-z and the best fast statistic above 0.05)
+
+  all windows   [re-analysis]
+    truth \ answer            walking  not walking
+    walking                        60            6
+    not walking                     3           75
+    n 144 windows (81 steps); accuracy 0.938 [0.875, 0.985]; balanced accuracy 0.935 [0.874, 0.985]
+    walking             : precision 0.952, recall 0.909 (Wilson 0.82-0.96), F1 0.930  (n 66)
+    not walking         : precision 0.926, recall 0.962 (Wilson 0.89-0.99), F1 0.943  (n 78)
+      called walking: standing 3 of 30
+      called walking: sitting  0 of 12
+      called walking: lying    0 of 12
+      called walking: empty    0 of 24
+
+4. POSTURE: the registered flow answers walking / still / not present
+
+  all windows   [re-analysis]
+    truth \ answer            walking     standing      sitting        lying        empty  not present        still
+    walking                        60            0            0            0            0            0            6
+    standing                        3            0            0            0            0            1           26
+    sitting                         0            0            0            0            0           12            0
+    lying                           0            0            0            0            0           12            0
+    empty                           0            0            0            0            0           24            0
+    n 144 windows (81 steps); accuracy 0.417 [0.306, 0.537]; balanced accuracy 0.182 [0.159, 0.200]
+    walking             : precision 0.952, recall 0.909 (Wilson 0.82-0.96), F1 0.930  (n 66)
+    standing            : precision nan, recall 0.000 (Wilson -0.00-0.11), F1 nan  (n 30)
+    sitting             : precision nan, recall 0.000 (Wilson 0.00-0.24), F1 nan  (n 12)
+    lying               : precision nan, recall 0.000 (Wilson 0.00-0.24), F1 nan  (n 12)
+    empty               : precision nan, recall 0.000 (Wilson 0.00-0.14), F1 nan  (n 24)
+  among standing, sitting and lying the registered flow gives the same answer ('still') or none: it does not separate them
+  standing against nobody home (best of three, threshold-free): AUC fast 0.91, plain slow 1.00, projection 1.00
+  sitting against nobody home (best of three, threshold-free): AUC fast 0.53, plain slow 0.86, projection 0.90
+  lying against nobody home (best of three, threshold-free): AUC fast 0.49, plain slow 0.39, projection 0.44
+
+5. ONE PERSON OR MORE: no recording has two people. Built scenes (FORECAST): the quiet-second share, two walkers in one room against one, AUC 0.83-0.89 (S34),
+   any two against one 0.74, three against two 0.75 (S35); no per-window rule is registered, so no accuracy

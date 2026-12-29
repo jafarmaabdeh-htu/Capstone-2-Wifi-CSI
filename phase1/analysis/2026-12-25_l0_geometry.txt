@@ -1,0 +1,58 @@
+L0. THE GEOMETRY THE LINK MODELS USE (2026-12-25, about 04:23; compiled from the code, no data read)
+
+Frame: origin at the hallway's south-west corner, x east, y north, z up, metres.
+Sources: 2026-12-22_l_two_leg_model.py (walls), 2026-12-24_dm_marks_forecast.py (boards, pink, marks),
+2026-12-24_dx_crossing_link.py (Room B's bed, D-x), 2026-12-25_s16_pole.py (Room C's bed spot), docs/environment.md.
+Tags: [M] measured or stated as a number by the user; [D] read off the user's sketch of 19 December (not to scale,
+about +-1 m); [A] assumed by the model; [F] chosen by the model (fitted or scanned).
+
+ROOMS AND WALLS (15 cm concrete blocks [M, the user's table]; wall 10 dB, door 3 dB [A]; ceiling 2.70 m [M])
+  Hallway: x 0..3.80, y 0..4.70 [M sizes 3.80 x 4.70; placement D]
+  Room B: x -4.70..0, y 0..3.50 [D]  (the user's label says 4.70 x 5 m; the model squeezes it to 3.50 m north-south so
+          that both west doors fit on the 4.70 m hallway wall: an inconsistency of the sketch, not resolved)
+  Room C: x -4.70..0, y 3.50 northwards [D] (label 4.70 x 5 m)
+  Room A: x 3.80..8.80, y 0..5.0 [D] (label 5 x 5 m)
+  Entrance: south of Room B and the hallway, depth unknown [D]
+  Wall segments: hallway west wall x = 0, y 0..4.70, door gaps y 0.30-1.20 (Room B) and 3.60-4.50 (Room C);
+                 hallway east wall x = 3.80, y 0..5.0, door gap y 0.30-1.20 (Room A);
+                 hallway south wall y = 0, x 0..3.80, door gap x 2.60-3.50 (Entrance door);
+                 hallway north wall y = 4.70; B/C wall y = 3.50, x -4.70..0; Room B south wall y = 0, x -4.70..0;
+                 Room A south wall y = 0, x 3.80..8.80. All [D].
+
+ANTENNAS (on the doors; each moves with its door [M, noted on 22 Dec])
+  orange (TX1, Room C's door): (0.05, 4.05, z)   white (TX2, Room B's door): (0.05, 0.75, z)
+  yellow (TX3, Room A's door): (3.75, 0.75, z)    x, y [D]; z = 1.0 m in every forecast [A]
+  (the older two-leg sketch used (0.30, 4.00), (0.30, 0.75), (3.50, 0.75) [D])
+  Height NOT measured. S16's model says tonight's flat first step fits z = 1.9-2.05 m [F]; the tape decides.
+
+PINK (RX, MAC 88:13:bf:00:26:28): (3.05, -1.00, 0.75)
+  right in front of the hallway door, in the Entrance [M]; x = the door gap's centre [D]; 1.0 m south [A];
+  height 0.75 m [A]. In the two-leg sketch pink's x was the one number chosen against data [F].
+
+BEDS (height: 70 cm [M, noted on 22 Dec, in docs/environment.md]; lying is on
+the back [M])
+  Room B: double bed, head against the hallway wall (head end at x = 0, east) [D]; length 2.0 m, x 0..-2.0 [A];
+          south edge y = g, width w: g = 1.0 or 1.4 m, w = 1.6 or 2.0 m [A]; the drawing gives g about 1.4, w 1.6 [D]
+          -> rectangle x -2.0..0, y 1.4..3.0 for the drawing's bed; north edge 2.6-3.4 (B/C wall at 3.50).
+          Lying chest: (-0.55, y, 0.85), y scanned over g+0.3..g+w-0.3 [A]; sitting: on the south edge,
+          (x, g+0.25, 1.10), x = -0.4, -0.7, -1.0, -1.3, -1.6 [A]. Not measured: distance from the door wall, from the
+          hallway wall (the sheet's blanks).
+  Room C: double bed in the middle, head to the east [D]; the models use only one spot (-2.35, 5.6) [A]; no rectangle.
+  Room A: two single beds on the east side, heads to the east [D]; in no model.
+
+MARK ROWS (distances 0.5 / 1.75 / 3.70 m from each room's door board [M]; directions [D], disputed by the user's typed
+note of 24 Dec: "All Rows are infornt of all rooms bed end")
+  Room B: along Room B's south wall, the row `off` = 0.30 / 0.45 / 0.60 m north of it [A], running west from white.
+          At off 0.45: B1 (-0.35, 0.45), B2 (-1.67, 0.45), B3 (-3.64, 0.45)
+  Room C: along the B/C wall, y = 3.50 + off, west from orange. At off 0.45: C1 (-0.44, 3.95), C2 (-1.70, 3.95),
+          C3 (-3.65, 3.95)
+  Room A: north along a column x = 3.80 + col (col 0.6 / 0.9 / 1.2 [A]); A1 between door and column at 30/45/60 deg [A].
+          At col 0.9, 45 deg: A1 (4.10, 1.10), A2 (4.70, 2.22), A3 (4.70, 4.33)
+  Body for the marks: point at 1.10 m [A]; finite pole 0-1.70 m (S16) [A].
+
+THE APPROVED ROOM B TEST (D-x; forecast 0cce3b2, "NOT TO BE QUOTED UNTIL MEASURED")
+  white behind the bed's head, hallway side of Room B's east wall: (0.05, 2.10, 0.90) [F, chosen by the scan;
+  y range scanned 1.3-3.4, z 0.5-2.0]
+  pink at the bed's foot end, Entrance side of Room B's south wall: (-2.00, -0.05, 0.75) [F]
+  chest spot taped on the bed: (-0.55, 1.70, 0.85) [F]: 1.70 m north of the south wall, 0.55 m from the head wall
+  Wavelength in the models: 0.125 m [A] (channel 11 would be 0.122 m).

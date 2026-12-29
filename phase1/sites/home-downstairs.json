@@ -1,0 +1,113 @@
+{
+  "id": "home-downstairs",
+  "name": "Home, Down Stairs",
+  "since": "2026-12-19",
+  "description": "The user's place downstairs at home (named by the user, 2026-12-20): the new site of D-022 with rooms A, B, C, hallway and entrance, where all Phase 1 recordings so far were made (2026-12-19 and 2026-12-20). Floor plan from the user's sketch, not to scale: docs/img/new_site_floor_plan_2026-12-19.png; details in docs/environment.md.",
+  "layout": {
+    "Room A": "about 5 x 5 m, bed",
+    "Room B": "about 4.70 x 5 m, bed",
+    "Room C": "about 4.70 x 5 m, bed",
+    "Hallway": "3.80 m wide, 4.70 m long; doors of rooms A, B and C open onto it",
+    "Entrance": "about the size of the hallway; the RX and the Mac are here",
+    "ceiling_m": 2.7
+  },
+  "walls": "15 cm concrete blocks",
+  "doors": "wooden; closed during recordings (D-024)",
+  "boards": {
+    "RX": "pink, entrance, on the Mac's USB, about 1 m up",
+    "TX1": "orange, hallway, at Room C's door, about 1 m up",
+    "TX2": "white, hallway, at Room B's door, about 1 m up",
+    "TX3": "yellow, hallway, at Room A's door, about 1 m up"
+  },
+  "distances_m": {
+    "TX1-RX": null,
+    "TX2-RX": null,
+    "TX3-RX": null,
+    "TX1-TX2": null,
+    "TX2-TX3": null,
+    "TX1-TX3": null
+  },
+  "notes": "Distances not measured yet: fill them in (D-035). Boards never inside a room (D-033).",
+  "aliases": [
+    "site-1"
+  ],
+  "marks": {
+    "A1": {
+      "room": null,
+      "dist_m": {
+        "TX3": 0.5
+      },
+      "saved": "2026-12-22T01:00:30"
+    },
+    "A2": {
+      "room": null,
+      "dist_m": {
+        "TX3": 1.75
+      },
+      "saved": "2026-12-22T01:00:42"
+    },
+    "A3": {
+      "room": null,
+      "dist_m": {
+        "TX3": 3.7
+      },
+      "saved": "2026-12-22T01:00:58"
+    },
+    "B1": {
+      "room": null,
+      "dist_m": {
+        "TX2": 0.5
+      },
+      "saved": "2026-12-22T01:01:19"
+    },
+    "B2": {
+      "room": null,
+      "dist_m": {
+        "TX2": 1.75
+      },
+      "saved": "2026-12-22T01:01:28"
+    },
+    "B3": {
+      "room": null,
+      "dist_m": {
+        "TX2": 3.7
+      },
+      "saved": "2026-12-22T01:01:55"
+    },
+    "C3": {
+      "room": null,
+      "dist_m": {
+        "TX1": 3.7
+      },
+      "saved": "2026-12-22T01:02:18"
+    },
+    "C2": {
+      "room": null,
+      "dist_m": {
+        "TX1": 1.75
+      },
+      "saved": "2026-12-22T01:02:26"
+    },
+    "C1": {
+      "room": null,
+      "dist_m": {
+        "TX1": 0.5
+      },
+      "saved": "2026-12-22T01:02:33"
+    },
+    "E1": {
+      "room": "Entrance",
+      "dist_m": {
+        "RX": 0.5
+      },
+      "saved": "2026-12-22T01:03:07"
+    },
+    "E2": {
+      "room": "Entrance",
+      "dist_m": {
+        "RX": 1.75
+      },
+      "saved": "2026-12-22T01:03:17"
+    }
+  }
+}

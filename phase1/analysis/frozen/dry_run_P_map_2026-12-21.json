@@ -1,0 +1,31 @@
+{
+ "_comment": "DRY RUN map: 2026-12-21 stand-ins (the user stands in for the helper), only to show that option P's script runs",
+ "session": "phase1/data/2026-12-21_223210_session.json",
+ "steps": {
+  "P1": 23,
+  "P2": 30,
+  "P3": 32,
+  "P4": 29,
+  "P5": 27,
+  "P6": 7
+ },
+ "user": {
+  "E1": 6,
+  "E0": 26
+ },
+ "user_same_night": {
+  "session": "phase1/data/2026-12-21_223210_session.json",
+  "walking": [
+   10,
+   14
+  ],
+  "standing": [
+   4,
+   20
+  ],
+  "sitting": [
+   3,
+   11
+  ]
+ }
+}

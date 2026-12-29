@@ -1,0 +1,33 @@
+S9.2. WHY ORANGE SEES A PERSON LYING IN ROOM B (exploratory; plan 558549a)
+
+(a) The two-leg model (D-x script's frame: walls, DOOR, PINK0 unchanged; 3D distances), orange minus white, median over spots then bed variants
+  the D-x script's four bed variants, lying: orange -26.9 dB, white -19.1 dB, difference -7.8 dB
+  the D-x script's four bed variants, sitting: orange -23.5 dB, white -11.7 dB, difference -11.8 dB
+  the bed drawn in the north part (north edge 0.2 m from the Room B/C wall), lying: orange -26.4 dB, white -21.0 dB, difference -5.5 dB
+  the bed drawn in the north part (north edge 0.2 m from the Room B/C wall), sitting: orange -25.6 dB, white -15.3 dB, difference -10.3 dB
+  distances to the chest spots (drawing bed): y 1.7: orange 2.43 m, white 1.13 m, y 2.0: orange 2.14 m, white 1.39 m, y 2.3: orange 1.86 m, white 1.67 m, y 2.6: orange 1.58 m, white 1.95 m
+  walls on the leg to the chest (drawing bed, y 2.2): orange 13 dB, white 3 dB
+  sitting, the D-x script's four bed variants: forecast orange minus white = model -11.8 - noise penalty difference +4.4 (RSSI orange -72, white -59) = -16.2 dB
+  sitting, the bed drawn in the north part (north edge 0.2 m from the Room B/C wall): forecast orange minus white = model -10.3 - noise penalty difference +4.4 (RSSI orange -72, white -59) = -14.6 dB
+    measured (median over 18 cue windows): fast +0.1 dB [planned]; slow +1.9 dB [POST HOC]; control windows fast +0.0, slow +0.0; empty windows fast +0.0, slow +0.0
+    forecast met (|measured - forecast| <= 3.7 dB, D-x script's beds): fast NO (+16.3); slow [post hoc] NO (+18.0)
+    (b) sitting cue windows: strongest board names Room C 11, Room B 6, Room A 1; the zone rule (largest z over its own empty windows) names orange's zone 12, white's zone 6
+    (b) sitting control windows: strongest board names Room B 6, Room C 6, Room A 6; the zone rule (largest z over its own empty windows) names orange's zone 8, yellow's zone 6, white's zone 4
+  lying, the D-x script's four bed variants: forecast orange minus white = model -7.8 - noise penalty difference +5.0 (RSSI orange -73, white -59) = -12.8 dB
+  lying, the bed drawn in the north part (north edge 0.2 m from the Room B/C wall): forecast orange minus white = model -5.5 - noise penalty difference +5.0 (RSSI orange -73, white -59) = -10.5 dB
+    measured (median over 18 cue windows): fast +0.0 dB [planned]; slow +5.4 dB [POST HOC]; control windows fast +0.0, slow +3.1; empty windows fast +0.0, slow +0.0
+    forecast met (|measured - forecast| <= 3.7 dB, D-x script's beds): fast NO (+12.8); slow [post hoc] NO (+18.3)
+    (b) lying cue windows: strongest board names Room C 12, Room A 3, Room B 3; the zone rule (largest z over its own empty windows) names orange's zone 17, white's zone 1
+    (b) lying control windows: strongest board names Room C 13, Room A 4, Room B 1; the zone rule (largest z over its own empty windows) names orange's zone 12, yellow's zone 3, white's zone 3
+
+  If a forecast was not met: D-x's comparison with the drawn bed (lying, sitting; median over spots and the two drawn widths)
+    (a) normal: white on its door, pink at the hallway door: lying -21.0 dB, sitting -15.3 dB
+    orange as it is (its door, pink at the hallway door): lying -26.4 dB, sitting -25.6 dB
+    (b) block D, pink across from the bed: lying -10.3 dB, sitting -5.9 dB
+    (b) block D, S30's spot: lying -7.0 dB, sitting -2.9 dB
+    D-x as forecast: white (0.05, 2.1, 0.9), pink (-2.0, -0.05): lying +3.8 dB, sitting +2.0 dB
+
+(c) 21 December's still lying and sitting in Room B (no cues; from 60 s), against that night's own PM-style line (99th percentile of its empty 8 s windows)
+  lying (segments 5, 16): 14 windows above the line: orange 0.00, white 0.00, yellow 0.07, any 0.07; RSSI in those steps: #5 -68/-59/-50; #16 -65/-59/-51
+  sitting (segments 7, 19): 14 windows above the line: orange 0.07, white 0.21, yellow 0.14, any 0.29; RSSI in those steps: #7 -67/-58/-50; #19 -63/-58/-50
+  21 December's own empty windows above the line on any link (in-sample): 0.07 of 90; baseline RSSI -63/-54/-50

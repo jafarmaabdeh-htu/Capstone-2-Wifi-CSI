@@ -1,0 +1,90 @@
+S34: 367 synthetic or plain windows; aligned packets in memory for 31 recordings
+  windows with every link: 367; left out (a link with too few packets): 0
+
+0. CHECKS OF THE CONSTRUCTION
+  (g) a recording through the alignment alone against the raw recording, fast: largest difference 4.82e-08 over 117 link-windows
+  (g) a recording through the alignment alone against the raw recording, slow: largest difference 7.82e-08 over 117 link-windows
+  (g) a recording through the alignment alone against the raw recording, proj: largest difference 1.30e-07 over 117 link-windows
+  (g) a recording through the alignment alone against the raw recording, plane: largest difference 1.06e-02 over 117 link-windows
+  (f) a walk added to itself, own board orange: plane share median 0.985 against the plain walk's 0.991
+  (f) a walk added to itself, own board white: plane share median 0.960 against the plain walk's 0.987
+  (f) a walk added to itself, own board yellow: plane share median 0.987 against the plain walk's 0.993
+  (e) two nobody-home windows (2026-12-21_223210, 12): plane share median orange/white/yellow 0.025/0.074/-0.139; quiet-second reference ratio 0.880/0.928/1.091
+  (e) two nobody-home windows (2026-12-20_020702, 4): plane share median orange/white/yellow 0.003/0.068/0.089; quiet-second reference ratio 1.065/0.986/0.715
+
+1. THE PLANE SHARE: two walkers in one room (a) against one walker plus an empty window (d); lower = two; per room and board
+  50 s windows:
+    Room A yellow (own): two walkers 14 windows median 0.988 [0.963, 0.996]; control 13 median 0.990; plain walk 0.993; drop +0.002; AUC (lower = two) 0.58
+    Room A orange      : two walkers 14 windows median 0.985 [0.851, 0.993]; control 13 median 0.951; plain walk 0.980; drop -0.034; AUC (lower = two) 0.34
+    Room A white       : two walkers 14 windows median 0.958 [0.749, 0.979]; control 13 median 0.959; plain walk 0.976; drop +0.001; AUC (lower = two) 0.55
+    Room B white  (own): two walkers 14 windows median 0.950 [0.912, 0.973]; control 13 median 0.952; plain walk 0.987; drop +0.002; AUC (lower = two) 0.54
+    Room B orange      : two walkers 14 windows median 0.983 [0.944, 0.989]; control 13 median 0.962; plain walk 0.980; drop -0.021; AUC (lower = two) 0.32
+    Room B yellow      : two walkers 14 windows median 0.968 [0.893, 0.991]; control 13 median 0.951; plain walk 0.957; drop -0.017; AUC (lower = two) 0.24
+    Room C orange (own): two walkers 14 windows median 0.991 [0.864, 0.996]; control 13 median 0.985; plain walk 0.991; drop -0.006; AUC (lower = two) 0.34
+    Room C white       : two walkers 14 windows median 0.274 [-0.663, 0.830]; control 13 median 0.230; plain walk 0.530; drop -0.043; AUC (lower = two) 0.53
+    Room C yellow      : two walkers 14 windows median 0.289 [-0.539, 0.871]; control 13 median 0.297; plain walk 0.329; drop +0.008; AUC (lower = two) 0.42
+  100 s windows:
+    Room A yellow (own): two walkers  2 windows median 0.992 [0.991, 0.993]; control  4 median 0.994; plain walk 0.995; drop +0.002; AUC (lower = two) 1.00
+    Room A orange      : two walkers  2 windows median 0.973 [0.951, 0.994]; control  4 median 0.961; plain walk 0.977; drop -0.012; AUC (lower = two) 0.38
+    Room A white       : two walkers  2 windows median 0.877 [0.768, 0.985]; control  4 median 0.973; plain walk 0.983; drop +0.096; AUC (lower = two) 0.50
+    Room B white  (own): two walkers  2 windows median 0.960 [0.947, 0.973]; control  4 median 0.990; plain walk 0.990; drop +0.030; AUC (lower = two) 0.88
+    Room B orange      : two walkers  2 windows median 0.972 [0.955, 0.990]; control  4 median 0.971; plain walk 0.981; drop -0.002; AUC (lower = two) 0.50
+    Room B yellow      : two walkers  2 windows median 0.965 [0.955, 0.975]; control  4 median 0.957; plain walk 0.964; drop -0.008; AUC (lower = two) 0.25
+    Room C orange (own): two walkers  2 windows median 0.994 [0.994, 0.995]; control  4 median 0.984; plain walk 0.993; drop -0.010; AUC (lower = two) 0.00
+    Room C white       : two walkers  2 windows median 0.429 [0.145, 0.714]; control  4 median 0.252; plain walk 0.663; drop -0.178; AUC (lower = two) 0.38
+    Room C yellow      : two walkers  2 windows median 0.357 [0.151, 0.562]; control  4 median 0.389; plain walk 0.526; drop +0.033; AUC (lower = two) 0.50
+
+2. WHICH BOARDS SEE A MOVER (50 s windows): per scene, how often each set of boards is above the fast cut (0.05), and present by J1b-z (block C)
+  plain (39): fast cut: orange+white+yellow 11, orange 8, white+yellow 7, yellow 6, none 5, orange+yellow 1, orange+white 1 | J1b-z: orange+white+yellow 26, orange 10, orange+white 2, orange+yellow 1
+  d walker + empty (39): fast cut: yellow 7, none 7, orange 7, white+yellow 6, white 4, orange+white 4, orange+yellow 2, orange+white+yellow 2 | J1b-z: orange+white+yellow 23, orange 13, white+yellow 2, orange+yellow 1
+  a two walkers, same room (42): fast cut: orange+white+yellow 20, orange 11, white+yellow 6, none 3, orange+yellow 1, yellow 1 | J1b-z: orange+white+yellow 28, orange 14
+  b two walkers, two rooms (60): fast cut: yellow 16, white+yellow 12, orange+white+yellow 10, orange+white 9, orange+yellow 7, white 4, none 2 | J1b-z: orange+white+yellow 57, orange+yellow 3
+  c walker + standing, same room (24): fast cut: orange 8, orange+yellow 4, white 4, white+yellow 3, orange+white 3, yellow 1, orange+white+yellow 1 | J1b-z: orange+white+yellow 16, orange 8
+  c walker + standing, two rooms (48): fast cut: orange 16, orange+yellow 8, white 8, orange+white 7, white+yellow 6, yellow 2, orange+white+yellow 1 | J1b-z: orange+white+yellow 40, orange+white 7, orange 1
+  e two empties (16): fast cut: none 16 | J1b-z: none 16
+  two walkers in two rooms (b): both walkers' own boards above the fast cut / present by J1b-z, per room pair; the same rate in the one-walker control (d) for the second room's board
+    Room A + Room B: both own boards above the fast cut 14 of 20, present by J1b-z 20 of 20 | one walker only: the other room's own board above the fast cut 11 of 26, present by J1b-z 25 of 26
+    Room A + Room C: both own boards above the fast cut 8 of 20, present by J1b-z 20 of 20 | one walker only: the other room's own board above the fast cut 3 of 26, present by J1b-z 11 of 26
+    Room B + Room C: both own boards above the fast cut 10 of 20, present by J1b-z 20 of 20 | one walker only: the other room's own board above the fast cut 5 of 26, present by J1b-z 13 of 26
+
+3. THE REGISTERED BLOCK E FLOW: quiet-second share (median, windows) per scene; E2 against E1 = (a) against (d), AUC of fewer quiet seconds
+  plain (39): quiet-second share median 0.74 [0.00, 1.00]
+  d walker + empty (39): quiet-second share median 0.90 [0.00, 1.00]
+  a two walkers, same room (42): quiet-second share median 0.57 [0.00, 1.00]
+  b two walkers, two rooms (60): quiet-second share median 0.76 [0.26, 1.00]
+  c walker + standing, same room (24): quiet-second share median 0.81 [0.64, 1.00]
+  c walker + standing, two rooms (48): quiet-second share median 0.82 [0.54, 1.00]
+  e two empties (16): quiet-second share median 1.00 [0.98, 1.00]
+    Room A: two walkers against one walker plus empty: AUC (fewer quiet seconds = two) 0.85 (14 against 13 windows)
+    Room B: two walkers against one walker plus empty: AUC (fewer quiet seconds = two) 0.89 (14 against 13 windows)
+    Room C: two walkers against one walker plus empty: AUC (fewer quiet seconds = two) 0.83 (14 against 13 windows)
+  per-link medians per scene (fast / plain slow / projection / plane share):
+    d walker + empty: orange +0.016 / +0.211 / +0.448 / +0.972; white +0.020 / +0.109 / +0.324 / +0.867; yellow +0.034 / +0.242 / +0.467 / +0.951
+    a two walkers, same room: orange +0.126 / +0.453 / +0.559 / +0.986; white +0.083 / +0.244 / +0.403 / +0.931; yellow +0.117 / +0.281 / +0.445 / +0.963
+    b two walkers, two rooms: orange +0.040 / +0.389 / +0.516 / +0.979; white +0.097 / +0.300 / +0.449 / +0.949; yellow +0.167 / +0.380 / +0.519 / +0.981
+    c walker + standing, same room: orange +0.077 / +0.454 / +0.614 / +0.989; white +0.039 / +0.333 / +0.534 / +0.887; yellow +0.036 / +0.219 / +0.438 / +0.959
+    c walker + standing, two rooms: orange +0.087 / +0.465 / +0.617 / +0.983; white +0.044 / +0.338 / +0.531 / +0.931; yellow +0.033 / +0.327 / +0.515 / +0.972
+    e two empties: orange -0.015 / -0.020 / -0.013 / +0.011; white -0.009 / -0.032 / -0.006 / +0.071; yellow -0.017 / -0.032 / +0.012 / +0.039
+
+4. THE REGISTERED RULES WITH A SECOND PERSON (J1b-z presence; walking if the best fast statistic is above 0.05; room = the strongest board by the fast statistic)
+  plain                            Room A                   (13): activity walking 13 | room named Room A 13
+  plain                            Room B                   (13): activity walking 13 | room named Room A 3, Room B 9, Room C 1
+  plain                            Room C                   (13): activity walking 8, still 5 | room named Room A 1, Room C 12
+  d walker + empty                 Room A                   (13): activity walking 12, still 1 | room named Room A 13
+  d walker + empty                 Room B                   (13): activity walking 13 | room named Room A 3, Room B 9, Room C 1
+  d walker + empty                 Room C                   (13): activity walking 7, still 6 | room named Room A 2, Room C 11
+  a two walkers, same room         Room A                   (14): activity walking 14 | room named Room A 14
+  a two walkers, same room         Room B                   (14): activity walking 14 | room named Room A 3, Room B 10, Room C 1
+  a two walkers, same room         Room C                   (14): activity walking 11, still 3 | room named Room C 14
+  b two walkers, two rooms         ('Room A', 'Room B')     (20): activity walking 20 | room named Room A 15, Room B 5
+  b two walkers, two rooms         ('Room A', 'Room C')     (20): activity walking 20 | room named Room A 14, Room B 3, Room C 3
+  b two walkers, two rooms         ('Room B', 'Room C')     (20): activity walking 18, still 2 | room named Room A 6, Room B 8, Room C 6
+  c walker + standing, same room   ('Room A', 'Room A')     ( 8): activity walking 8 | room named Room A 8
+  c walker + standing, same room   ('Room B', 'Room B')     ( 8): activity walking 8 | room named Room B 8
+  c walker + standing, same room   ('Room C', 'Room C')     ( 8): activity walking 8 | room named Room C 8
+  c walker + standing, two rooms   ('Room A', 'Room B')     ( 8): activity walking 8 | room named Room A 8
+  c walker + standing, two rooms   ('Room A', 'Room C')     ( 8): activity walking 8 | room named Room A 8
+  c walker + standing, two rooms   ('Room B', 'Room A')     ( 8): activity walking 8 | room named Room B 8
+  c walker + standing, two rooms   ('Room B', 'Room C')     ( 8): activity walking 8 | room named Room B 8
+  c walker + standing, two rooms   ('Room C', 'Room A')     ( 8): activity walking 8 | room named Room C 8
+  c walker + standing, two rooms   ('Room C', 'Room B')     ( 8): activity walking 8 | room named Room C 8

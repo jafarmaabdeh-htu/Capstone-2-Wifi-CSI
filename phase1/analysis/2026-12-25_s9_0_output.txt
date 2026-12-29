@@ -1,0 +1,10 @@
+S9.0. THE PER-MARK FORECAST (ff4ebce) AGAINST TONIGHT (exploratory; plan 558549a). Drops in dB of m of the own board's fast level (10-55 s); the model's error about 3.7 dB per difference
+  Room A: tonight (mark means) +2.1 / +7.6 dB; forecast +14.6 / +10.2 (tonight minus forecast -12.5 / -2.6); 21 December's circles +0.8 / +11.9
+     per round (mark 1 to 2 / mark 2 to 3): round 1: +2.1 / +9.5; round 2: +1.3 / +6.6; round 3: +2.4 / +6.5; round 4: +2.6 / +8.4
+     falls from mark 1 to mark 3: True; drop 1->2 smaller than the model's: True; drop 2->3 within 3-12 dB: True; order 1 > 2 > 3 in the means: True; rounds with the order broken: 0
+  Room B: tonight (mark means) +0.6 / +2.9 dB; forecast +10.2 / +9.3 (tonight minus forecast -9.6 / -6.4); 21 December's circles -1.7 / +4.3
+     per round (mark 1 to 2 / mark 2 to 3): round 1: +2.6 / +3.0; round 2: -1.5 / +2.8
+     falls from mark 1 to mark 3: True; drop 1->2 smaller than the model's: True; drop 2->3 within 3-12 dB: False; order 1 > 2 > 3 in the means: True; rounds with the order broken: 1
+  Room C: tonight (mark means) +1.0 / +7.0 dB; forecast +11.8 / +8.1 (tonight minus forecast -10.8 / -1.1); 21 December's circles +4.5 / +2.7
+     per round (mark 1 to 2 / mark 2 to 3): round 1: +4.2 / +4.8; round 2: +1.5 / +7.3; round 3: -3.8 / +8.6; round 4: +2.9 / +7.6
+     falls from mark 1 to mark 3: True; drop 1->2 smaller than the model's: True; drop 2->3 within 3-12 dB: True; order 1 > 2 > 3 in the means: True; rounds with the order broken: 1

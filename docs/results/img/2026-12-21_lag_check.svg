@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="460" fill="white"/>
+<text x="330.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Autocorrelation against lag (own board), raw and per-packet normalised amplitude</text>
+<line x1="148.0" y1="40" x2="148.0" y2="405" stroke="#eee"/><text x="148.0" y="422" text-anchor="middle" font-size="11">2</text>
+<line x1="252.0" y1="40" x2="252.0" y2="405" stroke="#eee"/><text x="252.0" y="422" text-anchor="middle" font-size="11">4</text>
+<line x1="356.0" y1="40" x2="356.0" y2="405" stroke="#eee"/><text x="356.0" y="422" text-anchor="middle" font-size="11">6</text>
+<line x1="460.0" y1="40" x2="460.0" y2="405" stroke="#eee"/><text x="460.0" y="422" text-anchor="middle" font-size="11">8</text>
+<line x1="564.0" y1="40" x2="564.0" y2="405" stroke="#eee"/><text x="564.0" y="422" text-anchor="middle" font-size="11">10</text>
+<line x1="70" y1="367.4" x2="590" y2="367.4" stroke="#eee"/><text x="64" y="371.4" text-anchor="end" font-size="11">0</text>
+<line x1="70" y1="230.4" x2="590" y2="230.4" stroke="#eee"/><text x="64" y="234.4" text-anchor="end" font-size="11">0.2</text>
+<line x1="70" y1="93.4" x2="590" y2="93.4" stroke="#eee"/><text x="64" y="97.4" text-anchor="end" font-size="11">0.4</text>
+<rect x="70" y="40" width="520" height="365" fill="none" stroke="#999"/>
+<text x="330.0" y="446" text-anchor="middle" font-size="12">lag (packets, 10 ms each)</text>
+<text transform="translate(16,222.5) rotate(-90)" text-anchor="middle" font-size="12">autocorrelation</text>
+<polyline points="96.0,270.8 148.0,288.4 200.0,292.8 252.0,292.7 304.0,300.9 356.0,328.0 408.0,317.5 460.0,322.1 512.0,338.4 564.0,327.5" fill="none" stroke="#D55E00" stroke-width="2" stroke-dasharray="5,4"/>
+<polyline points="96.0,65.2 148.0,93.3 200.0,124.2 252.0,157.0 304.0,183.8 356.0,205.6 408.0,225.1 460.0,234.6 512.0,242.7 564.0,248.4" fill="none" stroke="#D55E00" stroke-width="2"/>
+<polyline points="96.0,320.3 148.0,329.6 200.0,327.8 252.0,332.8 304.0,332.4 356.0,340.7 408.0,335.4 460.0,341.0 512.0,338.9 564.0,347.3" fill="none" stroke="#F4A582" stroke-width="2" stroke-dasharray="5,4"/>
+<polyline points="96.0,253.0 148.0,253.3 200.0,221.3 252.0,261.0 304.0,264.1 356.0,271.0 408.0,290.7 460.0,285.8 512.0,301.9 564.0,303.9" fill="none" stroke="#F4A582" stroke-width="2"/>
+<polyline points="96.0,128.2 148.0,137.6 200.0,167.0 252.0,173.3 304.0,185.6 356.0,203.4 408.0,219.7 460.0,221.5 512.0,215.9 564.0,236.6" fill="none" stroke="#E6B800" stroke-width="2" stroke-dasharray="5,4"/>
+<polyline points="96.0,169.4 148.0,174.3 200.0,209.2 252.0,212.5 304.0,211.9 356.0,236.4 408.0,257.9 460.0,246.4 512.0,252.4 564.0,268.0" fill="none" stroke="#E6B800" stroke-width="2"/>
+<polyline points="96.0,264.8 148.0,284.4 200.0,291.6 252.0,301.9 304.0,311.4 356.0,323.1 408.0,338.9 460.0,319.7 512.0,342.6 564.0,340.9" fill="none" stroke="#7F7F7F" stroke-width="2" stroke-dasharray="5,4"/>
+<polyline points="96.0,149.3 148.0,166.3 200.0,188.3 252.0,211.8 304.0,237.8 356.0,255.2 408.0,268.8 460.0,285.7 512.0,293.3 564.0,307.3" fill="none" stroke="#7F7F7F" stroke-width="2"/>
+<polyline points="96.0,358.0 148.0,375.5 200.0,360.9 252.0,363.8 304.0,367.8 356.0,361.7 408.0,379.8 460.0,370.6 512.0,376.9 564.0,374.5" fill="none" stroke="#56B4E9" stroke-width="2" stroke-dasharray="5,4"/>
+<polyline points="96.0,370.8 148.0,376.3 200.0,364.6 252.0,374.0 304.0,374.0 356.0,372.8 408.0,371.3 460.0,367.9 512.0,372.5 564.0,374.0" fill="none" stroke="#56B4E9" stroke-width="2"/>
+<line x1="604" y1="52" x2="622" y2="52" stroke="#D55E00" stroke-width="3"/><text x="628" y="56" font-size="11">C1 circle 0.5 m (TX1), raw</text>
+<line x1="604" y1="72" x2="622" y2="72" stroke="#D55E00" stroke-width="3"/><text x="628" y="76" font-size="11">C1 circle 0.5 m (TX1), normalised</text>
+<line x1="604" y1="92" x2="622" y2="92" stroke="#F4A582" stroke-width="3"/><text x="628" y="96" font-size="11">C3 circle 3.7 m (TX1), raw</text>
+<line x1="604" y1="112" x2="622" y2="112" stroke="#F4A582" stroke-width="3"/><text x="628" y="116" font-size="11">C3 circle 3.7 m (TX1), normalised</text>
+<line x1="604" y1="132" x2="622" y2="132" stroke="#E6B800" stroke-width="3"/><text x="628" y="136" font-size="11">A1 circle 0.5 m (TX3), raw</text>
+<line x1="604" y1="152" x2="622" y2="152" stroke="#E6B800" stroke-width="3"/><text x="628" y="156" font-size="11">A1 circle 0.5 m (TX3), normalised</text>
+<line x1="604" y1="172" x2="622" y2="172" stroke="#7F7F7F" stroke-width="3"/><text x="628" y="176" font-size="11">B1 circle 0.5 m (TX2), raw</text>
+<line x1="604" y1="192" x2="622" y2="192" stroke="#7F7F7F" stroke-width="3"/><text x="628" y="196" font-size="11">B1 circle 0.5 m (TX2), normalised</text>
+<line x1="604" y1="212" x2="622" y2="212" stroke="#56B4E9" stroke-width="3"/><text x="628" y="216" font-size="11">nobody home #33 (TX1), raw</text>
+<line x1="604" y1="232" x2="622" y2="232" stroke="#56B4E9" stroke-width="3"/><text x="628" y="236" font-size="11">nobody home #33 (TX1), normalised</text>
+</svg>

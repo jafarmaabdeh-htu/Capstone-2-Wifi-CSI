@@ -1,0 +1,166 @@
+# End-to-end test of the blind chain, run 2026-12-26 20:38 Amman time, before any recording of the night (phase1/analysis/2026-12-26_blind_e2e_test.py; stand-ins from 24 December; scratch folder only).
+exported 12 trials under serial numbers, 3 given recordings (main 2, SW_A, SW_C) from 1 session file(s) to /private/tmp/claude-501/s/441199467075/scratchpad/blind_e2e/export
+  not counted: BT_13: 60.2 s long (last of 1 take(s))
+  not counted: BT_14: not recorded
+  not counted: BT_15: not recorded
+  not counted: BT_16: not recorded
+  not counted: BT_17: not recorded
+  not counted: BT_18: not recorded
+  not counted: BT_19: not recorded
+  not counted: BT_20: not recorded
+  not counted: BT_21: not recorded
+  not counted: BT_22: not recorded
+  not counted: BT_23: not recorded
+  not counted: BT_24: not recorded
+  not counted: BT_25: not recorded
+  not counted: BT_26: not recorded
+  not counted: BT_27: not recorded
+  not counted: BT_28: not recorded
+  not counted: BT_29: not recorded
+  not counted: BT_30: not recorded
+  not counted: BT_31: not recorded
+  not counted: BT_32: not recorded
+  not counted: BT_33: not recorded
+  not counted: BT_34: not recorded
+  not counted: BT_35: not recorded
+  not counted: BT_36: not recorded
+  given recordings missing: ['SW_B']
+key (never read by the scorer): /private/tmp/claude-501/s/441199467075/scratchpad/blind_e2e/export_key/key.json
+
+[test] serial 5 (a still stand-in) has its TX2 lines removed from the exported copy: the scorer must report it
+
+BLIND SCORER, 26 December 2026 (pre-registration c39b3b2). The window: 30-100 s.
+  STAND_CUT from 21 December round 1: standing #4 0.7447, #29 0.6713, #30 0.8780; sitting #3 0.1933, #7 0.3601, #11 0.3448 -> cut 0.5157
+  HOUSE_CUT from 24 December's 30 DM steps (own board, 10-55 s): 0.2178
+  LINE -12.16 dB from 129 windows of 70 s (24 December's four truly empty recordings and tonight's baseline)
+  Room A set-up walk SW_A: 99 moving sub-windows; cuts 0.324 / 0.154
+  Room B: no set-up walk
+  Room C set-up walk SW_C: 120 moving sub-windows; cuts 0.576 / 0.266
+  descriptive lines: 30 s -9.49 dB, 60 s -11.94 dB
+  serial   1: Room C · standing  | fast [1:-0.008, 2:-0.016, 3:-0.006] proj dB [1:+2.7, 2:-1.1, 3:-7.8]
+  serial   2: Room A · standing  | fast [1:+0.004, 2:-0.004, 3:+0.019] proj dB [1:+0.3, 2:+1.1, 3:+1.6]
+  serial   3: empty  | fast [1:-0.013, 2:-0.020, 3:-0.015] proj dB [1:-40.0, 2:-40.0, 3:-40.0]
+  serial   4: Room B · standing  | fast [1:+0.008, 2:+0.025, 3:+0.011] proj dB [1:+3.8, 2:+4.3, 3:-0.3]
+  serial   5: NO ANSWER  PROBLEM: no projection value (fewer than 40 shared blocks or a board missing)  | fast [1:-0.003, 2:+nan, 3:-0.016] proj dB [n/a]
+  serial   6: empty  | fast [1:-0.011, 2:-0.015, 3:-0.021] proj dB [1:-19.5, 2:-40.0, 3:-40.0]
+  serial   7: Room A · walking · far / far (secondary far)  | fast [1:+0.045, 2:+0.056, 3:+0.141] proj dB [1:+2.3, 2:+4.6, 3:+2.6]
+  serial   8: Room C · standing  | fast [1:+0.003, 2:-0.012, 3:-0.021] proj dB [1:+0.3, 2:-11.2, 3:-40.0]
+  serial   9: Room C · walking · far / far (secondary far)  | fast [1:+0.066, 2:-0.005, 3:+0.005] proj dB [1:+2.0, 2:-1.8, 3:+0.8]
+  serial  10: empty  | fast [1:-0.005, 2:-0.017, 3:-0.020] proj dB [1:-40.0, 2:-40.0, 3:-28.1]
+  serial  11: Room C · standing  | fast [1:+0.010, 2:-0.012, 3:-0.014] proj dB [1:+1.8, 2:-7.7, 3:-5.5]
+  serial  12: Room C · walking · far / far (secondary far)  | fast [1:+0.126, 2:-0.009, 3:-0.024] proj dB [1:+0.0, 2:-7.0, 3:-3.7]
+
+wrote /private/tmp/claude-501/s/441199467075/scratchpad/blind_e2e/answers.json: 12 answers. Commit it before the truth is joined.
+
+the tester's list: 36 trials (seed 0); Empty 6, walking 11, standing 8, sitting 7, lying 4
+  DEVIATION trial 7: repeated (the export used the last take) loss redo
+  DEVIATION trial 5: list sitting Room B  -> done sitting Room B  (no change) a note only (no change)
+  DEVIATION trial 10: list walking Room A A2 -> done walking Room A A2 (no change) no change
+TRUTH JOIN, the blind test of 26 December 2026 (pre-registration c39b3b2). Answers: answers.json (scorer sha256 0bdc58324f69); constants: line -12.16 dB, standing cut 0.5157, house cut 0.2178
+  NOT COUNTED (redo rule): BT_13: 60.2 s long (last of 1 take(s))
+  NOT COUNTED (redo rule): BT_14: not recorded
+  NOT COUNTED (redo rule): BT_15: not recorded
+  NOT COUNTED (redo rule): BT_16: not recorded
+  NOT COUNTED (redo rule): BT_17: not recorded
+  NOT COUNTED (redo rule): BT_18: not recorded
+  NOT COUNTED (redo rule): BT_19: not recorded
+  NOT COUNTED (redo rule): BT_20: not recorded
+  NOT COUNTED (redo rule): BT_21: not recorded
+  NOT COUNTED (redo rule): BT_22: not recorded
+  NOT COUNTED (redo rule): BT_23: not recorded
+  NOT COUNTED (redo rule): BT_24: not recorded
+  NOT COUNTED (redo rule): BT_25: not recorded
+  NOT COUNTED (redo rule): BT_26: not recorded
+  NOT COUNTED (redo rule): BT_27: not recorded
+  NOT COUNTED (redo rule): BT_28: not recorded
+  NOT COUNTED (redo rule): BT_29: not recorded
+  NOT COUNTED (redo rule): BT_30: not recorded
+  NOT COUNTED (redo rule): BT_31: not recorded
+  NOT COUNTED (redo rule): BT_32: not recorded
+  NOT COUNTED (redo rule): BT_33: not recorded
+  NOT COUNTED (redo rule): BT_34: not recorded
+  NOT COUNTED (redo rule): BT_35: not recorded
+  NOT COUNTED (redo rule): BT_36: not recorded
+
+EVERY TRIAL (n · truth · serial · the scorer's answer · right?)
+   1 walking Room A A1 (near, very close)       serial   4 -> Room B · standing                                            wrong (three classes wrong)
+   2 Empty                                      serial   3 -> empty                                                        RIGHT
+   3 walking Room C C3 (far, far)               serial   8 -> Room C · standing                                            wrong (three classes wrong)
+   4 walking Room A A3 (far, far)               serial   9 -> Room C · walking · far / far (secondary far)                 wrong (three classes wrong)
+   5 sitting Room B                             serial   5 -> NO ANSWER (no projection value (fewer than 40 shared blocks or a board missing)) wrong
+   6 lying Room B                               serial   1 -> Room C · standing                                            wrong
+   7 walking Room C C2 (near, close)            serial  11 -> Room C · standing                                            wrong (three classes wrong)
+   8 walking Room A A2 (near, close)            serial   7 -> Room A · walking · far / far (secondary far)                 wrong (three classes wrong)
+   9 walking Room C C1 (near, very close)       serial  12 -> Room C · walking · far / far (secondary far)                 wrong (three classes wrong)
+  10 walking Room A A2 (near, close)            serial   2 -> Room A · standing                                            wrong (three classes wrong)
+  11 Empty                                      serial   6 -> empty                                                        RIGHT
+  12 Empty                                      serial  10 -> empty                                                        RIGHT
+  13 walking Room B B1 (near, very close)       serial   - -> not counted                                                  not scored
+  14 lying Room A                               serial   - -> not counted                                                  not scored
+  15 walking Room B B3 (far, far)               serial   - -> not counted                                                  not scored
+  16 standing Room C                            serial   - -> not counted                                                  not scored
+  17 sitting Room A                             serial   - -> not counted                                                  not scored
+  18 standing Room A                            serial   - -> not counted                                                  not scored
+  19 sitting Room C                             serial   - -> not counted                                                  not scored
+  20 lying Room A                               serial   - -> not counted                                                  not scored
+  21 Empty                                      serial   - -> not counted                                                  not scored
+  22 standing Room C                            serial   - -> not counted                                                  not scored
+  23 sitting Room A                             serial   - -> not counted                                                  not scored
+  24 standing Room A                            serial   - -> not counted                                                  not scored
+  25 sitting Room C                             serial   - -> not counted                                                  not scored
+  26 Empty                                      serial   - -> not counted                                                  not scored
+  27 walking Room B B3 (far, far)               serial   - -> not counted                                                  not scored
+  28 standing Room C                            serial   - -> not counted                                                  not scored
+  29 sitting Room A                             serial   - -> not counted                                                  not scored
+  30 standing Room A                            serial   - -> not counted                                                  not scored
+  31 Empty                                      serial   - -> not counted                                                  not scored
+  32 lying Room A                               serial   - -> not counted                                                  not scored
+  33 walking Room B B3 (far, far)               serial   - -> not counted                                                  not scored
+  34 standing Room C                            serial   - -> not counted                                                  not scored
+  35 sitting Room A                             serial   - -> not counted                                                  not scored
+  36 standing Room A                            serial   - -> not counted                                                  not scored
+
+ENDPOINTS (exact 95 % intervals; trials not counted are left out of the denominators and listed above)
+  Empty called empty: 3/3 (1.00; 95 % 0.29-1.00)
+  person found, walking: 7/7 (1.00; 95 % 0.59-1.00)
+  person found, standing: -
+  person found, sitting: 0/1 (0.00; 95 % 0.00-0.98)
+  person found, lying: 1/1 (1.00; 95 % 0.03-1.00)
+  room right, walking: 5/7 (0.71; 95 % 0.29-0.96)
+  room right, standing: -
+  room right, sitting: 0/1 (0.00; 95 % 0.00-0.98)
+  room right, lying (descriptive): 0/1 (0.00; 95 % 0.00-0.98)
+  far against near right, primary: 1/7 (0.14; 95 % 0.00-0.58); secondary (house cut): 1/7 (0.14; 95 % 0.00-0.58)
+  three classes right, primary: 1/7 (0.14; 95 % 0.00-0.58)
+  whole answer right (with far / near): Empty 3/3; walking 0/7; standing 0/0; sitting 0/1; lying 0/1; in all 3/12 (0.25; 95 % 0.05-0.57)
+  whole answer right (with the three classes): Empty 3/3; walking 0/7; standing 0/0; sitting 0/1; lying 0/1; in all 3/12 (0.25; 95 % 0.05-0.57)
+
+POSTURE LABEL: truth (rows) against the answer (columns)
+                 empty   walking  standing   sitting     lying      none
+  Empty              3         0         0         0         0         0
+  walking            0         3         4         0         0         0
+  standing           0         0         0         0         0         0
+  sitting            0         0         0         0         0         1
+  lying              0         0         1         0         0         0
+  diagonal: 6/12 (0.50; 95 % 0.21-0.79)
+
+THREE CLASSES (walking trials): truth -> answer: close -> far: 1; close -> not walking: 2; far -> far: 1; far -> not walking: 1; very close -> far: 1; very close -> not walking: 1
+
+DESCRIPTIVE (section 9; no claim)
+  answers from the first 30 s: Empty called empty 3/3; walking found 7/7; standing found 0/0; sitting found 0/1; lying found 1/1; whole answer 7/12
+  answers from the first 60 s: Empty called empty 3/3; walking found 7/7; standing found 0/0; sitting found 0/1; lying found 1/1; whole answer 7/12
+  the Empty trials per 30 s window (present = a false alarm): #2 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty; #11 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty; #12 0-30 s:empty 30-60 s:empty 60-90 s:empty 90-120 s:empty
+  the distance stage alone (the TRUE room's board, the same rules; from the stored values): 
+    #1 Room A A1: level +0.011 -> far / far (house cut far)
+    #3 Room C C3: level +0.003 -> far / far (house cut far)
+    #4 Room A A3: level +0.005 -> far / far (house cut far)
+    #7 Room C C2: level +0.010 -> far / far (house cut far)
+    #8 Room A A2: level +0.141 -> far / far (house cut far)
+    #9 Room C C1: level +0.126 -> far / far (house cut far)
+    #10 Room A A2: level +0.019 -> far / far (house cut far)
+    far against near 2/7, three classes 2/7, house cut 2/7
+  the page's own answers (the model installed on 22 December; every blind test step): #1 walking A -> none; #2 Empty -> Room C; #3 walking C -> none; #4 walking A -> none; #5 sitting B -> none; #6 lying B -> none; #7 walking C -> none; #8 walking A -> none; #9 walking C -> none; #10 walking A -> none; #11 Empty -> none; #12 Empty -> none
+  (the page's model answers rooms only; Empty named a room on 1 of 3 Empty trials)
+
+[test] scorer exit 0, join exit 0; phase1/data unchanged: True; no answers file written in phase1/analysis: True
+

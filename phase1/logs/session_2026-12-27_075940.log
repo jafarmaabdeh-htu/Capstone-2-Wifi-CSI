@@ -1,0 +1,12 @@
+07:59:40  MODEL: loaded the model trained 2026-12-22T02:19:07: its place part is used after a baseline; check it with blind tests
+07:59:40  code version: commit 66da7a2fdc8320ce6598da5c6a06ca68e7e6ba87
+07:59:40  site home-downstairs (Home, Down Stairs), person P1
+07:59:40  step guide: 2026-12-26_sheet_steps.json, 46 recording steps from docs/test_day_2026-12-26.md
+07:59:40  session page: doors closed; log session_2026-12-27_075940.log; recording 2026-12-27_075940_session.csi.txt
+07:59:40  open http://localhost:8792
+07:59:40  RX rebooted to log its boot banner; data starts in ~4 s
+07:59:40  serial: reading /dev/cu.usbserial-1240 at 1500000 baud
+07:59:41  RX boot banner: INFO,fw=csi_rx,ver=0.4.0,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=100,channel=6,bw=HT20,lltf=1,htltf=1,ltf_merge=0,chan_filter=0,payload=CSI2,serial_format=4,country=01,country_channels=1-11
+07:59:46  step guide: 4 of 4 action words ready (macOS voice, offline)
+08:05:23  stopped
+08:05:23  saved: 2026-12-27_075940_session.csi.txt (35292 lines) and 2026-12-27_075940_session.json in /Users/camel/Documents/University/CSIWifi/phase1/data

@@ -1,0 +1,648 @@
+{
+ "description": "RC stage 1: answers of the fixed rules, M27, M27-z, the spectral edge and the breathing criterion; written before any truth of the session is read.",
+ "scorer_sha256": "46658aee968dff6d9e35674642201f68eb71a242b161f2c96124315af984d676",
+ "models": {
+  "M27": "18700ed8881b4f99037cb63c7995ffc0b39c70032d47b77daf0ecd317b948637",
+  "M27z": "cf0c0eadce38ae7acb20b0447acd841dfe285c745f000ad456f4025d0f0f6387"
+ },
+ "export_trials_sha256": "5a598f6131b215afaf03e7c07ce84c6cd479827ccc519de8baab9054c3ce6942",
+ "export_given_sha256": "85501472dfb0fa4a25587888e64bfb392861ba65f30883d61a406d1842287228",
+ "export_manifest_sha256": "8dc65a0567aaa11f90f4426c29d040c96dea046d63469ecd53d9c7e589c3d1b7",
+ "constants": {
+  "line_db": -10.938706226872974,
+  "line_windows": 129,
+  "stand_cut": 0.5157347296455119,
+  "house_cut": 0.21783322489490642,
+  "edge_cuts": [
+   5.96,
+   22.7
+  ],
+  "breath_empty_max_S1": 5.5924172066398965,
+  "empty_ref": {
+   "F1": [
+    -0.03839087841378687,
+    0.01,
+    51
+   ],
+   "r": [
+    -0.02105116726752994,
+    0.05530012926406964,
+    51
+   ],
+   "F3": [
+    0.20938017134211132,
+    0.01823207236457098,
+    51
+   ],
+   "F4": [
+    0.0,
+    0.02,
+    51
+   ]
+  }
+ },
+ "answers": [
+  {
+   "serial": 1,
+   "fixed": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "walking",
+   "M27": "walking",
+   "M27z": "walking",
+   "edge_hz": 7.8125,
+   "edge_class": "close",
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 47.717,
+      "rate": 15.25
+     },
+     {
+      "S1": 52.888,
+      "rate": 14.5
+     }
+    ]
+   },
+   "features": {
+    "F1": 0.438558,
+    "F2": 2.046309,
+    "F3": 0.718455,
+    "F4": 1.0,
+    "band_0.08-0.15": -0.991564,
+    "band_0.15-0.30": -0.304819,
+    "band_0.30-0.50": -0.880802,
+    "band_0.50-0.80": -1.031744,
+    "band_0.80-1.20": -1.102601,
+    "band_1.20-2.0": -1.004849
+   }
+  },
+  {
+   "serial": 2,
+   "fixed": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "empty",
+   "M27": "empty",
+   "M27z": "empty",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 3.469,
+      "rate": 21.0
+     },
+     {
+      "S1": 3.72,
+      "rate": 11.25
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.035471,
+    "F2": -39.999566,
+    "F3": 0.200737,
+    "F4": 0.0,
+    "band_0.08-0.15": -1.512124,
+    "band_0.15-0.30": -1.15275,
+    "band_0.30-0.50": -0.981154,
+    "band_0.50-0.80": -0.892049,
+    "band_0.80-1.20": -0.661776,
+    "band_1.20-2.0": -0.34837
+   }
+  },
+  {
+   "serial": 3,
+   "fixed": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "standing",
+   "M27": "sitting",
+   "M27z": "sitting",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 60.011,
+      "rate": 10.25
+     },
+     {
+      "S1": 110.395,
+      "rate": 9.75
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.027654,
+    "F2": 7.74801,
+    "F3": 0.8352,
+    "F4": 0.0,
+    "band_0.08-0.15": -0.278211,
+    "band_0.15-0.30": -0.435439,
+    "band_0.30-0.50": -1.133982,
+    "band_0.50-0.80": -1.857483,
+    "band_0.80-1.20": -2.05351,
+    "band_1.20-2.0": -2.002831
+   }
+  },
+  {
+   "serial": 4,
+   "fixed": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "walking",
+   "M27": "walking",
+   "M27z": "walking",
+   "edge_hz": 5.46875,
+   "edge_class": "very close",
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 11.966,
+      "rate": 16.5
+     },
+     {
+      "S1": 10.837,
+      "rate": 9.0
+     }
+    ]
+   },
+   "features": {
+    "F1": 0.40652,
+    "F2": -0.492503,
+    "F3": 0.522439,
+    "F4": 1.0,
+    "band_0.08-0.15": -1.137735,
+    "band_0.15-0.30": -0.606162,
+    "band_0.30-0.50": -0.675825,
+    "band_0.50-0.80": -0.817358,
+    "band_0.80-1.20": -0.729833,
+    "band_1.20-2.0": -0.88599
+   }
+  },
+  {
+   "serial": 5,
+   "fixed": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "empty",
+   "M27": "empty",
+   "M27z": "empty",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 3.072,
+      "rate": 24.75
+     },
+     {
+      "S1": 3.429,
+      "rate": 27.5
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.036617,
+    "F2": -39.999566,
+    "F3": 0.205199,
+    "F4": 0.0,
+    "band_0.08-0.15": -1.570524,
+    "band_0.15-0.30": -1.176815,
+    "band_0.30-0.50": -0.936506,
+    "band_0.50-0.80": -0.769258,
+    "band_0.80-1.20": -0.704863,
+    "band_1.20-2.0": -0.37325
+   }
+  },
+  {
+   "serial": 6,
+   "fixed": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "walking",
+   "M27": "walking",
+   "M27z": "lying",
+   "edge_hz": 37.890625,
+   "edge_class": "far",
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 10.245,
+      "rate": 20.0
+     },
+     {
+      "S1": 11.135,
+      "rate": 11.25
+     }
+    ]
+   },
+   "features": {
+    "F1": 0.064432,
+    "F2": 0.418527,
+    "F3": 0.596385,
+    "F4": 0.654412,
+    "band_0.08-0.15": -0.789196,
+    "band_0.15-0.30": -0.61324,
+    "band_0.30-0.50": -0.697581,
+    "band_0.50-0.80": -0.87807,
+    "band_0.80-1.20": -0.875603,
+    "band_1.20-2.0": -0.893974
+   }
+  },
+  {
+   "serial": 7,
+   "fixed": {
+    "presence": "present",
+    "activity": "sitting",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "sitting",
+   "M27": "lying",
+   "M27z": "empty",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": true,
+    "windows": [
+     {
+      "S1": 49.262,
+      "rate": 15.25
+     },
+     {
+      "S1": 84.797,
+      "rate": 13.25
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.030295,
+    "F2": -5.271616,
+    "F3": 0.509304,
+    "F4": 0.0,
+    "band_0.08-0.15": -1.664955,
+    "band_0.15-0.30": -0.400329,
+    "band_0.30-0.50": -1.027207,
+    "band_0.50-0.80": -1.034608,
+    "band_0.80-1.20": -0.894516,
+    "band_1.20-2.0": -0.573807
+   }
+  },
+  {
+   "serial": 8,
+   "fixed": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "empty",
+   "M27": "lying",
+   "M27z": "empty",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": true,
+    "windows": [
+     {
+      "S1": 5.528,
+      "rate": 18.5
+     },
+     {
+      "S1": 8.932,
+      "rate": 19.0
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.034704,
+    "F2": -11.519043,
+    "F3": 0.278597,
+    "F4": 0.0,
+    "band_0.08-0.15": -1.18161,
+    "band_0.15-0.30": -1.139517,
+    "band_0.30-0.50": -0.780487,
+    "band_0.50-0.80": -0.82198,
+    "band_0.80-1.20": -0.767125,
+    "band_1.20-2.0": -0.426829
+   }
+  },
+  {
+   "serial": 9,
+   "fixed": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "walking",
+   "M27": "walking",
+   "M27z": "walking",
+   "edge_hz": 7.03125,
+   "edge_class": "close",
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 6.779,
+      "rate": 15.0
+     },
+     {
+      "S1": 9.026,
+      "rate": 10.0
+     }
+    ]
+   },
+   "features": {
+    "F1": 0.388897,
+    "F2": 1.245398,
+    "F3": 0.57593,
+    "F4": 1.0,
+    "band_0.08-0.15": -0.812054,
+    "band_0.15-0.30": -0.573659,
+    "band_0.30-0.50": -0.749825,
+    "band_0.50-0.80": -0.801825,
+    "band_0.80-1.20": -0.896866,
+    "band_1.20-2.0": -0.933952
+   }
+  },
+  {
+   "serial": 10,
+   "fixed": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "standing",
+   "M27": "sitting",
+   "M27z": "sitting",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": true,
+    "windows": [
+     {
+      "S1": 78.969,
+      "rate": 16.5
+     },
+     {
+      "S1": 101.816,
+      "rate": 9.0
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.032244,
+    "F2": 6.231904,
+    "F3": 0.869445,
+    "F4": 0.0,
+    "band_0.08-0.15": -0.308752,
+    "band_0.15-0.30": -0.401024,
+    "band_0.30-0.50": -1.172239,
+    "band_0.50-0.80": -1.666836,
+    "band_0.80-1.20": -1.970538,
+    "band_1.20-2.0": -1.915679
+   }
+  },
+  {
+   "serial": 11,
+   "fixed": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "walking",
+   "M27": "walking",
+   "M27z": "walking",
+   "edge_hz": 36.71875,
+   "edge_class": "far",
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 12.029,
+      "rate": 14.25
+     },
+     {
+      "S1": 12.62,
+      "rate": 21.25
+     }
+    ]
+   },
+   "features": {
+    "F1": 0.078421,
+    "F2": -1.417454,
+    "F3": 0.464993,
+    "F4": 0.75,
+    "band_0.08-0.15": -0.819746,
+    "band_0.15-0.30": -0.786656,
+    "band_0.30-0.50": -0.785415,
+    "band_0.50-0.80": -0.808617,
+    "band_0.80-1.20": -0.750038,
+    "band_1.20-2.0": -0.725773
+   }
+  },
+  {
+   "serial": 12,
+   "fixed": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "walking",
+   "M27": "walking",
+   "M27z": "walking",
+   "edge_hz": 7.03125,
+   "edge_class": "close",
+   "breath": {
+    "yes": false,
+    "windows": [
+     {
+      "S1": 14.659,
+      "rate": 15.75
+     },
+     {
+      "S1": 18.245,
+      "rate": 14.5
+     }
+    ]
+   },
+   "features": {
+    "F1": 0.42673,
+    "F2": 1.670962,
+    "F3": 0.696637,
+    "F4": 1.0,
+    "band_0.08-0.15": -0.405242,
+    "band_0.15-0.30": -0.751936,
+    "band_0.30-0.50": -0.837703,
+    "band_0.50-0.80": -1.015217,
+    "band_0.80-1.20": -1.054443,
+    "band_1.20-2.0": -1.001972
+   }
+  },
+  {
+   "serial": 13,
+   "fixed": {
+    "presence": "present",
+    "activity": "sitting",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "sitting",
+   "M27": "lying",
+   "M27z": "empty",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": true,
+    "windows": [
+     {
+      "S1": 20.781,
+      "rate": 13.75
+     },
+     {
+      "S1": 19.22,
+      "rate": 11.75
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.040781,
+    "F2": -7.365636,
+    "F3": 0.338915,
+    "F4": 0.0,
+    "band_0.08-0.15": -1.383695,
+    "band_0.15-0.30": -0.690008,
+    "band_0.30-0.50": -1.007837,
+    "band_0.50-0.80": -0.815097,
+    "band_0.80-1.20": -0.750049,
+    "band_1.20-2.0": -0.487579
+   }
+  },
+  {
+   "serial": 14,
+   "fixed": {
+    "presence": "present",
+    "activity": "sitting",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "fixed_act": "sitting",
+   "M27": "lying",
+   "M27z": "empty",
+   "edge_hz": null,
+   "edge_class": null,
+   "breath": {
+    "yes": true,
+    "windows": [
+     {
+      "S1": 6.382,
+      "rate": 18.75
+     },
+     {
+      "S1": 11.547,
+      "rate": 18.75
+     }
+    ]
+   },
+   "features": {
+    "F1": -0.038272,
+    "F2": -8.23099,
+    "F3": 0.290162,
+    "F4": 0.0,
+    "band_0.08-0.15": -1.048922,
+    "band_0.15-0.30": -1.012334,
+    "band_0.30-0.50": -0.894741,
+    "band_0.50-0.80": -0.799417,
+    "band_0.80-1.20": -0.739735,
+    "band_1.20-2.0": -0.461874
+   }
+  }
+ ]
+}

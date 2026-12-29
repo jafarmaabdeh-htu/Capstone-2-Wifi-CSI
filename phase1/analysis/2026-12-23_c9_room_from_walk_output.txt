@@ -1,0 +1,14 @@
+==============================================================================================================
+C9: THE ROOM FROM A SHORT WALK IN EACH ROOM AT SET-UP (nearest centre on the links' relative levels)
+==============================================================================================================
+  CSI-Bench rooms E01 2G       k 1 (5 s per room): 0.72; k 2 (10 s per room): 0.82; k 5 (25 s per room): 0.88; k 10 (50 s per room): 0.88; k 20 (100 s per room): 0.88
+  CSI-Bench rooms E01 5G       k 1 (5 s per room): 0.68; k 2 (10 s per room): 0.70; k 5 (25 s per room): 0.66; k 10 (50 s per room): 0.66; k 20 (100 s per room): 0.59
+  CSI-Bench rooms E04 2G       k 1 (5 s per room): 0.74; k 2 (10 s per room): 0.70; k 5 (25 s per room): 0.65; k 10 (50 s per room): 0.62; k 20 (100 s per room): 0.64
+  CSI-Bench rooms E04 5G       k 1 (5 s per room): 0.75; k 2 (10 s per room): 0.75; k 5 (25 s per room): 0.80; k 10 (50 s per room): 0.82; k 20 (100 s per room): 0.78
+
+  OUR HOUSE, across sessions (centres from one session's first k walking windows per room; scored on the other sessions)
+    k  1 ( 10 s per room): rooms A-C 0.64 (registered strongest-board rule on the same windows 0.88; n 600) | with a Hallway centre: rooms A-C 0.53, Hallway named 0.98 (142)
+    k  2 ( 20 s per room): rooms A-C 0.72 (registered strongest-board rule on the same windows 0.88; n 600) | with a Hallway centre: rooms A-C 0.59, Hallway named 0.79 (142)
+    k  5 ( 50 s per room): rooms A-C 0.74 (registered strongest-board rule on the same windows 0.88; n 600) | with a Hallway centre: rooms A-C 0.62, Hallway named 0.77 (142)
+    k 10 (100 s per room): rooms A-C 0.77 (registered strongest-board rule on the same windows 0.88; n 600) | with a Hallway centre: rooms A-C 0.62, Hallway named 0.84 (142)
+    k 20 (200 s per room): rooms A-C 0.79 (registered strongest-board rule on the same windows 0.89; n 359) | with a Hallway centre: rooms A-C 0.70, Hallway named 0.86 (86)

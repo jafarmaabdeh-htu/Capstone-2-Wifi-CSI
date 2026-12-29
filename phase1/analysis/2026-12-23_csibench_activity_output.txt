@@ -1,0 +1,19 @@
+========================================================================================================================
+CSI-BENCH ACTIVITY SET: walking against sitting still (fast statistic above 0.05, alone); walking found by distance; a seated person by the no-setup rule
+========================================================================================================================
+  CSI-Bench activity E01     walking found 116/118 (0.98); sitters called walking 13/30 (0.43); balanced 0.77 | [secondary] against every other activity: 0.58 (others called walking 0.82) | seated person found by the no-setup rule 13/30
+                             walking found by distance: 0.5 m 1.00 (median +0.787, 29); 1.5 m 1.00 (median +0.824, 30); 2.5 m 1.00 (median +0.769, 30); 3.5 m 0.93 (median +0.754, 29)
+  CSI-Bench activity E02     walking found 69/89 (0.78); sitters called walking 0/15 (0.00); balanced 0.89 | [secondary] against every other activity: 0.56 (others called walking 0.65) | seated person found by the no-setup rule 0/15
+                             walking found by distance: 0.5 m 1.00 (median +0.300, 15); 1.5 m 0.40 (median +0.034, 15); 2.5 m 0.80 (median +0.614, 30); 3.5 m 0.83 (median +0.269, 29)
+  CSI-Bench activity E03     walking found 118/119 (0.99); sitters called walking 12/30 (0.40); balanced 0.80 | [secondary] against every other activity: 0.57 (others called walking 0.85) | seated person found by the no-setup rule 8/30
+                             walking found by distance: 0.5 m 1.00 (median +0.715, 30); 1.5 m 1.00 (median +0.521, 30); 2.5 m 0.97 (median +0.564, 29); 3.5 m 1.00 (median +0.574, 30)
+  CSI-Bench activity E04     walking found 113/119 (0.95); sitters called walking 13/29 (0.45); balanced 0.75 | [secondary] against every other activity: 0.57 (others called walking 0.81) | seated person found by the no-setup rule 8/29
+                             walking found by distance: 0.5 m 1.00 (median +0.571, 30); 1.5 m 1.00 (median +0.440, 30); 2.5 m 0.93 (median +0.286, 30); 3.5 m 0.86 (median +0.151, 29)
+  CSI-Bench activity E05     walking found 109/119 (0.92); sitters called walking 9/30 (0.30); balanced 0.81 | [secondary] against every other activity: 0.59 (others called walking 0.74) | seated person found by the no-setup rule 7/30
+                             walking found by distance: 0.5 m 0.97 (median +0.509, 29); 1.5 m 0.97 (median +0.421, 30); 2.5 m 0.90 (median +0.343, 30); 3.5 m 0.83 (median +0.297, 30)
+  CSI-Bench activity E06     walking found 118/120 (0.98); sitters called walking 7/28 (0.25); balanced 0.87 | [secondary] against every other activity: 0.63 (others called walking 0.73) | seated person found by the no-setup rule 15/28
+                             walking found by distance: 0.5 m 1.00 (median +0.717, 30); 1.5 m 0.97 (median +0.657, 30); 2.5 m 1.00 (median +0.480, 30); 3.5 m 0.97 (median +0.405, 30)
+  CSI-Bench activity E27     walking found 86/119 (0.72); sitters called walking 8/30 (0.27); balanced 0.73 | [secondary] against every other activity: 0.53 (others called walking 0.66) | seated person found by the no-setup rule 12/30
+                             walking found by distance: 0.5 m 0.90 (median +0.388, 30); 1.5 m 0.77 (median +0.363, 30); 2.5 m 0.73 (median +0.184, 30); 3.5 m 0.48 (median +0.050, 29)
+  ALL PLACES POOLED          walking found 729/803 (0.91); sitters called walking 62/192 (0.32); balanced 0.79 | [secondary] against every other activity: 0.58 (others called walking 0.75) | seated person found by the no-setup rule 63/192
+                             walking found by distance: 0.5 m 0.98 (median +0.581, 193); 1.5 m 0.91 (median +0.537, 195); 2.5 m 0.90 (median +0.490, 209); 3.5 m 0.84 (median +0.338, 206)

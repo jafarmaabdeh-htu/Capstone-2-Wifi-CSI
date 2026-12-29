@@ -1,0 +1,23 @@
+2026-12-20_003531_session.json: rebuilt from 2026-12-20_003531_session.csi.txt in 16 s (2 damaged lines)
+
+Thresholds (baseline segments, rebuilt): #1: TX1 0.0954, TX2 0.0785, TX3 0.0801; #4: TX1 0.0909, TX2 0.0751, TX3 0.0837
+
+#1 baseline (house empty) (deleted by the user), 312.1 s
+   no walking seen at the edges; usable: 312 s after ignoring the first 0 s and the last 0 s
+#2 teach: Room A, walking, 1 people (deleted by the user), 108.6 s
+   walking seen: walking in the last 13 s -> ignore the first 0 s and the last 15 s
+   motion seen by the threshold rule: 3 % of the time before the trim, 0 % after; usable: 94 s after ignoring the first 0 s and the last 15 s
+#3 teach: Room A, walking, 1 people (deleted by the user), 94.7 s
+   walking seen: walking until 1 s after the start; walking in the last 10 s -> ignore the first 6 s and the last 12 s
+   motion seen by the threshold rule: 76 % of the time before the trim, 73 % after; usable: 77 s after ignoring the first 6 s and the last 12 s
+#4 baseline (house empty) (deleted by the user), 355.0 s
+   no walking seen at the edges; usable: 355 s after ignoring the first 0 s and the last 0 s
+#5 teach: Room A, walking, 1 people (deleted by the user), 187.4 s
+   walking seen: walking in the last 16 s -> ignore the first 0 s and the last 18 s
+   motion seen by the threshold rule: 5 % of the time before the trim, 1 % after; usable: 169 s after ignoring the first 0 s and the last 18 s
+#6 teach: Room A, walking, 1 people (deleted by the user), 150.7 s
+   walking seen: walking until 0 s after the start; walking in the last 9 s -> ignore the first 3 s and the last 11 s
+   motion seen by the threshold rule: 34 % of the time before the trim, 31 % after; usable: 137 s after ignoring the first 3 s and the last 11 s
+#7 teach: Room B, walking, 1 people (deleted by the user), 139.1 s
+   walking seen: walking in the last 12 s -> ignore the first 0 s and the last 14 s
+   motion seen by the threshold rule: 8 % of the time before the trim, 0 % after; usable: 125 s after ignoring the first 0 s and the last 14 s

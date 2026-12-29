@@ -1,0 +1,32 @@
+========================================================================================================================
+B5 SECOND STAGE: a small network on the time-frequency picture of the slow series (size removed); balanced accuracy [95 % interval, resampling recordings]
+========================================================================================================================
+  Our house: empty 43, lying 30, sitting 30, standing 66, walking 159
+  3DO: empty 145, lying 198, sitting 177, walking 136
+  Intel: empty 3, sitting 9
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: sitting vs empty (chance 0.50)
+------------------------------------------------------------------------------------------------------------------------
+  (a) the public buildings only -> our house                    : 0.59 [0.44, 0.70]  (n 73; empty->empty 39, empty->sitting 4, sitting->empty 22, sitting->sitting 8)
+  (b) leave Our house out                                       : 0.59 [0.44, 0.70]  (n 73; empty->empty 39, empty->sitting 4, sitting->empty 22, sitting->sitting 8)
+  (b) leave 3DO out                                             : 0.97 [0.96, 0.98]  (n 322; empty->empty 137, empty->sitting 8, sitting->sitting 177)
+  (b) leave Intel out                                           : 0.44 [0.10, 0.68]  (n 12; empty->empty 1, empty->sitting 2, sitting->empty 4, sitting->sitting 5)
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: lying vs empty (chance 0.50)
+------------------------------------------------------------------------------------------------------------------------
+  (a) the public buildings only -> our house                    : 0.48 [0.36, 0.54]  (n 73; empty->empty 40, empty->lying 3, lying->empty 29, lying->lying 1)
+  (b) leave Our house out                                       : 0.48 [0.36, 0.54]  (n 73; empty->empty 40, empty->lying 3, lying->empty 29, lying->lying 1)
+  (b) leave 3DO out                                             : 0.03 [0.02, 0.05]  (n 343; empty->empty 9, empty->lying 136, lying->empty 198)
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: sitting vs standing (chance 0.50)
+------------------------------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------------------------------------
+TASK: empty / walking / sitting / lying (chance 0.25)
+------------------------------------------------------------------------------------------------------------------------
+  (a) the public buildings only -> our house                    : 0.36 [0.29, 0.40]  (n 262; empty->empty 40, empty->lying 1, empty->walking 2, lying->empty 29, lying->walking 1, sitting->empty 24, sitting->lying 1, sitting->sitting 1, sitting->walking 4, walking->empty 1, walking->lying 43, walking->sitting 41, walking->walking 74)
+  (b) leave Our house out                                       : 0.36 [0.29, 0.40]  (n 262; empty->empty 40, empty->lying 1, empty->walking 2, lying->empty 29, lying->walking 1, sitting->empty 24, sitting->lying 1, sitting->sitting 1, sitting->walking 4, walking->empty 1, walking->lying 43, walking->sitting 41, walking->walking 74)
+  (b) leave 3DO out                                             : 0.24 [0.23, 0.25]  (n 656; empty->lying 137, empty->sitting 2, empty->walking 6, lying->sitting 10, lying->walking 188, sitting->sitting 2, sitting->walking 175, walking->sitting 7, walking->walking 129)

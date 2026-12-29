@@ -1,0 +1,13 @@
+# `esptool.py -p /dev/cu.usbserial-1240 -b <rate> flash_id` on the pink board:
+# which serial speeds macOS's built-in CH340 driver handles. 1M, 1.5M and 2M are exact
+# divisions of the CH340's 12 MHz clock (D-009).
+
+460800: OK
+500000: OK
+576000: FAIL (A fatal error occurred: Unable to verify flash chip connection (Serial data stream stopped)
+750000: OK
+921600: FAIL (A fatal error occurred: Unable to verify flash chip connection (Invalid head of packet (0x)
+1000000: OK
+1152000: FAIL (A fatal error occurred: Unable to verify flash chip connection (No serial data received.).)
+1500000: OK
+2000000: OK

@@ -1,0 +1,1489 @@
+{
+ "description": "Answers of the Room A blind scorer, one board (one per serial); written before the truth is joined.",
+ "scorer": "phase1/analysis/2026-12-27_roomA_scorer.py",
+ "scorer_sha256": "48e778569191962f06bed17577da535519d47db83935a93a57502f10a11c7a2b",
+ "frozen_scorer_sha256": "0bdc58324f691092daa31b4ac1b983fd1157e7d090eca691b48b211faa19d649",
+ "export_trials_sha256": "6bfc6157b5c7e617b9ddc5acafd55be1387814176bbb404cba3fb38fb9c39411",
+ "export_given_sha256": "485d8694965bbd75946e312e54b0891aea37b1689292f81afb8e0d606268245b",
+ "constants": {
+  "board": 3,
+  "window": [
+   30.0,
+   100.0
+  ],
+  "walk_cut": 0.05,
+  "line_db": -12.156443373463565,
+  "line_windows": 129,
+  "stand_cut": 0.5157347296455119,
+  "house_cut": 0.21783322489490642,
+  "setup_walks": {
+   "Room A": {
+    "n": 119,
+    "hi": 0.6005181133819192,
+    "lo": 0.24765270339953882
+   }
+  },
+  "short_lines": {
+   "30": -9.494486673741068,
+   "60": -11.93744375222921
+  }
+ },
+ "answers": [
+  {
+   "serial": 1,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.017824
+    },
+    "proj_r": {
+     "3": 0.866133
+    },
+    "proj_db": {
+     "3": 8.109
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 2,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.03169
+    },
+    "proj_r": {
+     "3": 0.727426
+    },
+    "proj_db": {
+     "3": 4.263
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 3,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.042636
+    },
+    "proj_r": {
+     "3": 0.563212
+    },
+    "proj_db": {
+     "3": 1.104
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "sitting",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 4,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.150028
+    },
+    "proj_r": {
+     "3": 0.917201
+    },
+    "proj_db": {
+     "3": 10.444
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 5,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.590535
+    },
+    "proj_r": {
+     "3": 0.564073
+    },
+    "proj_db": {
+     "3": 1.119
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 6,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.522576
+    },
+    "proj_r": {
+     "3": 0.532562
+    },
+    "proj_db": {
+     "3": 0.566
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 7,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.501889
+    },
+    "proj_r": {
+     "3": 0.459894
+    },
+    "proj_db": {
+     "3": -0.698
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 8,
+   "answer": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.046305
+    },
+    "proj_r": {
+     "3": -0.053813
+    },
+    "proj_db": {
+     "3": -40.0
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "empty",
+    "30-60 s": "empty",
+    "60-90 s": "empty",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 9,
+   "answer": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.051648
+    },
+    "proj_r": {
+     "3": -0.047377
+    },
+    "proj_db": {
+     "3": -40.0
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "empty",
+    "30-60 s": "empty",
+    "60-90 s": "empty",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 10,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.571046
+    },
+    "proj_r": {
+     "3": 0.464323
+    },
+    "proj_db": {
+     "3": -0.621
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 11,
+   "answer": {
+    "presence": "present",
+    "activity": "sitting",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.042484
+    },
+    "proj_r": {
+     "3": 0.140082
+    },
+    "proj_db": {
+     "3": -7.881
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "sitting",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "sitting",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "empty",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 12,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.531906
+    },
+    "proj_r": {
+     "3": 0.568268
+    },
+    "proj_db": {
+     "3": 1.193
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 13,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.075939
+    },
+    "proj_r": {
+     "3": 0.503186
+    },
+    "proj_db": {
+     "3": 0.055
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 14,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.024925
+    },
+    "proj_r": {
+     "3": 0.893213
+    },
+    "proj_db": {
+     "3": 9.224
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 15,
+   "answer": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.041325
+    },
+    "proj_r": {
+     "3": -0.075024
+    },
+    "proj_db": {
+     "3": -40.0
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "empty",
+    "30-60 s": "empty",
+    "60-90 s": "empty",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 16,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.09023
+    },
+    "proj_r": {
+     "3": 0.414119
+    },
+    "proj_db": {
+     "3": -1.507
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 17,
+   "answer": {
+    "presence": "present",
+    "activity": "sitting",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.042677
+    },
+    "proj_r": {
+     "3": 0.0807
+    },
+    "proj_db": {
+     "3": -10.566
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "empty",
+    "60-90 s": "empty",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 18,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.597828
+    },
+    "proj_r": {
+     "3": 0.469653
+    },
+    "proj_db": {
+     "3": -0.528
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 19,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.076954
+    },
+    "proj_r": {
+     "3": 0.426159
+    },
+    "proj_db": {
+     "3": -1.292
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 20,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.038093
+    },
+    "proj_r": {
+     "3": 0.588554
+    },
+    "proj_db": {
+     "3": 1.555
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 21,
+   "answer": {
+    "presence": "present",
+    "activity": "sitting",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.050737
+    },
+    "proj_r": {
+     "3": 0.22208
+    },
+    "proj_db": {
+     "3": -5.444
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "sitting",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "empty",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 22,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "far",
+    "class3": "far",
+    "far_near_secondary": "far",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.093723
+    },
+    "proj_r": {
+     "3": 0.405028
+    },
+    "proj_db": {
+     "3": -1.67
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "far",
+     "class3": "far",
+     "far_near_secondary": "far",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 23,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.047898
+    },
+    "proj_r": {
+     "3": 0.717587
+    },
+    "proj_db": {
+     "3": 4.05
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 24,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.54677
+    },
+    "proj_r": {
+     "3": 0.522131
+    },
+    "proj_db": {
+     "3": 0.385
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 25,
+   "answer": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.05187
+    },
+    "proj_r": {
+     "3": -0.028753
+    },
+    "proj_db": {
+     "3": -40.0
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "empty",
+     "activity": null,
+     "room": null,
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "empty",
+    "30-60 s": "empty",
+    "60-90 s": "empty",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 26,
+   "answer": {
+    "presence": "present",
+    "activity": "standing",
+    "room": "Room A",
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.039729
+    },
+    "proj_r": {
+     "3": 0.642463
+    },
+    "proj_db": {
+     "3": 2.545
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "standing",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "empty",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  },
+  {
+   "serial": 27,
+   "answer": {
+    "presence": "empty",
+    "activity": null,
+    "room": null,
+    "far_near": null,
+    "class3": null,
+    "far_near_secondary": null,
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": -0.04334
+    },
+    "proj_r": {
+     "3": 0.036566
+    },
+    "proj_db": {
+     "3": -14.207
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "sitting",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "sitting",
+     "room": "Room A",
+     "far_near": null,
+     "class3": null,
+     "far_near_secondary": null,
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "empty",
+    "60-90 s": "empty",
+    "90-120 s": "empty"
+   }
+  },
+  {
+   "serial": 28,
+   "answer": {
+    "presence": "present",
+    "activity": "walking",
+    "room": "Room A",
+    "far_near": "near",
+    "class3": "close",
+    "far_near_secondary": "near",
+    "fallback": null,
+    "problem": null
+   },
+   "values": {
+    "fast": {
+     "3": 0.506776
+    },
+    "proj_r": {
+     "3": 0.463304
+    },
+    "proj_db": {
+     "3": -0.639
+    }
+   },
+   "short": {
+    "0-30 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    },
+    "0-60 s": {
+     "presence": "present",
+     "activity": "walking",
+     "room": "Room A",
+     "far_near": "near",
+     "class3": "close",
+     "far_near_secondary": "near",
+     "fallback": null,
+     "problem": null
+    }
+   },
+   "quarters": {
+    "0-30 s": "present",
+    "30-60 s": "present",
+    "60-90 s": "present",
+    "90-120 s": "present"
+   }
+  }
+ ]
+}

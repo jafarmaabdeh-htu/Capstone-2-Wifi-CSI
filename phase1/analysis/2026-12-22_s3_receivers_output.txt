@@ -1,0 +1,63 @@
+S3, the receivers (exploratory; plan 9585ec5). Nobody recordings from 60 s; ours with the same code.
+
+(a) field level ratio per packet and (b) the white floor
+  ours 2026-12-20 #1 orange           23899 packets: ratio median 0.53, packets 3 dB or more off   0.4 % (5-95 %: -0.2 to +0.2 dB); floor per field -25.8 dB, both together -24.2 dB (+1.6)
+  ours 2026-12-20 #1 white            23851 packets: ratio median 0.53, packets 3 dB or more off   0.2 % (5-95 %: -0.2 to +0.2 dB); floor per field -32.0 dB, both together -30.2 dB (+1.8)
+  ours 2026-12-20 #1 yellow           23585 packets: ratio median 0.53, packets 3 dB or more off   0.1 % (5-95 %: -0.2 to +0.2 dB); floor per field -26.7 dB, both together -25.4 dB (+1.2)
+  ours 2026-12-21 #33 orange          23735 packets: ratio median 0.53, packets 3 dB or more off   0.6 % (5-95 %: -0.2 to +0.2 dB); floor per field -28.7 dB, both together -26.4 dB (+2.3)
+  ours 2026-12-21 #33 white           23770 packets: ratio median 0.53, packets 3 dB or more off   0.6 % (5-95 %: -0.2 to +0.2 dB); floor per field -26.2 dB, both together -24.3 dB (+1.9)
+  ours 2026-12-21 #33 yellow          23608 packets: ratio median 0.53, packets 3 dB or more off  26.1 % (5-95 %: -0.2 to +6.0 dB); floor per field -27.3 dB, both together -15.7 dB (+11.7)
+  3DO d1/b1                           53034 packets: ratio median 0.26, packets 3 dB or more off   0.0 % (5-95 %: -0.5 to +0.5 dB); floor per field -30.4 dB, both together -28.1 dB (+2.3)
+  3DO d1/b2                           54309 packets: ratio median 0.26, packets 3 dB or more off   0.0 % (5-95 %: -0.5 to +0.5 dB); floor per field -30.6 dB, both together -28.3 dB (+2.3)
+  3DO d1/b3                           53265 packets: ratio median 0.26, packets 3 dB or more off   0.0 % (5-95 %: -0.5 to +0.5 dB); floor per field -30.2 dB, both together -27.9 dB (+2.3)
+  3DO d2/b1                           54200 packets: ratio median 0.26, packets 3 dB or more off   0.0 % (5-95 %: -0.6 to +0.5 dB); floor per field -30.1 dB, both together -27.8 dB (+2.3)
+  3DO d2/b2                           53739 packets: ratio median 0.26, packets 3 dB or more off   0.2 % (5-95 %: -0.6 to +0.4 dB); floor per field -30.4 dB, both together -27.7 dB (+2.7)
+  3DO d2/b3                           53200 packets: ratio median 0.26, packets 3 dB or more off   0.0 % (5-95 %: -0.6 to +0.4 dB); floor per field -30.3 dB, both together -28.0 dB (+2.3)
+  3DO d3/b1                           53550 packets: ratio median 0.26, packets 3 dB or more off   3.1 % (5-95 %: -0.5 to +0.6 dB); floor per field -30.0 dB, both together -24.3 dB (+5.7)
+  3DO d3/b2                           53793 packets: ratio median 0.26, packets 3 dB or more off   1.2 % (5-95 %: -0.5 to +0.5 dB); floor per field -30.2 dB, both together -26.2 dB (+3.9)
+  3DO d3/b3                           53503 packets: ratio median 0.26, packets 3 dB or more off   1.0 % (5-95 %: -0.6 to +0.6 dB); floor per field -30.2 dB, both together -26.5 dB (+3.7)
+  Wallhack LOS/BQ b1                  54045 packets: ratio median 0.50, packets 3 dB or more off  28.4 % (5-95 %: -6.3 to +1.0 dB); floor per field -26.5 dB, both together -16.1 dB (+10.3)
+  Wallhack LOS/PIFA b1                54112 packets: ratio median 0.50, packets 3 dB or more off  17.0 % (5-95 %: -6.2 to +0.7 dB); floor per field -28.6 dB, both together -19.1 dB (+9.5)
+  Wallhack NLOS/BQ b1                 53893 packets: ratio median 0.26, packets 3 dB or more off   7.9 % (5-95 %: -0.6 to +6.1 dB); floor per field -27.0 dB, both together -20.6 dB (+6.4)
+  Wallhack NLOS/PIFA b1               51950 packets: ratio median 0.50, packets 3 dB or more off  12.6 % (5-95 %: -6.2 to +0.9 dB); floor per field -19.5 dB, both together -17.7 dB (+1.8)
+
+(c) the fixed pattern, per field
+  legacy:
+    ours (pink)    (6 recordings): first component's share median 41 % [19-54]; one pattern across its recordings? |corr| median 0.99 [0.01-1.00]; with ours (S18b) |corr| median 1.00 [0.00-1.00]; our pattern removes 38 % [18-54] of the packet-to-packet difference power
+      per recording, |corr| with ours: 2026-12-20 #1 orange 1.00, 2026-12-20 #1 white 0.99, 2026-12-20 #1 yellow 1.00, 2026-12-21 #33 orange 1.00, 2026-12-21 #33 white 1.00, 2026-12-21 #33 yellow 0.00
+    3DO            (9 recordings): first component's share median 9 % [8-15]; one pattern across its recordings? |corr| median 0.85 [0.04-1.00]; with ours (S18b) |corr| median 0.05 [0.00-0.13]; our pattern removes 7 % [6-8] of the packet-to-packet difference power
+      per recording, |corr| with ours: d1/b1 0.05, d1/b2 0.08, d1/b3 0.00, d2/b1 0.07, d2/b2 0.13, d2/b3 0.07, d3/b1 0.00, d3/b2 0.00, d3/b3 0.05
+    Wallhack BQ    (2 recordings): first component's share median 51 % [42-60]; one pattern across its recordings? |corr| median 0.82 [0.82-0.82]; with ours (S18b) |corr| median 0.06 [0.01-0.12]; our pattern removes 1 % [1-1] of the packet-to-packet difference power
+      per recording, |corr| with ours: LOS/BQ b1 0.12, NLOS/BQ b1 0.01
+    Wallhack PIFA  (2 recordings): first component's share median 38 % [31-46]; one pattern across its recordings? |corr| median 0.94 [0.94-0.94]; with ours (S18b) |corr| median 0.01 [0.00-0.01]; our pattern removes 2 % [1-4] of the packet-to-packet difference power
+      per recording, |corr| with ours: LOS/PIFA b1 0.01, NLOS/PIFA b1 0.00
+    (a random direction would remove about 2 %: one of 51 subcarriers' worth)
+    between 3DO and Wallhack BQ (the component their recordings share, sign-aligned to the medoid): |corr| 0.74
+    between 3DO and Wallhack PIFA (the component their recordings share, sign-aligned to the medoid): |corr| 0.40
+    between Wallhack BQ and Wallhack PIFA (the component their recordings share, sign-aligned to the medoid): |corr| 0.62
+    largest weights, ours (pink)   : -23- -21- -12- -10- -9+ +3- +4+ +10+ +14- +15+ +17+ +23+
+    largest weights, 3DO           : -4- -3- -2- -1- +2- +4- +21+ +22+ +23+ +24+ +25+ +26+
+    largest weights, Wallhack BQ   : -26- -20- -17- -16- -15- +20+ +21+ +22+ +23+ +24+ +25+ +26+
+    largest weights, Wallhack PIFA : +15+ +16+ +17+ +18+ +19+ +20+ +21+ +22+ +23+ +24+ +25+ +26+
+  HT:
+    ours (pink)    (6 recordings): first component's share median 46 % [27-66]; one pattern across its recordings? |corr| median 1.00 [0.98-1.00]; with ours (S18b) |corr| median 1.00 [0.99-1.00]; our pattern removes 46 % [28-66] of the packet-to-packet difference power
+      per recording, |corr| with ours: 2026-12-20 #1 orange 1.00, 2026-12-20 #1 white 1.00, 2026-12-20 #1 yellow 1.00, 2026-12-21 #33 orange 1.00, 2026-12-21 #33 white 1.00, 2026-12-21 #33 yellow 0.99
+    3DO            (9 recordings): first component's share median 10 % [9-11]; one pattern across its recordings? |corr| median 1.00 [0.00-1.00]; with ours (S18b) |corr| median 0.96 [0.00-0.96]; our pattern removes 9 % [8-9] of the packet-to-packet difference power
+      per recording, |corr| with ours: d1/b1 0.96, d1/b2 0.96, d1/b3 0.00, d2/b1 0.96, d2/b2 0.96, d2/b3 0.96, d3/b1 0.96, d3/b2 0.96, d3/b3 0.96
+    Wallhack BQ    (2 recordings): first component's share median 29 % [24-34]; one pattern across its recordings? |corr| median 0.74 [0.74-0.74]; with ours (S18b) |corr| median 0.07 [0.04-0.10]; our pattern removes 2 % [2-2] of the packet-to-packet difference power
+      per recording, |corr| with ours: LOS/BQ b1 0.10, NLOS/BQ b1 0.04
+    Wallhack PIFA  (2 recordings): first component's share median 20 % [16-23]; one pattern across its recordings? |corr| median 0.93 [0.93-0.93]; with ours (S18b) |corr| median 0.00 [0.00-0.00]; our pattern removes 3 % [1-5] of the packet-to-packet difference power
+      per recording, |corr| with ours: LOS/PIFA b1 0.00, NLOS/PIFA b1 0.00
+    (a random direction would remove about 2 %: one of 56 subcarriers' worth)
+    between 3DO and Wallhack BQ (the component their recordings share, sign-aligned to the medoid): |corr| 0.05
+    between 3DO and Wallhack PIFA (the component their recordings share, sign-aligned to the medoid): |corr| 0.02
+    between Wallhack BQ and Wallhack PIFA (the component their recordings share, sign-aligned to the medoid): |corr| 0.46
+    largest weights, ours (pink)   : -12- -10- -9+ +3- +4+ +10+ +14- +15+ +16- +17+ +23+ +27+
+    largest weights, 3DO           : -25+ -24- -17- -12+ -11- -4- +10- +14+ +15- +23- +26+ +27-
+    largest weights, Wallhack BQ   : -24- -23- -20- -18- +21+ +22+ +23+ +24+ +25+ +26+ +27+ +28+
+    largest weights, Wallhack PIFA : -28- -27- -26- +12+ +13+ +14+ +15+ +16+ +17+ +18+ +19+ +20+
+
+  PLAN: the same pattern as pink's if the median |corr| with ours is 0.8 or more in both fields; a pattern of their own if their recordings agree (0.8 or more) but not with ours (below 0.5); none if the first component carries under 15 % or their recordings disagree (below 0.5)
+  3DO: legacy: share 9 %, agree 0.85, with ours 0.05 -> their own (agree 0.8 or more, under 0.5 with ours) AND none (share under 15 % or agree under 0.5); HT: share 10 %, agree 1.00, with ours 0.96 -> pink's (0.8 or more with ours) AND none (share under 15 % or agree under 0.5). THE SAME PATTERN AS PINK'S (both fields): NO
+  Wallhack BQ: legacy: share 51 %, agree 0.82, with ours 0.06 -> their own (agree 0.8 or more, under 0.5 with ours); HT: share 29 %, agree 0.74, with ours 0.07 -> in between. THE SAME PATTERN AS PINK'S (both fields): NO
+  Wallhack PIFA: legacy: share 38 %, agree 0.94, with ours 0.01 -> their own (agree 0.8 or more, under 0.5 with ours); HT: share 20 %, agree 0.93, with ours 0.00 -> their own (agree 0.8 or more, under 0.5 with ours). THE SAME PATTERN AS PINK'S (both fields): NO

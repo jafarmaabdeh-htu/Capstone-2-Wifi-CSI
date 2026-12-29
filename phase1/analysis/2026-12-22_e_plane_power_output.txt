@@ -1,0 +1,23 @@
+Slow plane share (frozen) on our one-walker recordings, 50 s windows from 10 s; per room and link:
+  room    link    recordings  windows  median  [lowest, highest]   within-recording SD  between-recording SD
+  Room A  orange           9       18  0.972  [0.782, 0.994]   0.038               0.034
+  Room A  white            9       18  0.986  [0.485, 0.994]   0.099               0.053
+  Room A  yellow           9       18  0.993  [0.981, 0.997]   0.002               0.005
+  Room B  orange           7       13  0.980  [0.933, 0.995]   0.018               0.010
+  Room B  white            7       13  0.987  [0.886, 0.996]   0.022               0.018
+  Room B  yellow           7       13  0.957  [0.895, 0.984]   0.006               0.035
+  Room C  orange           7       13  0.991  [0.723, 0.997]   0.045               0.061
+  Room C  white            7       13  0.530  [0.092, 0.894]   0.176               0.158
+  Room C  yellow           7       13  0.329  [-0.017, 0.771]   0.219               0.179
+
+Power of 'E2 below E1' (AUC of -plane over 6 x 6 windows at least 0.70), drop in plane-share units, one recording per condition:
+  Room A orange : pass chance with no drop 0.30; drop for a 50 % chance 0.03, for 80 % 0.08; chance at a drop of 0.05 / 0.10 / 0.15: 0.66 / 0.91 / 0.99
+  Room A white  : pass chance with no drop 0.23; drop for a 50 % chance 0.08, for 80 % 0.16; chance at a drop of 0.05 / 0.10 / 0.15: 0.41 / 0.62 / 0.79
+  Room A yellow : pass chance with no drop 0.41; drop for a 50 % chance 0.01, for 80 % 0.01; chance at a drop of 0.05 / 0.10 / 0.15: 1.00 / 1.00 / 1.00
+  Room B orange : pass chance with no drop 0.23; drop for a 50 % chance 0.02, for 80 % 0.03; chance at a drop of 0.05 / 0.10 / 0.15: 0.98 / 1.00 / 1.00
+  Room B white  : pass chance with no drop 0.29; drop for a 50 % chance 0.02, for 80 % 0.05; chance at a drop of 0.05 / 0.10 / 0.15: 0.87 / 1.00 / 1.00
+  Room B yellow : pass chance with no drop 0.46; drop for a 50 % chance 0.01, for 80 % 0.05; chance at a drop of 0.05 / 0.10 / 0.15: 0.82 / 0.97 / 1.00
+  Room C orange : pass chance with no drop 0.36; drop for a 50 % chance 0.04, for 80 % 0.12; chance at a drop of 0.05 / 0.10 / 0.15: 0.57 / 0.77 / 0.90
+  Room C white  : pass chance with no drop 0.30; drop for a 50 % chance 0.13, for 80 % 0.34; chance at a drop of 0.05 / 0.10 / 0.15: 0.38 / 0.45 / 0.54
+  Room C yellow : pass chance with no drop 0.29; drop for a 50 % chance 0.17, for 80 % nan; chance at a drop of 0.05 / 0.10 / 0.15: 0.35 / 0.42 / 0.48
+  (the pass mark AUC 0.70 equals the registered E_AUC; S33's WiCount drop from one mover to two: 0.09 at packet rate, 0.15 slow, 10 s medians)

@@ -1,0 +1,55 @@
+00:35:31  session page: doors closed; log session_2026-12-20_003531.log; recording 2026-12-20_003531_session.csi.txt
+00:35:31  code version: commit 9cd7213080a3f477082b38b4b53d4e38b6cb1d35 with uncommitted changes
+00:35:31  open http://localhost:8792
+00:35:31  RX rebooted to log its boot banner; data starts in ~4 s
+00:35:31  serial: reading /dev/cu.usbserial-1240 at 1500000 baud
+00:35:31  RX boot banner: INFO,fw=csi_rx,ver=0.4.0,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=100,channel=6,bw=HT20,lltf=1,htltf=1,ltf_merge=0,chan_filter=0,payload=CSI2,serial_format=4,country=01,country_channels=1-11
+00:38:00  page: /start -> #1 baseline (house empty): starts in 30 s
+00:38:30  SEGMENT: #1 baseline (house empty) started
+00:43:42  SEGMENT: #1 baseline (house empty) stopped after 312.1 s. baseline in use: TX1 threshold 0.0957; TX2 threshold 0.0791; TX3 threshold 0.0797
+00:43:42  page: /stop -> baseline in use: TX1 threshold 0.0957; TX2 threshold 0.0791; TX3 threshold 0.0797
+00:49:06  page: /start -> #2 teach: Room A, walking, 1 people: starts in 20 s
+00:49:27  SEGMENT: #2 teach: Room A, walking, 1 people started
+00:51:15  SEGMENT: #2 teach: Room A, walking, 1 people stopped after 108.6 s. 217 windows, motion seen 3 % of the time. Check: motion seen only 3 % of the time: this place may be hard to see
+00:51:15  page: /stop -> 217 windows, motion seen 3 % of the time. Check: motion seen only 3 % of the time: this place may be hard to see
+00:52:10  page: /start -> #3 teach: Room A, walking, 1 people: starts in 10 s
+00:52:20  SEGMENT: #3 teach: Room A, walking, 1 people started
+00:53:55  SEGMENT: #3 teach: Room A, walking, 1 people stopped after 94.7 s. 190 windows, motion seen 78 % of the time
+00:53:55  page: /stop -> 190 windows, motion seen 78 % of the time
+00:54:17  SEGMENT: #2 teach: Room A, walking, 1 people deleted (kept in the raw file, ignored for training)
+00:54:17  page: /delete -> deleted
+00:55:31  SEGMENT: #1 baseline (house empty) deleted (kept in the raw file, ignored for training)
+00:55:31  page: /delete -> deleted
+00:55:33  SEGMENT: #3 teach: Room A, walking, 1 people deleted (kept in the raw file, ignored for training)
+00:55:33  page: /delete -> deleted
+00:55:47  page: /start -> #4 baseline (house empty): starts in 30 s
+00:56:17  SEGMENT: #4 baseline (house empty) started
+01:02:12  SEGMENT: #4 baseline (house empty) stopped after 355.0 s. baseline in use: TX1 threshold 0.0909; TX2 threshold 0.0753; TX3 threshold 0.084
+01:02:12  page: /stop -> baseline in use: TX1 threshold 0.0909; TX2 threshold 0.0753; TX3 threshold 0.084
+01:02:47  page: /start -> #5 teach: Room A, walking, 1 people: starts in 20 s
+01:03:07  SEGMENT: #5 teach: Room A, walking, 1 people started
+01:06:14  SEGMENT: #5 teach: Room A, walking, 1 people stopped after 187.4 s. 375 windows, motion seen 5 % of the time. Check: motion seen only 5 % of the time: this place may be hard to see
+01:06:14  page: /stop -> 375 windows, motion seen 5 % of the time. Check: motion seen only 5 % of the time: this place may be hard to see
+01:06:54  page: /start -> #6 teach: Room A, walking, 1 people: starts in 10 s
+01:07:04  SEGMENT: #6 teach: Room A, walking, 1 people started
+01:09:35  SEGMENT: #6 teach: Room A, walking, 1 people stopped after 150.7 s. 302 windows, motion seen 34 % of the time
+01:09:35  page: /stop -> 302 windows, motion seen 34 % of the time
+01:10:16  NOTE: Test 3 Detected More Motion even tho same environment
+01:10:16  page: /note -> noted
+01:10:29  page: /start -> #7 teach: Room B, walking, 1 people: starts in 20 s
+01:10:49  SEGMENT: #7 teach: Room B, walking, 1 people started
+01:13:08  SEGMENT: #7 teach: Room B, walking, 1 people stopped after 139.1 s. 278 windows, motion seen 8 % of the time. Check: motion seen only 8 % of the time: this place may be hard to see
+01:13:08  page: /stop -> 278 windows, motion seen 8 % of the time. Check: motion seen only 8 % of the time: this place may be hard to see
+01:18:20  SEGMENT: #5 teach: Room A, walking, 1 people deleted (kept in the raw file, ignored for training)
+01:18:20  page: /delete -> deleted
+01:18:23  SEGMENT: #6 teach: Room A, walking, 1 people deleted (kept in the raw file, ignored for training)
+01:18:23  page: /delete -> deleted
+01:18:28  SEGMENT: #7 teach: Room B, walking, 1 people deleted (kept in the raw file, ignored for training)
+01:18:28  page: /delete -> deleted
+01:32:48  page: /train -> not enough labelled data yet: teach at least two places (or activities), 10+ s each
+01:33:01  MODEL: model cleared: rooms named by nearest door again
+01:33:01  page: /clear_model -> cleared
+01:33:07  SEGMENT: #4 baseline (house empty) deleted (kept in the raw file, ignored for training)
+01:33:07  page: /delete -> deleted
+01:37:49  stopped
+01:37:49  saved: 2026-12-20_003531_session.csi.txt (1122210 lines) and 2026-12-20_003531_session.json in /Users/camel/Documents/University/CSIWifi/phase1/data

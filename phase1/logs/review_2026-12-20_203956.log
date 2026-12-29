@@ -1,0 +1,28 @@
+20:39:56  code version: commit feaa281d8bb4fb4d8bd21eb392fff56d4121655c with uncommitted changes
+20:39:56  review of 2026-12-20_020702_session.json (2026-12-20_020702_session.csi.txt); edits go to 2026-12-20_020702_session.edits.json, a model to 2026-12-20_020702_session.model.json; the recording is not changed
+20:39:56  open http://localhost:18793
+20:40:01  SEGMENT: #1 baseline (house empty) finished after 300.1 s. baseline in use: TX1 threshold 0.0995; TX2 threshold 0.0878; TX3 threshold 0.0861
+20:40:07  SEGMENT: #2 baseline (house empty) finished after 300.2 s. baseline in use: TX1 threshold 0.1073; TX2 threshold 0.0968; TX3 threshold 0.0843
+20:40:10  SEGMENT: #3 teach: Room A, walking, 1 people finished after 180.1 s. 361 windows, motion seen 100 % of the time
+20:40:13  SEGMENT: #4 teach: Room B, walking, 1 people finished after 180.2 s. 353 windows, motion seen 100 % of the time
+20:40:16  SEGMENT: #5 teach: Room C, walking, 1 people finished after 180.0 s. 345 windows, motion seen 52 % of the time
+20:40:19  SEGMENT: #6 teach: Hallway, walking, 1 people finished after 180.1 s. 357 windows, motion seen 100 % of the time
+20:40:22  SEGMENT: #7 teach: Hallway, walking, 1 people finished after 180.0 s. 345 windows, motion seen 100 % of the time
+20:40:25  SEGMENT: #8 teach: Room C, walking, 1 people finished after 180.1 s. 361 windows, motion seen 19 % of the time. Check: TX1 lost 6 % of packets; motion seen only 19 % of the time: this place may be hard to see
+20:40:27  SEGMENT: #9 teach: Room A, walking, 1 people finished after 180.2 s. 361 windows, motion seen 100 % of the time. Check: TX1 lost 10 % of packets
+20:40:30  SEGMENT: #10 teach: Room B, walking, 1 people finished after 180.2 s. 359 windows, motion seen 100 % of the time. Check: TX1 lost 10 % of packets; TX2 lost 6 % of packets. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 2 s and the last 0 s (Segments table: use)
+20:40:30  REVIEW: #1 baseline (house empty) [deleted], 300.1 s: no walking seen at the edges; usable: 300 s after ignoring the first 0 s and the last 0 s
+20:40:30  REVIEW: #2 baseline (house empty), 300.2 s: no walking seen at the edges; usable: 300 s after ignoring the first 0 s and the last 0 s
+20:40:30  REVIEW: #3 teach: Room A, walking, 1 people, 180.1 s: no walking seen at the edges; usable: 180 s after ignoring the first 0 s and the last 0 s
+20:40:30  REVIEW: #4 teach: Room B, walking, 1 people, 180.2 s: walking seen (walking until 0 s after the start): suggested trim 4 s / 0 s; usable: 176 s after ignoring the first 4 s and the last 0 s
+20:40:30  REVIEW: #5 teach: Room C, walking, 1 people, 180.0 s: walking seen (walking until 2 s after the start): suggested trim 8 s / 0 s; usable: 172 s after ignoring the first 8 s and the last 0 s
+20:40:30  REVIEW: #6 teach: Hallway, walking, 1 people, 180.1 s: walking seen (walking until 0 s after the start): suggested trim 2 s / 0 s; usable: 178 s after ignoring the first 2 s and the last 0 s
+20:40:30  REVIEW: #7 teach: Hallway, walking, 1 people, 180.0 s: walking seen (walking until 2 s after the start): suggested trim 8 s / 0 s; usable: 172 s after ignoring the first 8 s and the last 0 s
+20:40:30  REVIEW: #8 teach: Room C, walking, 1 people, 180.1 s: no walking seen at the edges; usable: 180 s after ignoring the first 0 s and the last 0 s
+20:40:30  REVIEW: #9 teach: Room A, walking, 1 people, 180.2 s: no walking seen at the edges; usable: 180 s after ignoring the first 0 s and the last 0 s
+20:40:30  REVIEW: #10 teach: Room B, walking, 1 people, 180.2 s: walking seen (walking until 0 s after the start): suggested trim 2 s / 0 s; usable: 178 s after ignoring the first 2 s and the last 0 s
+20:40:30  REVIEW: While recording, the page would have warned: Signal changed a lot on TX2 (white, -51 dBm, baseline -67): did a board move?
+20:40:32  MODEL: trained. place: 88 % on held-out data (leave one segment out) (saved to 2026-12-20_020702_session.model.json)
+20:40:32  page: /train -> trained: place: 88 % on held-out data (leave one segment out)
+20:40:32  MODEL: copied to model.json: restart the live page, record a baseline, and it names rooms
+20:40:32  page: /use_model_live -> copied: restart the live page (Ctrl+C, tools/session.sh), record a baseline, then it names rooms

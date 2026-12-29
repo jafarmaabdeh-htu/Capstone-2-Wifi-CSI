@@ -1,0 +1,41 @@
+S2b (post hoc): the fast shuffle test's null against the spread of empty windows; 50 s windows from 60 s
+
+  3DO d1/b1                    10 windows: fast median -0.0164, spread across windows (SD) 0.0111 against the shuffles' 0.0017 (ratio  6.4); z -12.5 to  +6.2, above 5 in 2; lag 1/2/3/5 medians -0.0164/-0.0107/-0.0074/-0.0073
+                                  slow: median -0.0311, spread across windows 0.0266 against the shuffles' 0.0081 (ratio  3.3); shuffles' median -0.0360; z  -1.3 to  +3.7, above 5 in 0
+  3DO d1/b2                    10 windows: fast median -0.0236, spread across windows (SD) 0.0115 against the shuffles' 0.0018 (ratio  6.4); z -14.4 to  +6.7, above 5 in 1; lag 1/2/3/5 medians -0.0236/-0.0102/-0.0096/-0.0074
+                                  slow: median -0.0375, spread across windows 0.0105 against the shuffles' 0.0075 (ratio  1.4); shuffles' median -0.0362; z  -2.6 to  +1.7, above 5 in 0
+  3DO d1/b3                    10 windows: fast median -0.0083, spread across windows (SD) 0.0110 against the shuffles' 0.0017 (ratio  6.6); z  -7.2 to  +9.4, above 5 in 5; lag 1/2/3/5 medians -0.0083/-0.0158/+0.0019/-0.0216
+                                  slow: median -0.0283, spread across windows 0.0091 against the shuffles' 0.0078 (ratio  1.2); shuffles' median -0.0360; z  -0.6 to  +3.1, above 5 in 0
+  3DO d2/b1                    10 windows: fast median -0.0127, spread across windows (SD) 0.0106 against the shuffles' 0.0017 (ratio  6.3); z  -9.3 to  +8.3, above 5 in 3; lag 1/2/3/5 medians -0.0127/-0.0111/-0.0105/-0.0100
+                                  slow: median -0.0329, spread across windows 0.0062 against the shuffles' 0.0075 (ratio  0.8); shuffles' median -0.0359; z  -0.8 to  +1.6, above 5 in 0
+  3DO d2/b2                    10 windows: fast median -0.0279, spread across windows (SD) 0.0066 against the shuffles' 0.0016 (ratio  4.0); z -13.3 to  +0.2, above 5 in 0; lag 1/2/3/5 medians -0.0279/-0.0060/-0.0022/-0.0006
+                                  slow: median -0.0389, spread across windows 0.0061 against the shuffles' 0.0075 (ratio  0.8); shuffles' median -0.0359; z  -1.7 to  +1.1, above 5 in 0
+  3DO d2/b3                    10 windows: fast median -0.0279, spread across windows (SD) 0.0040 against the shuffles' 0.0017 (ratio  2.4); z -14.7 to  -4.1, above 5 in 0; lag 1/2/3/5 medians -0.0279/-0.0008/-0.0097/-0.0024
+                                  slow: median -0.0366, spread across windows 0.0105 against the shuffles' 0.0077 (ratio  1.4); shuffles' median -0.0361; z  -1.2 to  +3.5, above 5 in 0
+  3DO d3/b1                    10 windows: fast median -0.0066, spread across windows (SD) 0.0096 against the shuffles' 0.0017 (ratio  5.8); z  -8.9 to  +9.0, above 5 in 2; lag 1/2/3/5 medians -0.0066/-0.0118/-0.0118/-0.0088
+                                  slow: median -0.0343, spread across windows 0.1278 against the shuffles' 0.0079 (ratio 16.3); shuffles' median -0.0361; z  -1.6 to +10.5, above 5 in 1
+  3DO d3/b2                    10 windows: fast median +0.0056, spread across windows (SD) 0.0166 against the shuffles' 0.0017 (ratio  9.7); z -15.4 to +14.4, above 5 in 6; lag 1/2/3/5 medians +0.0056/-0.0090/-0.0208/-0.0185
+                                  slow: median -0.0295, spread across windows 0.0121 against the shuffles' 0.0077 (ratio  1.6); shuffles' median -0.0359; z  -2.4 to  +2.9, above 5 in 0
+  3DO d3/b3                    10 windows: fast median -0.0295, spread across windows (SD) 0.0127 against the shuffles' 0.0017 (ratio  7.5); z -15.2 to  +4.7, above 5 in 0; lag 1/2/3/5 medians -0.0295/+0.0045/-0.0237/-0.0065
+                                  slow: median -0.0285, spread across windows 0.0077 against the shuffles' 0.0077 (ratio  1.0); shuffles' median -0.0360; z  -0.8 to  +1.8, above 5 in 0
+  Wallhack LOS/BQ              10 windows: fast median -0.0016, spread across windows (SD) 0.0557 against the shuffles' 0.0032 (ratio 17.4); z -24.7 to +25.4, above 5 in 4; lag 1/2/3/5 medians -0.0016/+0.0162/+0.0135/+0.0194
+                                  slow: median +0.6094, spread across windows 0.0680 against the shuffles' 0.0312 (ratio  2.2); shuffles' median -0.0368; z +15.2 to +23.2, above 5 in 10
+  Wallhack LOS/PIFA            10 windows: fast median -0.0057, spread across windows (SD) 0.0092 against the shuffles' 0.0022 (ratio  4.2); z  -2.7 to +10.5, above 5 in 3; lag 1/2/3/5 medians -0.0057/-0.0072/+0.0006/-0.0026
+                                  slow: median +0.4266, spread across windows 0.1408 against the shuffles' 0.0286 (ratio  4.9); shuffles' median -0.0361; z  +9.0 to +18.6, above 5 in 10
+  Wallhack NLOS/BQ             10 windows: fast median -0.0046, spread across windows (SD) 0.0114 against the shuffles' 0.0022 (ratio  5.2); z  -5.5 to  +8.7, above 5 in 3; lag 1/2/3/5 medians -0.0046/+0.0004/+0.0001/-0.0026
+                                  slow: median +0.3698, spread across windows 0.0797 against the shuffles' 0.0286 (ratio  2.8); shuffles' median -0.0368; z +11.0 to +17.0, above 5 in 10
+  Wallhack NLOS/PIFA           10 windows: fast median -0.0091, spread across windows (SD) 0.0150 against the shuffles' 0.0032 (ratio  4.7); z  -4.6 to  +8.8, above 5 in 3; lag 1/2/3/5 medians -0.0091/-0.0076/-0.0018/-0.0043
+                                  slow: median +0.3612, spread across windows 0.1177 against the shuffles' 0.0321 (ratio  3.7); shuffles' median -0.0380; z  +5.0 to +15.6, above 5 in 10
+  ours 2026-12-20 #1 orange     4 windows: fast median -0.0127, spread across windows (SD) 0.0019 against the shuffles' 0.0049 (ratio  0.4); z  -1.4 to  -0.4, above 5 in 0; lag 1/2/3/5 medians -0.0127/-0.0144/+0.0016/-0.0148
+                                  slow: median -0.0366, spread across windows 0.0238 against the shuffles' 0.0210 (ratio  1.1); shuffles' median -0.0355; z  -0.6 to  +2.1, above 5 in 0
+  ours 2026-12-20 #1 white      4 windows: fast median -0.0184, spread across windows (SD) 0.0024 against the shuffles' 0.0026 (ratio  0.9); z  -4.3 to  -1.5, above 5 in 0; lag 1/2/3/5 medians -0.0184/-0.0249/+0.0126/-0.0205
+                                  slow: median -0.0123, spread across windows 0.0203 against the shuffles' 0.0141 (ratio  1.4); shuffles' median -0.0367; z  +0.0 to  +2.7, above 5 in 0
+  ours 2026-12-20 #1 yellow     4 windows: fast median -0.0177, spread across windows (SD) 0.0063 against the shuffles' 0.0049 (ratio  1.3); z  -3.5 to  -0.6, above 5 in 0; lag 1/2/3/5 medians -0.0177/-0.0127/+0.0022/-0.0059
+                                  slow: median -0.0082, spread across windows 0.0172 against the shuffles' 0.0235 (ratio  0.7); shuffles' median -0.0356; z  +0.4 to  +2.1, above 5 in 0
+  ours 2026-12-21 #33 orange    4 windows: fast median -0.0181, spread across windows (SD) 0.0045 against the shuffles' 0.0039 (ratio  1.1); z  -2.9 to  -0.5, above 5 in 0; lag 1/2/3/5 medians -0.0181/-0.0167/-0.0026/-0.0153
+                                  slow: median -0.0425, spread across windows 0.0188 against the shuffles' 0.0185 (ratio  1.0); shuffles' median -0.0365; z  -1.1 to  +1.0, above 5 in 0
+  ours 2026-12-21 #33 white     4 windows: fast median -0.0163, spread across windows (SD) 0.0095 against the shuffles' 0.0042 (ratio  2.2); z  -2.2 to  +2.5, above 5 in 0; lag 1/2/3/5 medians -0.0163/-0.0145/-0.0087/-0.0130
+                                  slow: median -0.0521, spread across windows 0.0167 against the shuffles' 0.0194 (ratio  0.9); shuffles' median -0.0359; z  -1.5 to  +0.6, above 5 in 0
+  ours 2026-12-21 #33 yellow    4 windows: fast median -0.0277, spread across windows (SD) 0.0085 against the shuffles' 0.0045 (ratio  1.9); z  -5.6 to  -1.5, above 5 in 0; lag 1/2/3/5 medians -0.0277/-0.0174/+0.0107/-0.0014
+                                  slow: median -0.0435, spread across windows 0.0161 against the shuffles' 0.0186 (ratio  0.9); shuffles' median -0.0367; z  -0.9 to  +1.0, above 5 in 0
+exit 0

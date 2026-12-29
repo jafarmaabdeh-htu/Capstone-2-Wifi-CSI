@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="470" fill="white"/>
+<text x="330.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">G2. Where each activity lives: Room A on its own board (TX3)</text>
+<line x1="70.0" y1="40" x2="70.0" y2="415" stroke="#eee"/><text x="70.0" y="432" text-anchor="middle" font-size="11">0.02</text>
+<line x1="130.9" y1="40" x2="130.9" y2="415" stroke="#eee"/><text x="130.9" y="432" text-anchor="middle" font-size="11">0.05</text>
+<line x1="177.0" y1="40" x2="177.0" y2="415" stroke="#eee"/><text x="177.0" y="432" text-anchor="middle" font-size="11">0.1</text>
+<line x1="223.0" y1="40" x2="223.0" y2="415" stroke="#eee"/><text x="223.0" y="432" text-anchor="middle" font-size="11">0.2</text>
+<line x1="283.9" y1="40" x2="283.9" y2="415" stroke="#eee"/><text x="283.9" y="432" text-anchor="middle" font-size="11">0.5</text>
+<line x1="330.0" y1="40" x2="330.0" y2="415" stroke="#eee"/><text x="330.0" y="432" text-anchor="middle" font-size="11">1</text>
+<line x1="376.1" y1="40" x2="376.1" y2="415" stroke="#eee"/><text x="376.1" y="432" text-anchor="middle" font-size="11">2</text>
+<line x1="437.0" y1="40" x2="437.0" y2="415" stroke="#eee"/><text x="437.0" y="432" text-anchor="middle" font-size="11">5</text>
+<line x1="483.0" y1="40" x2="483.0" y2="415" stroke="#eee"/><text x="483.0" y="432" text-anchor="middle" font-size="11">10</text>
+<line x1="529.1" y1="40" x2="529.1" y2="415" stroke="#eee"/><text x="529.1" y="432" text-anchor="middle" font-size="11">20</text>
+<line x1="590.0" y1="40" x2="590.0" y2="415" stroke="#eee"/><text x="590.0" y="432" text-anchor="middle" font-size="11">50</text>
+<line x1="70" y1="340.0" x2="590" y2="340.0" stroke="#eee"/><text x="64" y="344.0" text-anchor="end" font-size="11">0</text>
+<line x1="70" y1="215.0" x2="590" y2="215.0" stroke="#eee"/><text x="64" y="219.0" text-anchor="end" font-size="11">10</text>
+<line x1="70" y1="90.0" x2="590" y2="90.0" stroke="#eee"/><text x="64" y="94.0" text-anchor="end" font-size="11">20</text>
+<rect x="70" y="40" width="520" height="375" fill="none" stroke="#999"/>
+<text x="330.0" y="456" text-anchor="middle" font-size="12">frequency (Hz, log scale)</text>
+<text transform="translate(16,227.5) rotate(-90)" text-anchor="middle" font-size="12">power above the recording&#x27;s 20-40 Hz floor (dB)</text>
+<rect x="203.9" y="40.0" width="80.0" height="375.0" fill="#FFF3B0" opacity="0.85"/>
+<polyline points="115.5,247.4 141.5,275.1 167.5,306.3 180.5,306.8 193.5,293.8 206.5,287.5 219.5,300.1 232.5,299.3 245.5,298.3 258.5,282.3 271.5,294.4 284.5,304.1 297.5,303.3 310.5,301.8 323.5,296.5 336.5,295.4 349.5,285.1 362.5,299.7 375.5,297.3 388.5,299.0 401.5,298.5 414.5,299.9 427.5,300.0 440.5,298.2 453.5,302.9 466.5,302.0 479.5,304.1 492.5,300.0 505.5,303.3 518.5,310.8 531.5,318.2 544.5,327.3 557.5,339.7 570.5,358.5 583.5,378.2" fill="none" stroke="#999999" stroke-width="3" stroke-dasharray="5,3"/>
+<polyline points="115.5,295.4 141.5,261.2 167.5,298.5 180.5,336.0 193.5,319.7 206.5,295.5 219.5,335.2 232.5,302.7 245.5,313.3 258.5,304.8 271.5,295.2 284.5,280.9 297.5,301.3 310.5,308.2 323.5,306.9 336.5,297.1 349.5,294.3 362.5,319.5 375.5,288.7 388.5,294.6 401.5,296.2 414.5,296.2 427.5,300.7 440.5,298.2 453.5,302.1 466.5,297.5 479.5,294.0 492.5,298.3 505.5,306.6 518.5,309.4 531.5,315.9 544.5,325.5 557.5,335.7 570.5,346.6 583.5,358.1" fill="none" stroke="#0072B2" stroke-width="2"/>
+<polyline points="115.5,302.4 141.5,291.6 167.5,266.8 180.5,306.4 193.5,323.6 206.5,333.4 219.5,308.1 232.5,287.3 245.5,302.7 258.5,290.9 271.5,283.3 284.5,282.4 297.5,267.9 310.5,283.9 323.5,297.1 336.5,287.3 349.5,292.1 362.5,281.9 375.5,298.1 388.5,296.3 401.5,291.3 414.5,282.3 427.5,284.9 440.5,296.3 453.5,294.6 466.5,289.8 479.5,290.7 492.5,290.2 505.5,296.1 518.5,303.8 531.5,309.5 544.5,316.2 557.5,335.7 570.5,358.5 583.5,384.0" fill="none" stroke="#56B4E9" stroke-width="2"/>
+<polyline points="115.5,175.0 141.5,162.9 167.5,161.9 180.5,185.3 193.5,201.6 206.5,211.4 219.5,192.0 232.5,198.0 245.5,226.2 258.5,223.1 271.5,247.1 284.5,262.5 297.5,268.6 310.5,275.3 323.5,277.7 336.5,282.3 349.5,292.1 362.5,312.1 375.5,297.1 388.5,303.1 401.5,306.8 414.5,298.9 427.5,301.1 440.5,302.8 453.5,303.4 466.5,303.9 479.5,302.8 492.5,307.3 505.5,309.4 518.5,314.5 531.5,318.9 544.5,328.6 557.5,336.6 570.5,354.4 583.5,371.4" fill="none" stroke="#009E73" stroke-width="2"/>
+<polyline points="115.5,242.5 141.5,215.8 167.5,218.7 180.5,189.5 193.5,183.7 206.5,212.1 219.5,212.5 232.5,235.4 245.5,222.1 258.5,246.5 271.5,232.6 284.5,236.5 297.5,269.9 310.5,255.6 323.5,262.9 336.5,266.0 349.5,287.8 362.5,277.3 375.5,282.6 388.5,280.9 401.5,281.6 414.5,280.4 427.5,286.8 440.5,292.8 453.5,296.9 466.5,303.7 479.5,299.3 492.5,313.2 505.5,310.9 518.5,315.2 531.5,321.3 544.5,331.0 557.5,339.1 570.5,345.3 583.5,358.3" fill="none" stroke="#882255" stroke-width="2"/>
+<rect x="607" y="46" width="12" height="12" fill="#FFF3B0"/><text x="628" y="56" font-size="11">breathing band 0.15-0.5 Hz</text>
+<line x1="604" y1="72" x2="622" y2="72" stroke="#999999" stroke-width="3"/><text x="628" y="76" font-size="11">nobody home (3)</text>
+<line x1="604" y1="92" x2="622" y2="92" stroke="#0072B2" stroke-width="3"/><text x="628" y="96" font-size="11">lying (2)</text>
+<line x1="604" y1="112" x2="622" y2="112" stroke="#56B4E9" stroke-width="3"/><text x="628" y="116" font-size="11">sitting (2)</text>
+<line x1="604" y1="132" x2="622" y2="132" stroke="#009E73" stroke-width="3"/><text x="628" y="136" font-size="11">standing (8)</text>
+<line x1="604" y1="152" x2="622" y2="152" stroke="#882255" stroke-width="3"/><text x="628" y="156" font-size="11">walking (5)</text>
+</svg>

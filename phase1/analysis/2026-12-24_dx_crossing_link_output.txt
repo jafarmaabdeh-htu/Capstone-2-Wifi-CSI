@@ -1,0 +1,33 @@
+D-x (exploratory): a link across Room B's bed, both boards outside the room. Model values in dB (white's moving part
+against its direct path); the model's error is about 2.6 dB per value (S27). Bed variants (gap to the south wall, width): [(1.0, 1.6), (1.0, 2.0), (1.4, 1.6), (1.4, 2.0)]
+
+1. THE COMPARISONS (median over the chest spots; then the median over the four bed variants)
+  (a) normal: white on the door 1.0 m, pink at the hallway door : lying  -19.1 dB, sitting  -11.7 dB; vertical factor  +0.0 dB against (a); white's level  -58.0 dBm
+  (b) block D, pink across from the bed (x = -1.0)              : lying   -7.7 dB, sitting   -3.2 dB; vertical factor  +1.6 dB against (a); white's level  -52.6 dBm
+  (b) block D, pink at S30's D spot (-2.2, -0.3)                : lying   -4.8 dB, sitting   -0.8 dB; vertical factor  +0.9 dB against (a); white's level  -58.1 dBm
+  (c) D2: white at the door's top, 2.0 m                        : lying  -20.6 dB, sitting  -12.8 dB; vertical factor +14.3 dB against (a); white's level  -58.0 dBm
+
+2. THE CROSSING LINK: white on the hallway side of Room B's east wall, pink on the Entrance side of its south wall
+  6468 placements scanned; 4095 keep white at -69 dBm or stronger
+  best for lying against block D (median over the bed variants): white at y = 2.1 m, 0.90 m up; pink at x = -2.0 m
+    lying, gain over block D per bed variant: (1.0, 1.6): +7.5, (1.0, 2.0): +8.6, (1.4, 1.6): +10.7, (1.4, 2.0): +10.8; median +9.6 dB, smallest +7.5 dB
+    lying against (a) normal: +23.9 dB; sitting against (a) +13.9 dB, against block D +3.0 dB
+    vertical factor (lying) against (a): -0.8 dB; white's level -66.6 dBm
+    RULE: (1) the drawing's bed (1.4, 1.6) gains +10.7 dB over D (needs +6): yes; (2) the median over the variants +9.6 dB: yes; (3) white's level -66.6 dBm: yes  ->  CLEARLY BETTER THAN D FOR LYING (by the model)
+    white at 0.75 m: best y 2.1, pink x -2.0: median gain over D +9.6 dB, level -66.6 dBm
+    white at 1.00 m: best y 2.1, pink x -1.5: median gain over D +9.5 dB, level -65.7 dBm
+    white at 1.50 m: best y 2.3, pink x -1.2: median gain over D +7.4 dB, level -65.7 dBm
+    white at 2.00 m: best y 2.6, pink x -1.1: median gain over D +4.9 dB, level -66.4 dBm
+
+3. THE FIRST FRESNEL ZONE (a spot marked on the bed, 0.15 m placement error in x and y; the drawing's bed)
+  the best two-leg placement above: best marked spot y = 1.70 m: 78 % of its placements inside; distance 0.16 m, zone radius 0.26 m, line +0.01 m above the chest
+  the best Fresnel placement: white y = 2.3, 0.90 m up; pink x = -2.0: marked spot y = 1.70 m, 100 % inside; radius 0.28 m, line +0.01 m above the chest; two-leg gain over D +10.5 dB; white -67.1 dBm
+  the best Fresnel placement: white y = 2.3, 0.90 m up; pink x = -2.1: marked spot y = 1.70 m, 100 % inside; radius 0.28 m, line +0.01 m above the chest; two-leg gain over D +10.5 dB; white -67.2 dBm
+  the best Fresnel placement: white y = 2.4, 0.90 m up; pink x = -1.8: marked spot y = 1.70 m, 100 % inside; radius 0.28 m, line +0.01 m above the chest; two-leg gain over D +10.5 dB; white -66.9 dBm
+  placements with every placement error inside: 543 of 4095
+
+4. COSTS AT THE BEST TWO-LEG PLACEMENT (levels at pink; Rooms A and C, a walker in the room's middle, own board)
+  levels: orange -72 dBm, white -67 dBm, yellow -82 dBm (normal: -61, -58, -55); at block D's spot across from the bed: orange -71, white -53, yellow -80
+  Room A (yellow): model value +8.5 dB against the normal layout, but yellow's level falls to -82 dBm
+  Room C (orange): model value +24.1 dB against the normal layout, but orange's level falls to -72 dBm
+  white's leg into the room: through concrete (10 dB) instead of the wooden door (3 dB); counted in the values above

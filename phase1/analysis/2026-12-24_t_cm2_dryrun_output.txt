@@ -1,0 +1,15 @@
+DRY RUN on 21 December's recordings (stand-ins: its 2-minute sittings and lying steps; 60 s chunks from 30 s, for the dry run only). Not a result.
+
+PLAN T, PROPOSED READING (19a4f2b): CM2 beside the plain projection, raw lag-1 scale; 12 nobody-home chunks from 3 recordings
+  empty spread, orange / white / yellow: plain projection 0.0411 / 0.0710 / 0.0327; CM2 0.0243 / 0.0688 / 0.0331
+  PM PM_sit (sitting, Room A): plain: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00 | CM2: above every nobody-home chunk 0/1 own, 0/1 highest; AUC own 0.92
+  PM PM_lie (lying, Room B): plain: above every nobody-home chunk 0/1 own, 0/1 highest; AUC own 0.42 | CM2: above every nobody-home chunk 0/1 own, 0/1 highest; AUC own 0.42
+  Part 3 (secondary) 3 (sitting, Room B): plain: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00 | CM2: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00
+  Part 3 (secondary) 5 (sitting, Room C): plain: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00 | CM2: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00
+  Part 3 (secondary) 6 (sitting, Room B): plain: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00 | CM2: above every nobody-home chunk 1/1 own, 1/1 highest; AUC own 1.00
+  Part 3 (secondary) 8 (lying, Room C): plain: above every nobody-home chunk 0/1 own, 0/1 highest; AUC own 0.42 | CM2: above every nobody-home chunk 0/1 own, 0/1 highest; AUC own 0.33
+
+  held-out false alarms (highest board): plain 2, CM2 1; sitting chunks above every nobody-home chunk (highest board): plain 4, CM2 3
+  THE LEAD DID NOT HOLD: (1) narrower on at least two boards True; (2) no sitting chunk lost False; (3) no more false alarms True
+
+DRY RUN: stand-ins, not a result.

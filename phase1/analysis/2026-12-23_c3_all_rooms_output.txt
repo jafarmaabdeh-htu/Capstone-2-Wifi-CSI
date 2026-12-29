@@ -1,0 +1,21 @@
+========================================================================================================================
+C3: ONE PERSON AGAINST SEVERAL, against a one-person set-up level; 'several' if (x - empty) / (one-person level - empty) > f
+========================================================================================================================
+  f chosen on the WiMANS classroom at 5 GHz (one-person walking and still set-up; scored on one person walking or still against 2-5 all still or all walking): f = 1.1
+  WiMANS classroom 5 GHz, matched actions      (fast): 'several' recall 0.38 (50), one person called 'several' 0.00 (11), balanced 0.69 (where f was chosen)
+  WiMANS classroom 5 GHz, any actions          (fast): 'several' recall 0.67 (100), one person called 'several' 0.26 (34), balanced 0.70 
+  WiMANS classroom 2.4 GHz, matched actions    (fast): 'several' recall 0.62 (50), one person called 'several' 0.43 (21), balanced 0.60 
+  WiMANS classroom 2.4 GHz, any actions        (fast): 'several' recall 0.68 (200), one person called 'several' 0.54 (71), balanced 0.57 
+  WiMANS empty room 2.4 GHz, matched actions   (fast): 'several' recall 0.32 (50), one person called 'several' 0.48 (21), balanced 0.42 
+  WiMANS empty room 2.4 GHz, any actions       (fast): 'several' recall 0.36 (200), one person called 'several' 0.35 (71), balanced 0.50 
+  WiMANS empty room 5 GHz, matched actions     (fast): 'several' recall 0.74 (50), one person called 'several' 0.45 (11), balanced 0.64 
+  WiMANS empty room 5 GHz, any actions         (fast): 'several' recall 0.87 (100), one person called 'several' 0.79 (34), balanced 0.54 
+  WiMANS meeting room 2.4 GHz, matched actions (fast): 'several' recall 0.68 (50), one person called 'several' 0.43 (21), balanced 0.63 
+  WiMANS meeting room 2.4 GHz, any actions     (fast): 'several' recall 0.72 (200), one person called 'several' 0.42 (71), balanced 0.65 
+  WiMANS meeting room 5 GHz, matched actions   (fast): 'several' recall 0.76 (50), one person called 'several' 0.45 (11), balanced 0.65 
+  WiMANS meeting room 5 GHz, any actions       (fast): 'several' recall 0.88 (100), one person called 'several' 0.79 (34), balanced 0.54 
+  Intel                                        (fast): 'several' recall 1.00 (2), one person called 'several' 0.60 (5), balanced 0.70 
+  Brescia 20 MHz                               (slow): 'several' recall 0.00 (31), one person called 'several' 0.00 (14), balanced 0.50 
+  Brescia 40 MHz                               (slow): 'several' recall 0.24 (74), one person called 'several' 0.57 (7), balanced 0.34 
+  Brescia 80 MHz                               (slow): 'several' recall 0.00 (41), one person called 'several' 0.00 (7), balanced 0.50 
+  our house, built scenes (total motion power) (power): 'several' recall 0.86 (619), one walker called 'several' 0.47 (78), balanced 0.69

@@ -1,0 +1,128 @@
+08:45:20  MODEL: loaded the model trained 2026-12-22T02:19:07: its place part is used after a baseline; check it with blind tests
+08:45:21  code version: commit 35f7524d1069499a7fdaa6a513274a4a257fc8db
+08:45:21  site home-downstairs (Home, Down Stairs), person P1
+08:45:21  step guide: 2026-12-27_sheet_steps.json, 30 recording steps from docs/test_day_2026-12-27.md
+08:45:21  session page: doors closed; log session_2026-12-27_084520.log; recording 2026-12-27_084520_session.csi.txt
+08:45:21  open http://localhost:8792
+08:45:21  RX rebooted to log its boot banner; data starts in ~4 s
+08:45:21  serial: reading /dev/cu.usbserial-1240 at 1500000 baud
+08:45:21  RX boot banner: INFO,fw=csi_rx,ver=0.4.0,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=100,channel=6,bw=HT20,lltf=1,htltf=1,ltf_merge=0,chan_filter=0,payload=CSI2,serial_format=4,country=01,country_channels=1-11
+08:45:26  step guide: 4 of 4 action words ready (macOS voice, offline)
+08:45:51  NOTE: Set-up measurements: Floor marks A1-A3 at 0.5 / 1.75 / 3.70 m from Room A's door board: still there | Yellow's antenna on its door, as on 24 December?: yes
+08:45:51  page: /note -> noted
+08:46:43  page: /start -> #1 baseline (house empty): starts in 90 s, records for 10:00 min and stops by itself
+08:47:02  page: /stop -> #1 baseline (house empty): cancelled before it started
+08:47:13  page: /start -> #2 baseline (house empty): starts in 90 s, records for 10:00 min and stops by itself
+08:47:27  page: /stop -> #2 baseline (house empty): cancelled before it started
+08:47:43  page: /start -> #3 baseline (house empty): starts in 90 s, records for 10:00 min and stops by itself
+08:49:14  SEGMENT: #3 baseline (house empty) started, stops by itself after 10:00 min
+08:59:14  SEGMENT: #3 baseline (house empty) finished after 600.0 s. baseline in use: TX3 threshold 0.0411. Check: no data from TX1, TX2
+09:02:57  page: /start -> #4 teach: Room A, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+09:03:17  SEGMENT: #4 teach: Room A, walking, 1 people started, stops by itself after 2:00 min
+09:03:27  timed action 10 s (walk to the far mark): 0 ms after the planned time
+09:03:47  timed action 30 s (walk back to mark 1): 1 ms after the planned time
+09:04:07  timed action 50 s (walk out): 2 ms after the planned time
+09:04:27  timed action 70 s (walk back): 1 ms after the planned time
+09:04:47  timed action 90 s (walk out): 1 ms after the planned time
+09:05:07  timed action 110 s (walk back): 1 ms after the planned time
+09:05:17  SEGMENT: #4 teach: Room A, walking, 1 people finished after 120.0 s. 241 windows, motion seen 57 % of the time. Check: no data from TX1, TX2
+09:05:37  page: /start -> #5 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:06:07  SEGMENT: #5 blind test started, stops by itself after 2:00 min
+09:08:07  SEGMENT: #5 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+09:08:37  page: /start -> #6 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:09:07  SEGMENT: #6 blind test started, stops by itself after 2:00 min
+09:11:07  SEGMENT: #6 blind test finished after 120.2 s. no motion seen during the test. Check: no data from TX1, TX2
+09:12:51  page: /start -> #7 blind test: starts in 90 s, records for 2:00 min and stops by itself
+09:14:21  SEGMENT: #7 blind test started, stops by itself after 2:00 min
+09:16:21  SEGMENT: #7 blind test finished after 120.2 s. no motion seen during the test. Check: no data from TX1, TX2
+09:20:42  TEST: #7 blind test: truly in Empty; the page said None: wrong
+09:20:42  page: /truth -> saved
+09:20:46  page: /start -> #8 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:21:16  SEGMENT: #8 blind test started, stops by itself after 2:00 min
+09:23:16  SEGMENT: #8 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+09:23:40  page: /start -> #9 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:24:10  SEGMENT: #9 blind test started, stops by itself after 2:00 min
+09:26:10  SEGMENT: #9 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+09:26:28  page: /start -> #10 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:26:58  SEGMENT: #10 blind test started, stops by itself after 2:00 min
+09:28:58  SEGMENT: #10 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+09:29:16  page: /start -> #11 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:29:19  page: /stop -> #11 blind test: cancelled before it started
+09:29:31  page: /start -> #12 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:30:01  SEGMENT: #12 blind test started, stops by itself after 2:00 min
+09:32:01  SEGMENT: #12 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+09:32:27  page: /start -> #13 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:32:57  SEGMENT: #13 blind test started, stops by itself after 2:00 min
+09:34:57  SEGMENT: #13 blind test finished after 120.2 s. no motion seen during the test. Check: no data from TX1, TX2
+09:36:29  page: /start -> #14 blind test: starts in 10 s, records for 2:00 min and stops by itself
+09:36:39  SEGMENT: #14 blind test started, stops by itself after 2:00 min
+09:38:39  SEGMENT: #14 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+09:39:09  page: /start -> #15 blind test: starts in 20 s, records for 2:00 min and stops by itself
+09:39:29  SEGMENT: #15 blind test started, stops by itself after 2:00 min
+09:41:29  SEGMENT: #15 blind test finished after 120.2 s. no motion seen during the test. Check: no data from TX1, TX2
+09:41:50  page: /start -> #16 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:41:52  page: /stop -> #16 blind test: cancelled before it started
+09:41:57  page: /start -> #17 blind test: starts in 10 s, records for 2:00 min and stops by itself
+09:42:07  SEGMENT: #17 blind test started, stops by itself after 2:00 min
+09:44:07  SEGMENT: #17 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+09:44:59  page: /start -> #18 blind test: starts in 20 s, records for 2:00 min and stops by itself
+09:45:19  SEGMENT: #18 blind test started, stops by itself after 2:00 min
+09:47:19  SEGMENT: #18 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+09:47:45  page: /start -> #19 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:47:47  page: /stop -> #19 blind test: cancelled before it started
+09:47:53  page: /start -> #20 blind test: starts in 20 s, records for 2:00 min and stops by itself
+09:48:13  SEGMENT: #20 blind test started, stops by itself after 2:00 min
+09:50:13  SEGMENT: #20 blind test finished after 120.2 s. no motion seen during the test. Check: no data from TX1, TX2
+09:50:57  page: /start -> #21 blind test: starts in 90 s, records for 2:00 min and stops by itself
+09:52:27  SEGMENT: #21 blind test started, stops by itself after 2:00 min
+09:54:27  SEGMENT: #21 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+09:58:08  TEST: #21 blind test: truly in Empty; the page said None: wrong
+09:58:08  page: /truth -> saved
+09:58:14  page: /start -> #22 blind test: starts in 30 s, records for 2:00 min and stops by itself
+09:58:17  page: /stop -> #22 blind test: cancelled before it started
+09:58:21  page: /start -> #23 blind test: starts in 20 s, records for 2:00 min and stops by itself
+09:58:41  SEGMENT: #23 blind test started, stops by itself after 2:00 min
+10:00:42  SEGMENT: #23 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:01:01  page: /start -> #24 blind test: starts in 30 s, records for 2:00 min and stops by itself
+10:01:31  SEGMENT: #24 blind test started, stops by itself after 2:00 min
+10:03:31  SEGMENT: #24 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:04:14  page: /start -> #25 blind test: starts in 20 s, records for 2:00 min and stops by itself
+10:04:34  SEGMENT: #25 blind test started, stops by itself after 2:00 min
+10:06:34  SEGMENT: #25 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:07:08  page: /start -> #26 blind test: starts in 30 s, records for 2:00 min and stops by itself
+10:07:38  SEGMENT: #26 blind test started, stops by itself after 2:00 min
+10:09:38  SEGMENT: #26 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+10:10:15  page: /start -> #27 blind test: starts in 90 s, records for 2:00 min and stops by itself
+10:11:45  SEGMENT: #27 blind test started, stops by itself after 2:00 min
+10:13:45  SEGMENT: #27 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:16:19  page: /start -> #28 blind test: starts in 30 s, records for 2:00 min and stops by itself
+10:16:49  SEGMENT: #28 blind test started, stops by itself after 2:00 min
+10:18:49  SEGMENT: #28 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:19:28  page: /start -> #29 blind test: starts in 20 s, records for 2:00 min and stops by itself
+10:19:48  SEGMENT: #29 blind test started, stops by itself after 2:00 min
+10:21:48  SEGMENT: #29 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+10:22:16  page: /start -> #30 blind test: starts in 90 s, records for 2:00 min and stops by itself
+10:23:46  SEGMENT: #30 blind test started, stops by itself after 2:00 min
+10:25:46  SEGMENT: #30 blind test finished after 120.0 s. no motion seen during the test. Check: no data from TX1, TX2
+10:28:51  TEST: #30 blind test: truly in Empty; the page said None: wrong
+10:28:51  page: /truth -> saved
+10:28:55  page: /start -> #31 blind test: starts in 30 s, records for 2:00 min and stops by itself
+10:29:25  SEGMENT: #31 blind test started, stops by itself after 2:00 min
+10:31:25  SEGMENT: #31 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:31:53  page: /start -> #32 blind test: starts in 20 s, records for 2:00 min and stops by itself
+10:32:13  SEGMENT: #32 blind test started, stops by itself after 2:00 min
+10:34:13  SEGMENT: #32 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:36:13  page: /start -> #33 blind test: starts in 30 s, records for 2:00 min and stops by itself
+10:36:43  SEGMENT: #33 blind test started, stops by itself after 2:00 min
+10:38:43  SEGMENT: #33 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:39:23  page: /start -> #34 blind test: starts in 20 s, records for 2:00 min and stops by itself
+10:39:43  SEGMENT: #34 blind test started, stops by itself after 2:00 min
+10:41:43  SEGMENT: #34 blind test finished after 120.2 s. no motion seen during the test. Check: no data from TX1, TX2
+10:42:06  page: /start -> #35 blind test: starts in 20 s, records for 2:00 min and stops by itself
+10:42:26  SEGMENT: #35 blind test started, stops by itself after 2:00 min
+10:44:26  SEGMENT: #35 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:44:50  page: /start -> #36 blind test: starts in 20 s, records for 2:00 min and stops by itself
+10:45:10  SEGMENT: #36 blind test started, stops by itself after 2:00 min
+10:47:10  SEGMENT: #36 blind test finished after 120.1 s. no motion seen during the test. Check: no data from TX1, TX2
+10:47:31  stopped
+10:47:31  saved: 2026-12-27_084520_session.csi.txt (761762 lines) and 2026-12-27_084520_session.json in /Users/camel/Documents/University/CSIWifi/phase1/data

@@ -1,0 +1,50 @@
+{
+ "_note": "the user's sizes on 2026-12-21, best of 3 links (per field), computed with 2026-12-22_p_helper_alone.py's own measure() on the raw recording: walking (whole-room walks) and standing (Part 1 and the floor marks) 10-60 s, natural sitting 30-100 s; [lowest, highest]; sitting_*_found: the cold-start rule (z above 5) in this run; frozen with that script",
+ "walking": {
+  "fast": [
+   0.14221166870883206,
+   0.3675886185118614
+  ],
+  "slow": [
+   0.3829074672998906,
+   0.6996517783496713
+  ],
+  "proj": [
+   0.4899007159923982,
+   0.7276947583091359
+  ],
+  "n": 6
+ },
+ "standing": {
+  "fast": [
+   -0.010723971120153261,
+   0.12132463471206227
+  ],
+  "slow": [
+   0.03273408100359193,
+   0.8216330985653163
+  ],
+  "proj": [
+   0.3829176344063024,
+   0.8826855030269255
+  ],
+  "n": 24
+ },
+ "sitting": {
+  "fast": [
+   -0.015399784862337031,
+   -0.00583064469487088
+  ],
+  "slow": [
+   -0.01973928618957846,
+   0.02843956821601269
+  ],
+  "proj": [
+   0.08224401244622291,
+   0.36013299915897323
+  ],
+  "n": 6
+ },
+ "sitting_plain_found": 0,
+ "sitting_proj_found": 4
+}

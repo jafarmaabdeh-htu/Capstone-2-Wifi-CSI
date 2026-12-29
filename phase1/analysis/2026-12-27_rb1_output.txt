@@ -1,0 +1,80 @@
+RB-1, after the test (plan e4fd7eb). Yellow alone. L2's detector unchanged (S1 checked equal to lr.periodo's).
+
+=== a) L2's breathing detector on today's still trials and nobody-home trials (60 s windows 30-90 and 60-120 s)
+    trial class     window   S1     S2    rate/min  acf(2.5-6.7 s)   | events (runs of moving sub-windows, 30-120 s)
+    # 4 lying     30- 90 s  14.98  0.029    18.2   +0.09            | 1 events in 176 sub-windows
+    # 4 lying     60-120 s   5.57  0.027    17.2   -0.00
+    #10 lying     30- 90 s  15.41  0.053    18.8   +0.08            | 0 events in 176 sub-windows
+    #10 lying     60-120 s   8.62  0.031    19.0   +0.07
+    #16 lying     30- 90 s   5.18  0.032    18.2   +0.08            | 0 events in 176 sub-windows
+    #16 lying     60-120 s   6.23  0.023    19.0   +0.10
+    #27 lying     30- 90 s  17.27  0.050    18.5   +0.13            | 0 events in 176 sub-windows
+    #27 lying     60-120 s  20.15  0.057    18.5   +0.11
+    # 6 sitting   30- 90 s  14.91  0.053    17.8   -0.07            | 0 events in 176 sub-windows
+    # 6 sitting   60-120 s  38.39  0.050     9.0   -0.10
+    # 8 sitting   30- 90 s   5.44  0.035    13.8   -0.18            | 0 events in 176 sub-windows
+    # 8 sitting   60-120 s  17.92  0.043     9.0   -0.15
+    #21 sitting   30- 90 s   8.92  0.053    18.0   +0.19            | 1 events in 176 sub-windows
+    #21 sitting   60-120 s   7.20  0.033    17.2   +0.09
+    #24 sitting   30- 90 s   7.96  0.064    10.2   -0.02            | 2 events in 177 sub-windows
+    #24 sitting   60-120 s  11.05  0.032     9.0   +0.11
+    # 2 standing  30- 90 s  50.72  0.023     9.0   +0.05            | 4 events in 176 sub-windows
+    # 2 standing  60-120 s  66.51  0.056    10.5   -0.09
+    #12 standing  30- 90 s 136.14  0.078    10.0   -0.02            | 10 events in 176 sub-windows
+    #12 standing  60-120 s  93.36  0.067    10.5   -0.02
+    #20 standing  30- 90 s  17.39  0.038    25.0   +0.13            | 4 events in 176 sub-windows
+    #20 standing  60-120 s  22.60  0.032    10.2   +0.12
+    #25 standing  30- 90 s 108.67  0.060     9.2   +0.15            | 18 events in 176 sub-windows
+    #25 standing  60-120 s 110.85  0.036     9.0   +0.11
+    # 3 empty     30- 90 s   5.11  0.041     9.0   +0.13            | 0 events in 176 sub-windows
+    # 3 empty     60-120 s   4.50  0.031    21.2   +0.07
+    #14 empty     30- 90 s   3.87  0.028    29.8   +0.12            | 0 events in 176 sub-windows
+    #14 empty     60-120 s   4.26  0.024    25.0   +0.09
+    #19 empty     30- 90 s   4.42  0.031    18.8   +0.10            | 0 events in 176 sub-windows
+    #19 empty     60-120 s   3.75  0.033    20.8   +0.11
+    #22 empty     30- 90 s   3.54  0.044    22.8   +0.09            | 0 events in 176 sub-windows
+    #22 empty     60-120 s   3.36  0.030    23.5   +0.11
+  today's empty-house recording, 60 s windows from 60 s every 30 s (17): S1 median 4.08, largest 5.40; rates of its maxima [9.0, 10.0, 10.0, 17.2, 18.0, 18.2, 18.8, 19.0, 19.8, 22.5, 22.5, 23.8, 24.2, 25.2, 27.0, 29.0, 30.0]
+  the four nobody-home trials' 8 windows: S1 median 4.07, largest 5.11
+  lying: S1 14.98, 5.57, 15.41, 8.62, 5.18, 6.23, 17.27, 20.15; above every empty window (5.40): 7/8
+  sitting: S1 14.91, 38.39, 5.44, 17.92, 8.92, 7.20, 7.96, 11.05; above every empty window (5.40): 8/8
+  standing: S1 50.72, 66.51, 136.14, 93.36, 17.39, 22.60, 108.67, 110.85; above every empty window (5.40): 8/8
+
+=== b) the projection without the clamp (raw lag-1 r; the registered dB clamps r at 1e-4 = -40 dB)
+    # 3 empty  r (30-100 s) -0.0474  dB  -40.0 | r (30-120 s) -0.0396
+    #14 empty  r (30-100 s) -0.0288  dB  -40.0 | r (30-120 s) -0.0293
+    #19 empty  r (30-100 s) -0.0538  dB  -40.0 | r (30-120 s) -0.0464
+    #22 empty  r (30-100 s) -0.0750  dB  -40.0 | r (30-120 s) -0.0669
+    # 4 lying  r (30-100 s) +0.0807  dB  -10.6 | r (30-120 s) +0.4194
+    #10 lying  r (30-100 s) +0.0366  dB  -14.2 | r (30-120 s) +0.0491
+    #16 lying  r (30-100 s) +0.2221  dB   -5.4 | r (30-120 s) +0.1715
+    #27 lying  r (30-100 s) +0.1401  dB   -7.9 | r (30-120 s) +0.1444
+
+=== c) more empty time: 70 s windows every 10 s from 30 s, yellow's projection (dB as registered, clamped)
+  today main 2: 51 windows; above -27 dB 2, above -14.2 dB 0, above -12.16 dB 0; highest -21.4 dB (r +0.0072); share at the -40 dB floor 0.94
+  today nobody-home trials: 12 windows; above -27 dB 0, above -14.2 dB 0, above -12.16 dB 0; highest -40.0 dB (r -0.0060); share at the -40 dB floor 1.00
+  24 Dec empties #1 #20 #33 #40: 78 windows; above -27 dB 19, above -14.2 dB 4, above -12.16 dB 1; highest -12.2 dB (r +0.0574); share at the -40 dB floor 0.73
+  21 Dec empties #1 #2 #33: 63 windows; above -27 dB 22, above -14.2 dB 5, above -12.16 dB 0; highest -12.5 dB (r +0.0536); share at the -40 dB floor 0.63
+
+=== d) 21 December's Room A steps against today's (yellow; 30-100 s)
+    night  step  class     RSSI   noise  dt med/sd/p99 ms    loss %  page loss %  Wi-Fi  boards  r      S1(30-90)
+    21Dec  #12  lying      -50    -96  10.00/ 2.26/  15.2    0.54     0.6      on     3      +0.027  4.41
+    21Dec  #21  lying      -50    -96  10.01/ 2.28/  20.0    1.90     2.3      on     3      -0.007  6.32
+    21Dec  # 3  sitting    -51    -96  10.00/ 2.33/  20.0    1.66     1.7      on     3      +0.193  4.36
+    21Dec  #26  sitting    -51    -96  10.00/ 2.43/  20.0    2.21     2.3      on     3      -0.024  3.48
+    21Dec  #29  standing   -51    -96  10.00/ 2.49/  20.1    2.41     2.4      off    3      +0.589  8.28
+    21Dec  #31  standing   -51    -96  10.00/ 2.34/  20.0    2.30     2.5      off    3      +0.880  82.88
+    21Dec  # 6  walking    -50    -96  10.00/ 2.10/  15.1    0.56     0.6      on     3      +0.586  7.69
+    21Dec  #23  walking    -51    -96  10.00/ 2.16/  15.1    0.59     0.7      on     3      +0.544  12.43
+    27Dec  # 4  lying      -50    -96  10.00/ 1.57/  14.9    0.04     0.0      off    1      +0.081  14.98
+    27Dec  #10  lying      -50    -96  10.00/ 1.56/  14.9    0.09     0.1      off    1      +0.037  15.41
+    27Dec  #16  lying      -50    -96  10.00/ 1.62/  14.9    0.04     0.0      off    1      +0.222  5.18
+    27Dec  #27  lying      -50    -96  10.00/ 1.68/  14.9    0.01     0.0      off    1      +0.140  17.27
+    27Dec  # 6  sitting    -50    -96  10.00/ 1.55/  14.9    0.07     0.1      off    1      +0.718  14.91
+    27Dec  # 8  sitting    -50    -96  10.00/ 1.54/  14.9    0.04     0.0      off    1      +0.642  5.44
+    27Dec  #21  sitting    -50    -96  10.00/ 1.73/  14.9    0.07     0.1      off    1      +0.589  8.92
+    27Dec  #24  sitting    -50    -96  10.00/ 1.64/  14.9    0.00     0.0      off    1      +0.563  7.96
+    27Dec  # 2  standing   -50    -96  10.00/ 1.62/  14.9    0.06     0.1      off    1      +0.866  50.72
+    27Dec  #12  standing   -50    -96  10.00/ 1.57/  14.9    0.07     0.1      off    1      +0.893  136.14
+    27Dec  #20  standing   -50    -96  10.00/ 1.66/  14.9    0.06     0.1      off    1      +0.727  17.39
+    27Dec  #25  standing   -50    -96  10.00/ 1.71/  14.9    0.06     0.0      off    1      +0.917  108.67

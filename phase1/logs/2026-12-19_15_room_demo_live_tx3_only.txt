@@ -1,0 +1,114 @@
+# Room demo on the live stream, 2026-12-19 ~21:01-21:05 local, at home (not the test site):
+# pink RX on the Mac's USB, only yellow TX3 on its cell inside a room; TX1/TX2 off. Two short runs.
+# Run 1 (before the calibration-warning change): someone moved during the last 3 s of calibration.
+21:01:41  calibration in 3 s: everyone keep still
+21:01:41  RX rebooted to log its boot banner; CSI starts in ~4 s
+21:01:42  RX boot banner: INFO,fw=csi_rx,ver=0.3.1,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=50,channel=6,bw=HT20,lltf=1,ht
+21:01:44  calibrating 10 s: everyone keep still
+21:01:45  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.029/  -   17.5/s]  bad lines 0
+21:01:46  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.032/  -   43.0/s]  bad lines 0
+21:01:48  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.033/  -   48.0/s]  bad lines 0
+21:01:49  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.024/  -   48.5/s]  bad lines 0
+21:01:50  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.024/  -   49.5/s]  bad lines 0
+21:01:51  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.021/  -   50.0/s]  bad lines 0
+21:01:52  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.021/  -   49.0/s]  bad lines 0
+21:01:53  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.067/  -   48.0/s]  bad lines 0
+21:01:54  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.100/  -   48.5/s]  bad lines 0
+21:01:55  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.148/  -   45.0/s]  bad lines 0
+21:01:55  calibrated: TX3 (Room A) still median 0.030, 95th pct 0.148 -> threshold 0.296
+21:01:55  warning: no data from TX1, TX2 during calibration: those links are ignored until you recalibrate
+21:01:56  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.124/0.296 44.5/s]  bad lines 0
+21:01:57  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.105/0.296 46.0/s]  bad lines 0
+21:01:58  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.035/0.296 46.0/s]  bad lines 0
+21:01:59  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.031/0.296 45.5/s]  bad lines 0
+21:02:00  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.032/0.296 44.5/s]  bad lines 0
+21:02:01  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.031/0.296 46.5/s]  bad lines 0
+21:02:02  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.042/0.296 45.5/s]  bad lines 0
+21:02:03  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.052/0.296 42.0/s]  bad lines 0
+21:02:04  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.047/0.296 45.0/s]  bad lines 0
+21:02:05  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.031/0.296 47.0/s]  bad lines 0
+21:02:06  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.107/0.296 42.5/s]  bad lines 0
+21:02:07  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.167/0.296 36.0/s]  bad lines 0
+21:02:08  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.033/0.296 41.5/s]  bad lines 0
+21:02:09  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.070/0.296 40.0/s]  bad lines 0
+21:02:10  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.034/0.296 37.0/s]  bad lines 0
+21:02:11  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.037/0.296 37.5/s]  bad lines 0
+21:02:13  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.042/0.296 37.5/s]  bad lines 0
+21:02:14  running     motion YES  place Room A              [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.293/0.296 44.5/s]  bad lines 0
+21:02:15  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.141/0.296 45.0/s]  bad lines 0
+21:02:16  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.069/0.296 47.5/s]  bad lines 0
+21:02:17  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.092/0.296 43.5/s]  bad lines 0
+21:02:18  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.121/0.296 27.5/s]  bad lines 0
+21:02:19  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.048/0.296 26.5/s]  bad lines 0
+21:02:20  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.043/0.296 40.5/s]  bad lines 0
+21:02:21  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.046/0.296 40.5/s]  bad lines 0
+
+# TX3 per-second frames and over-the-air losses from the LINK lines of run 1 (loss bursts while someone moved):
+  uptime   5.0 s:  48 frames,   2 lost
+  uptime   6.0 s:  48 frames,   2 lost
+  uptime   7.0 s:  49 frames,   1 lost
+  uptime   8.0 s:  50 frames,   0 lost
+  uptime   9.0 s:  50 frames,   0 lost
+  uptime  10.0 s:  48 frames,   2 lost
+  uptime  11.0 s:  48 frames,   2 lost
+  uptime  12.0 s:  50 frames,   0 lost
+  uptime  13.0 s:  42 frames,   8 lost
+  uptime  14.0 s:  45 frames,   5 lost
+  uptime  15.0 s:  45 frames,   5 lost
+  uptime  16.0 s:  46 frames,   4 lost
+  uptime  17.0 s:  45 frames,   5 lost
+  uptime  18.0 s:  44 frames,   6 lost
+  uptime  19.0 s:  48 frames,   2 lost
+  uptime  20.0 s:  45 frames,   5 lost
+  uptime  21.0 s:  44 frames,   7 lost
+  uptime  22.0 s:  44 frames,   5 lost
+  uptime  23.0 s:  46 frames,   4 lost
+  uptime  24.0 s:  46 frames,   4 lost
+  uptime  25.0 s:  34 frames,  16 lost
+  uptime  26.0 s:  40 frames,  10 lost
+  uptime  27.0 s:  47 frames,   3 lost
+  uptime  28.0 s:  26 frames,  24 lost
+  uptime  29.0 s:  49 frames,   1 lost
+  uptime  30.0 s:  27 frames,  23 lost
+  uptime  31.0 s:  47 frames,   3 lost
+  uptime  32.0 s:  43 frames,   7 lost
+  uptime  33.0 s:  48 frames,   2 lost
+  uptime  34.0 s:  48 frames,   2 lost
+  uptime  35.0 s:  37 frames,  11 lost
+  uptime  36.0 s:  17 frames,  32 lost
+  uptime  37.0 s:  35 frames,  18 lost
+  uptime  38.0 s:  44 frames,   6 lost
+  uptime  39.0 s:  42 frames,   8 lost
+
+# Run 2 (with the calibration-warning change and MIN_PER_LINK 10), everyone fairly still:
+21:04:39  calibration in 3 s: everyone keep still
+21:04:42  calibrating 10 s: everyone keep still
+21:04:43  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.050/  -   16.0/s]  bad lines 0
+21:04:44  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.087/  -   41.0/s]  bad lines 0
+21:04:45  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.061/  -   47.5/s]  bad lines 0
+21:04:46  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.061/  -   46.0/s]  bad lines 0
+21:04:47  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.046/  -   46.0/s]  bad lines 0
+21:04:48  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.036/  -   47.5/s]  bad lines 0
+21:04:50  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.104/  -   46.0/s]  bad lines 0
+21:04:51  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.033/  -   46.5/s]  bad lines 0
+21:04:52  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.050/  -   45.0/s]  bad lines 0
+21:04:53  calibrating motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.034/  -   44.5/s]  bad lines 0
+21:04:53  calibrated: TX3 (Room A) still median 0.053, 95th pct 0.094 -> threshold 0.187
+21:04:53  warning: no data from TX1, TX2 during calibration: those links are ignored until you recalibrate
+21:04:54  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.033/0.187 46.5/s]  bad lines 0
+21:04:55  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.055/0.187 44.5/s]  bad lines 0
+21:04:56  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.140/0.187 46.0/s]  bad lines 0
+21:04:57  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.032/0.187 49.0/s]  bad lines 0
+21:04:58  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.028/0.187 48.5/s]  bad lines 0
+21:04:59  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.039/0.187 48.5/s]  bad lines 0
+21:05:00  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.067/0.187 48.5/s]  bad lines 0
+21:05:01  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.027/0.187 48.5/s]  bad lines 0
+21:05:02  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.032/0.187 49.5/s]  bad lines 0
+21:05:03  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.049/0.187 50.0/s]  bad lines 0
+21:05:04  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.041/0.187 49.0/s]  bad lines 0
+21:05:05  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.048/0.187 47.5/s]  bad lines 0
+21:05:06  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.037/0.187 47.0/s]  bad lines 0
+21:05:07  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.030/0.187 47.5/s]  bad lines 0
+21:05:08  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.094/0.187 47.5/s]  bad lines 0
+21:05:09  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.106/0.187 48.0/s]  bad lines 0
+21:05:10  running     motion no   place -                   [TX1   -  /  -    0.0/s  TX2   -  /  -    0.0/s  TX3 0.134/0.187 47.5/s]  bad lines 0

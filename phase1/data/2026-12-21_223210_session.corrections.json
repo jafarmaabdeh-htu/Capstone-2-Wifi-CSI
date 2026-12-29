@@ -1,0 +1,52 @@
+{
+  "session": "2026-12-21_223210_session.json",
+  "written": "2026-12-22T02:20",
+  "note": "Corrections read by the analysis scripts (phase1/analysis/2026-12-21_*.py). The raw recording and the session sidecar are unchanged: the labels as recorded stay in the sidecar. The page's review edits (.edits.json) cover trims, deletions and test truth only, so label corrections live here.",
+  "relabel": [
+    {
+      "segment": 46,
+      "plan_step": 54,
+      "mark": "C2",
+      "field": "activity",
+      "recorded": "standing",
+      "corrected": "walking",
+      "why": "First step of the small-circle round (walking in a small circle on the mark), labelled standing by mistake: the user's word in the project thread, 2026-12-22 02:06; the page saw motion 97 % of the step."
+    },
+    {
+      "segment": 47,
+      "plan_step": 55,
+      "mark": "A1",
+      "field": "activity",
+      "recorded": "standing",
+      "corrected": "walking",
+      "why": "Second step of the small-circle round, labelled standing by mistake: the user's word, 2026-12-22 02:06; the page saw motion 100 % of the step."
+    }
+  ],
+  "replaced": [
+    {
+      "segment": 9,
+      "by": 29,
+      "plan_step": 9,
+      "why": "Room A standing: not settled for the first 40 s (motion 30 %); recorded again because it showed strong movement; cause not established. Redone with the Mac's Wi-Fi off."
+    },
+    {
+      "segment": 13,
+      "by": 30,
+      "plan_step": 13,
+      "why": "Room B standing: moved all through (motion 75 %), recorded again because it showed strong movement; cause not established (the user did not use a phone or move their hands unusually: their word, 2026-12-22 03:22). Redone with the Mac's Wi-Fi off."
+    },
+    {
+      "segment": 17,
+      "by": 31,
+      "plan_step": 17,
+      "why": "Room A standing: moved all through (motion 96 %), recorded again because it showed strong movement; cause not established (the user did not use a phone or move their hands unusually: their word, 2026-12-22 03:22); orange lost 10 % of packets. Redone with the Mac's Wi-Fi off."
+    },
+    {
+      "segment": 18,
+      "by": 32,
+      "plan_step": 18,
+      "why": "Room C walking: orange lost 12 % and white 9 % of packets (the Mac's 2.4 GHz Wi-Fi), the page paused for the whole step. Redone with the Mac's Wi-Fi off."
+    }
+  ],
+  "replaced_note": "A replaced step stays out of training and honest checks; the redone originals 9, 13, 17 (strong movement, cause not established) are reported as their own group. Its redo takes its plan step and round. The page's Train at 00:50:40 still used all of them (it does not read this file)."
+}

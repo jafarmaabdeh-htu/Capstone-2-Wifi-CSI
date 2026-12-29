@@ -1,0 +1,24 @@
+{
+ "_comment": "Block E step map, filled in after the helper scenes (frozen/step_map_TEMPLATE_E.json). Every segment of the session is a step or listed under extra with a reason (main-session steps too, when the helper scenes are in the same session). Lengths the script expects: E1-E3 360 s (amendment of about 09:50), E4 and E7 300 s, E0, E5, E6 and E8 600 s. Scenes: E1 you walking alone in Room A (helper out); E2 both walking in Room A; E3 one walking in Room A, one in Room B; E4 both out (Blind test, truth Empty); E5 both sitting in Room A; E6 one sitting in Room A, one in Room B; E7 both out (Blind test, truth Empty). Options: E0 (you sitting alone in Room A, helper out; only when the helper scenes are on their own day) and E8 (three sitting, one per room). Without E0, p0_one names step 3 of the main session (natural sitting, Room A); same_night true when the helper scenes follow the main session on the same night. A step that was not recorded goes under lost with the reason; an original recorded again for loss goes under extra as \"loss_redo <step>\".",
+ "session": "phase1/data/<stamp>_session.json",
+ "steps": {
+  "E1": 0,
+  "E2": 0,
+  "E3": 0,
+  "E4": 0,
+  "E5": 0,
+  "E6": 0,
+  "E7": 0
+ },
+ "_optional_steps_move_into_steps_if_recorded": {
+  "E0": 0,
+  "E8": 0
+ },
+ "lost": {},
+ "extra": {},
+ "p0_one": {
+  "session": "phase1/data/<stamp of the main session>_session.json",
+  "segment": 0,
+  "same_night": true
+ }
+}

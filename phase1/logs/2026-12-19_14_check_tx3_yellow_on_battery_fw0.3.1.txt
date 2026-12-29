@@ -1,0 +1,58 @@
+# tools/check_stream.py --port /dev/cu.usbserial-1240 --seconds 20 --expect-tx 3   (2026-12-19 ~21:01 local)
+# Pre-trip check at home (not the test site): pink RX on the Mac's USB, yellow TX3 on its 18650 cell inside a room;
+# TX1 and TX2 off (expected not heard). First reception of a 0.3.1 TX by the 0.3.1 RX.
+
+== Board ==
+  fw=csi_rx, ver=0.3.1, idf=v5.5.6, board_mac=88:13:bf:00:26:28, n_tx=3, tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03, tx_rate_hz=50, channel=6, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, payload=CSI2, serial_format=3, country=01, country_channels=1-11
+  survey_aps_found=8
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    1    -70 dBm     0
+   2    0          -     0
+   3    0          -     0
+   4    0          -     0
+   5    2    -90 dBm     0
+   6    0          -     0   <- link channel
+   7    0          -     0
+   8    0          -     0
+   9    1    -95 dBm     1
+  10    1    -87 dBm     0
+  11    3    -31 dBm     1
+  12    0          -     0
+  13    0          -     0
+
+== RX device counters (last STAT line, all TXs together) ==
+  CSI records from our TXs: 978, lost over the air: 23 (2.3 %), queue drops: 0, missing seq: 0, queue high-water: 0/64
+  frames from other devices on the link channel: 0/s
+  TX1: CSI records 0, lost over the air 0 (0.0 %), missing seq 0
+  TX2: CSI records 0, lost over the air 0 (0.0 %), missing seq 0
+  TX3: CSI records 978, lost over the air 23 (2.3 %), missing seq 0
+
+== CSI stream from TX3 (20.0 s) ==
+  packets: 978  ->  48.9/s (expected 50)
+  packet loss from seq gaps: 2.30 %  (978 of 1001)   TX reboots seen: 0
+  RSSI: mean -50.3 dBm, std 0.5, range -51..-49; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   CSI length 256 bytes: 100.0 %   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 20.47 ms, std 3.25 ms, max 41.9 ms
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26; '·' = invalid):
+    -26 ▇▇▇█▇███▇▇█▇▇▆▅▅▅▄▅▄▄▄▄▄▄▄ | ·▃▃▂▂▂▂▂▁▁▂▁▁▁▁▂▂▂▂▁▂▁▁▂▁▁ +26
+  temporal variation (median over subcarriers, per-packet normalised): 0.028   <- compare: everyone still vs. someone walking between the boards
+
+  serial link: 0 of 1074 lines failed the checksum (0.00 %), malformed CSI after checksum: 0
+  TXs heard: TX3   not heard: TX1, TX2
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  PASS  TX3: packet rate 48.9/s >= 45/s
+  PASS  TX3: sequence number present in 100.0 % of packets
+  PASS  TX3: packet loss 2.30 % < 5 %
+  PASS  TX3: TX did not reboot during the capture (0 reboots)
+  PASS  TX3: HT 20 MHz frames 100.0 % >= 99 %
+  PASS  TX3: CSI length 256 bytes (LLTF + HT-LTF) in 100.0 % >= 99 %
+  PASS  malformed CSI lines: 0
+  PASS  serial corruption 0.00 % <= 0.5 % of lines
+
+RESULT: PASS

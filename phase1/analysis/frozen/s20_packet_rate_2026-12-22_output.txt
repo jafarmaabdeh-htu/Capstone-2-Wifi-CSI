@@ -1,0 +1,70 @@
+S20: the 2026-12-21 recording thinned (median over the phases [lowest, highest]); 6 room walks, 6 standing and 6 sitting steps; nobody home 15 windows of 50 s and 12 of 70 s
+
+| Measure | way | 98/s | 49/s | 33/s | 24/s | 10/s |
+|---|---|---|---|---|---|---|
+| fast nobody | A | -0.013 | -0.008 | +0.015 | -0.004 | -0.001 |
+| fast nobody | B | -0.013 | -0.019 | -0.006 | -0.036 | -0.099 |
+| fast standing | A | -0.005 | +0.012 | +0.045 | +0.041 | +0.076 |
+| fast standing | B | -0.005 | -0.014 | -0.004 | -0.028 | -0.090 |
+| fast walking | A | +0.333 | +0.279 | +0.217 | +0.154 | +0.207 |
+| fast walking | B | +0.333 | +0.220 | +0.121 | +0.032 | -0.034 |
+| walking called walking at 0.05 | A | 6 | 6 | 6 | 6 | 6 |
+| walking called walking at 0.05 | B | 6 | 6 | 5 [5, 6] | 2.5 [1, 3] | 0 |
+| standing called still at 0.05 | A | 6 | 5.5 [5, 6] | 3 [3, 4] | 3.5 [3, 4] | 2 [1, 3] |
+| standing called still at 0.05 | B | 6 | 6 | 6 | 6 | 6 |
+| walking vs standing AUC | A | 1.00 | 1.00 [1.00, 1.00] | 0.97 [0.97, 0.97] | 0.94 [0.94, 1.00] | 1.00 [0.97, 1.00] |
+| walking vs standing AUC | B | 1.00 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [0.97, 1.00] | 1.00 [0.94, 1.00] |
+| best cut, balanced accuracy | A | 1.00 | 1.00 [1.00, 1.00] | 0.92 [0.92, 0.92] | 0.92 [0.92, 1.00] | 1.00 [0.92, 1.00] |
+| best cut, balanced accuracy | B | 1.00 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [0.92, 1.00] | 1.00 [0.92, 1.00] |
+| sitting plain AUC | both | 0.83 | 0.69 [0.46, 0.93] | 0.69 [0.48, 0.72] | 0.54 [0.31, 0.74] | 0.50 [0.28, 0.63] |
+| sitting plain m (dB) | both | -18.3 | +nan [+nan, +nan] | +nan [+nan, +nan] | +nan [+nan, +nan] | +nan [+nan, +nan] |
+| standing plain AUC | both | 1.00 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [0.98, 1.00] |
+| standing plain m (dB) | both | +0.2 | -2.1 [-2.2, -2.0] | -4.0 [-4.0, -3.7] | -4.8 [-5.0, -4.6] | -9.1 [-9.8, -8.4] |
+| sitting projection AUC | both | 1.00 | 0.89 [0.85, 0.93] | 0.91 [0.89, 0.91] | 0.82 [0.63, 0.94] | 0.70 [0.39, 0.93] |
+| sitting projection m (dB) | both | -6.6 | -10.1 [-10.5, -9.8] | -12.1 [-13.1, -10.4] | -14.3 [-19.2, -11.7] | -15.2 [-21.5, -14.2] |
+| standing projection AUC | both | 1.00 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] |
+| standing projection m (dB) | both | +6.1 | +4.5 [+4.2, +4.7] | +3.2 [+3.0, +3.4] | +2.5 [+2.3, +3.0] | -0.2 [-0.5, +0.1] |
+| J1b-z walking called walking | A | 6 | 6 | 6 | 6 | 6 |
+| J1b-z walking called walking | B | 6 | 6 | 5 [5, 6] | 2.5 [1, 3] | 0 |
+| J1b-z standing present | A | 6 | 6 | 6 | 6 | 4 [4, 5] |
+| J1b-z standing present | B | 6 | 6 | 6 | 6 | 4 [4, 5] |
+| J1b-z false alarms (nobody, 50 s) | A | 0 | 0 | 0 [0, 3] | 0 | 0 |
+| J1b-z false alarms (nobody, 50 s) | B | 0 | 0 | 2 [1, 4] | 0 | 0 |
+| room of a walker (strongest board) | A | 6 | 6 | 6 | 5 [5, 6] | 5 [4, 6] |
+| room of a walker (strongest board) | B | 6 | 6 | 6 | 4.5 [4, 5] | 4 [4, 5] |
+| noticed within 2 s: walking | A | 10 | 0 | 0 | 0 | 0 |
+| noticed within 2 s: walking | B | 10 | 11.5 [10, 13] | 11 [10, 12] | 10.5 [6, 11] | 5 [3, 6] |
+| noticed within 2 s: standing | A | 0 | 0 | 0 | 0 | 0 |
+| noticed within 2 s: standing | B | 0 | 1 [0, 2] | 0 | 0.5 [0, 1] | 0.5 [0, 1] |
+| false alarm within 2 s | A | 0.6 % | 0.0 % | 0.0 % | 0.0 % | 0.0 % |
+| false alarm within 2 s | B | 0.6 % | 1.2 % | 1.2 % | 1.2 % | 1.2 % |
+| noticed within 6 s: walking | A | 18 | 18 | 18 [17, 18] | 17.5 [17, 18] | 16 [14, 17] |
+| noticed within 6 s: walking | B | 18 | 18 | 18 | 17.5 [17, 18] | 17 [16, 18] |
+| noticed within 6 s: standing | A | 18 | 15.5 [15, 16] | 15 [15, 16] | 13 [12, 13] | 8 [7, 10] |
+| noticed within 6 s: standing | B | 18 | 15.5 [15, 16] | 15 | 13 [12, 13] | 8 [7, 10] |
+| false alarm within 6 s | A | 3.0 % | 3.0 % | 2.2 % | 1.5 % | 1.5 % |
+| false alarm within 6 s | B | 3.0 % | 3.0 % | 3.0 % | 3.0 % | 3.0 % |
+| noticed within 10 s: walking | A | 18 | 18 | 18 | 18 | 17 [15, 18] |
+| noticed within 10 s: walking | B | 18 | 18 | 18 | 18 | 17.5 [15, 18] |
+| noticed within 10 s: standing | A | 18 | 17 | 16 [15, 17] | 16.5 [15, 18] | 13 [10, 15] |
+| noticed within 10 s: standing | B | 18 | 17 | 16 [14, 17] | 16.5 [15, 18] | 13 [11, 15] |
+| false alarm within 10 s | A | 2.5 % | 2.5 % | 2.5 % | 2.5 % | 1.2 % |
+| false alarm within 10 s | B | 2.5 % | 2.5 % | 2.5 % | 2.5 % | 2.5 % |
+| noticed within 20 s: walking | A | 18 | 18 | 18 | 18 | 18 [17, 18] |
+| noticed within 20 s: walking | B | 18 | 18 | 18 | 18 | 18 |
+| noticed within 20 s: standing | A | 18 | 18 | 18 [17, 18] | 17 [16, 18] | 13 [11, 15] |
+| noticed within 20 s: standing | B | 18 | 18 | 18 [17, 18] | 17.5 [16, 18] | 13.5 [11, 16] |
+| false alarm within 20 s | A | 5.1 % | 5.1 % | 5.1 % | 5.1 % | 5.1 % |
+| false alarm within 20 s | B | 5.1 % | 3.8 % | 5.1 % | 5.1 % | 5.1 % |
+| noticed within 30 s: walking | A | 18 | 18 | 18 | 18 | 18 |
+| noticed within 30 s: walking | B | 18 | 18 | 18 | 18 | 18 |
+| noticed within 30 s: standing | A | 18 | 18 | 18 | 18 | 16.5 [15, 18] |
+| noticed within 30 s: standing | B | 18 | 18 | 18 | 18 | 15 [14, 17] |
+| false alarm within 30 s | A | 7.4 % | 7.4 % | 7.4 % | 7.4 % | 7.4 % |
+| false alarm within 30 s | B | 7.4 % | 7.4 % | 7.4 % | 7.4 % | 7.4 % |
+
+the scaling of the slow measures' S/N m with the rate (fit of the medians: m in dB against 10 log10 of the rate; slope 1 = in proportion to the rate, as white noise would give)
+  sitting projection m (dB): slope 0.89 over 10-98/s (between 33 and 98/s: 1.16); at 98/s -6.6 dB; EXTRAPOLATED to 250/s: -3.8 dB (+2.8 dB), assuming the noise stays white, loss does not rise, and the link carries the rate
+  sitting plain m (dB): too few finite points
+  standing projection m (dB): slope 0.64 over 10-98/s (between 33 and 98/s: 0.61); at 98/s +6.1 dB; EXTRAPOLATED to 250/s: +8.9 dB (+2.7 dB), assuming the noise stays white, loss does not rise, and the link carries the rate
+  standing plain m (dB): slope 0.93 over 10-98/s (between 33 and 98/s: 0.86); at 98/s +0.2 dB; EXTRAPOLATED to 250/s: +4.3 dB (+4.1 dB), assuming the noise stays white, loss does not rise, and the link carries the rate

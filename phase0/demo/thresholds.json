@@ -1,0 +1,53 @@
+{
+  "description": "Motion-demo thresholds. 'latest' is used with --use-saved; every calibration is appended to 'history'.",
+  "history": [
+    {
+      "saved_at": "2026-12-08",
+      "source": "calibration (demo run 1: 5 s at start-up)",
+      "room": "A",
+      "window_s": 1.0,
+      "calib_s": 5.0,
+      "still_median": 0.05,
+      "still_p95": 0.105,
+      "threshold_on": 0.21,
+      "threshold_off": 0.147,
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.2.0",
+      "channel": "11",
+      "log": "2026-12-08_18_demo_run1.log",
+      "note": "The threshold actually used in run 1. Calibration caught some movement (scores up to 0.12), so it is on the high side: walking scored a median of 0.222 and only just cleared it."
+    },
+    {
+      "saved_at": "2026-12-08",
+      "source": "offline: 67 s seated stretch at the end of demo run 1, same rule (2 x 95th percentile)",
+      "room": "A",
+      "window_s": 1.0,
+      "calib_s": 67.0,
+      "still_median": 0.028,
+      "still_p95": 0.071,
+      "threshold_on": 0.142,
+      "threshold_off": 0.099,
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.2.0",
+      "channel": "11",
+      "log": "2026-12-08_18_demo_run1.log",
+      "note": "Recommended for future runs in this room and board placement: estimated from far more still data than the 5 s calibration. Not yet tested live. In run 1, the highest seated score was 0.133 and the median while walking 0.222."
+    }
+  ],
+  "latest": {
+    "saved_at": "2026-12-08",
+    "source": "offline: 67 s seated stretch at the end of demo run 1, same rule (2 x 95th percentile)",
+    "room": "A",
+    "window_s": 1.0,
+    "calib_s": 67.0,
+    "still_median": 0.028,
+    "still_p95": 0.071,
+    "threshold_on": 0.142,
+    "threshold_off": 0.099,
+    "rx_board_mac": "88:13:bf:00:26:28",
+    "rx_fw": "0.2.0",
+    "channel": "11",
+    "log": "2026-12-08_18_demo_run1.log",
+    "note": "Recommended for future runs in this room and board placement: estimated from far more still data than the 5 s calibration. Not yet tested live. In run 1, the highest seated score was 0.133 and the median while walking 0.222."
+  }
+}

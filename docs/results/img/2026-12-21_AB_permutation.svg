@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="424" viewBox="0 0 860 480" font-family="Helvetica, Arial, sans-serif">
+<rect width="860" height="480" fill="white"/>
+<text x="370.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Permutation importance: one link or family shuffled</text>
+
+
+
+
+
+<line x1="70" y1="381.0" x2="670" y2="381.0" stroke="#eee"/><text x="64" y="385.0" text-anchor="end" font-size="11">0</text>
+<line x1="70" y1="293.0" x2="670" y2="293.0" stroke="#eee"/><text x="64" y="297.0" text-anchor="end" font-size="11">10</text>
+<line x1="70" y1="205.0" x2="670" y2="205.0" stroke="#eee"/><text x="64" y="209.0" text-anchor="end" font-size="11">20</text>
+<line x1="70" y1="117.0" x2="670" y2="117.0" stroke="#eee"/><text x="64" y="121.0" text-anchor="end" font-size="11">30</text>
+<rect x="70" y="40" width="600" height="385" fill="none" stroke="#999"/>
+<text x="370.0" y="466" text-anchor="middle" font-size="12"></text>
+<text transform="translate(16,232.5) rotate(-90)" text-anchor="middle" font-size="12">drop in window accuracy (points)</text>
+<rect x="77.8" y="244.6" width="6.9" height="136.4" fill="#0072B2" opacity="0.85"/>
+<rect x="152.8" y="136.5" width="6.9" height="244.5" fill="#0072B2" opacity="0.85"/>
+<rect x="227.8" y="57.6" width="6.9" height="323.4" fill="#0072B2" opacity="0.85"/>
+<rect x="85.3" y="208.3" width="6.9" height="172.7" fill="#56B4E9" opacity="0.85"/>
+<rect x="160.3" y="103.8" width="6.9" height="277.2" fill="#56B4E9" opacity="0.85"/>
+<rect x="235.3" y="65.6" width="6.9" height="315.4" fill="#56B4E9" opacity="0.85"/>
+<rect x="92.8" y="285.1" width="6.9" height="95.9" fill="#009E73" opacity="0.85"/>
+<rect x="167.8" y="169.6" width="6.9" height="211.4" fill="#009E73" opacity="0.85"/>
+<rect x="242.8" y="144.2" width="6.9" height="236.8" fill="#009E73" opacity="0.85"/>
+<rect x="100.3" y="215.8" width="6.9" height="165.2" fill="#E6B800" opacity="0.85"/>
+<rect x="175.3" y="83.1" width="6.9" height="297.9" fill="#E6B800" opacity="0.85"/>
+<rect x="250.3" y="66.6" width="6.9" height="314.4" fill="#E6B800" opacity="0.85"/>
+<rect x="107.8" y="345.4" width="6.9" height="35.6" fill="#882255" opacity="0.85"/>
+<rect x="182.8" y="253.9" width="6.9" height="127.1" fill="#882255" opacity="0.85"/>
+<rect x="257.8" y="325.1" width="6.9" height="55.9" fill="#882255" opacity="0.85"/>
+<rect x="115.3" y="282.8" width="6.9" height="98.2" fill="#CC79A7" opacity="0.85"/>
+<rect x="190.3" y="232.7" width="6.9" height="148.3" fill="#CC79A7" opacity="0.85"/>
+<rect x="265.3" y="265.7" width="6.9" height="115.3" fill="#CC79A7" opacity="0.85"/>
+<rect x="122.8" y="363.5" width="6.9" height="17.5" fill="#7F7F7F" opacity="0.85"/>
+<rect x="197.8" y="172.4" width="6.9" height="208.7" fill="#7F7F7F" opacity="0.85"/>
+<rect x="272.8" y="191.8" width="6.9" height="189.2" fill="#7F7F7F" opacity="0.85"/>
+<rect x="130.3" y="242.8" width="6.9" height="138.2" fill="#DDDDDD" opacity="0.85"/>
+<rect x="205.3" y="195.5" width="6.9" height="185.5" fill="#DDDDDD" opacity="0.85"/>
+<rect x="280.3" y="241.7" width="6.9" height="139.3" fill="#DDDDDD" opacity="0.85"/>
+<rect x="355.3" y="381.0" width="6.9" height="7.2" fill="#DDDDDD" opacity="0.85"/>
+<rect x="430.3" y="206.0" width="6.9" height="175.0" fill="#DDDDDD" opacity="0.85"/>
+<rect x="580.3" y="164.5" width="6.9" height="216.5" fill="#DDDDDD" opacity="0.85"/>
+<rect x="655.3" y="381.0" width="6.9" height="0.2" fill="#DDDDDD" opacity="0.85"/>
+<text x="107.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">TX1</text>
+<text x="182.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">TX2</text>
+<text x="257.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">TX3</text>
+<text x="332.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">motion</text>
+<text x="407.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">band</text>
+<text x="407.5" y="454.0" font-size="11" fill="#333" text-anchor="middle">CV</text>
+<text x="482.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">static</text>
+<text x="557.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">slow</text>
+<text x="632.5" y="441.0" font-size="11" fill="#333" text-anchor="middle">motion vs</text>
+<text x="632.5" y="454.0" font-size="11" fill="#333" text-anchor="middle">still</text>
+<rect x="687" y="46" width="12" height="12" fill="#0072B2"/><text x="708" y="56" font-size="11">T1 walk-out: LDA P</text>
+<rect x="687" y="66" width="12" height="12" fill="#56B4E9"/><text x="708" y="76" font-size="11">T1 walk-out: centroid slow</text>
+<rect x="687" y="86" width="12" height="12" fill="#009E73"/><text x="708" y="96" font-size="11">T1 session-out: LDA P</text>
+<rect x="687" y="106" width="12" height="12" fill="#E6B800"/><text x="708" y="116" font-size="11">T1 session-out: centroid slow</text>
+<rect x="687" y="126" width="12" height="12" fill="#882255"/><text x="708" y="136" font-size="11">T3: LDA slow</text>
+<rect x="687" y="146" width="12" height="12" fill="#CC79A7"/><text x="708" y="156" font-size="11">T3: k-NN slow</text>
+<rect x="687" y="166" width="12" height="12" fill="#7F7F7F"/><text x="708" y="176" font-size="11">T4: LDA slow</text>
+<rect x="687" y="186" width="12" height="12" fill="#DDDDDD"/><text x="708" y="196" font-size="11">T4: MLP 33</text>
+</svg>

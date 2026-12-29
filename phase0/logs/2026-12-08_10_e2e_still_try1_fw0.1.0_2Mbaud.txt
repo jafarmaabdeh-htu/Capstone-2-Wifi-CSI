@@ -1,0 +1,49 @@
+== Board ==
+  fw=csi_rx, ver=0.1.0, idf=v5.5.6, board_mac=88:13:bf:00:26:28, tx_mac=1a:00:00:00:00:01, channel=11, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, format=CSI1, country=01, country_channels=1-11
+  survey_aps_found=20
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    6    -45 dBm     2
+   2    0          -     0
+   3    0          -     0
+   4    0          -     0
+   5    2    -48 dBm     0
+   6    1    -73 dBm     0
+   7    0          -     0
+   8    2    -54 dBm     1
+   9    2    -57 dBm     1
+  10    2    -58 dBm     0
+  11    5    -66 dBm     0   <- link channel
+  12    0          -     0
+  13    0          -     0
+
+== RX device counters (last STAT line) ==
+  CSI records from our TX: 1959, lost (seq gaps): 41, queue drops: 0, missing seq: 0, queue high-water: 1/64
+  frames from other devices on the link channel: 8/s
+
+== CSI stream (20.0 s) ==
+  packets: 1782  ->  89.0/s (expected 100)
+  packet loss from seq gaps: 11.08 %  (1782 of 2004)   TX reboots seen: 0
+  RSSI: mean -45.8 dBm, std 2.2, range -52..-41; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   CSI length 256 bytes: 100.0 %   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 11.24 ms, std 6.71 ms, max 46.2 ms
+  malformed CSI lines: 181
+
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26):
+    -26 ▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▅▅▅▅▅▅▆ | ▁▆▆▆▆▆▆▆▆▆▇▇▇▇▇███████████ +26
+  temporal variation (per-packet normalised): 0.130   <- compare: everyone still vs. someone walking between the boards
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  FAIL  packet rate 89.0/s >= 90/s
+  PASS  sequence number present in 100.0 % of packets
+  FAIL  packet loss 11.08 % < 5 %
+  PASS  TX did not reboot during the capture (0 reboots)
+  PASS  HT 20 MHz frames 100.0 % >= 99 %
+  PASS  CSI length 256 bytes (LLTF + HT-LTF) in 100.0 % >= 99 %
+  FAIL  malformed lines 181 <= 1 % of 1782
+
+RESULT: FAIL

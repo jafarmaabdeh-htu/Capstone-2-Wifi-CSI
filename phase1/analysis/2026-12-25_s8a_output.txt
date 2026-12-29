@@ -1,0 +1,180 @@
+S8a. THE WHOLE OUTPUT FLOW (exploratory; plan 1bf7236): V1 at L from main step 2 -> moving if best fast > 0.05 -> strongest board's room -> distance class from the named room's own board (DM windows: levels of the other rounds) -> still windows carry room and class
+
+=== L = 10 s: V1 line from main step 2 (531 windows of 10 s every 1 s): best fast > 0.0351 or best slow > 0.1862
+  group          windows  present  moving  still  room right (moving)  class right (room right)  FULL ANSWER right
+  DM r1-3            144  144/144 (1.00)     140      4       122/140 (0.87)             70/122 (0.57)  70/144 (0.49)
+  DM r4 moving        36   36/36 (1.00)      36      0         30/36 (0.83)              29/30 (0.97)  29/36 (0.81)
+  DM r4 still         36   32/36 (0.89)       2     30           1/2 (0.50)                0/1 (0.00)  14/36 (0.39)
+  DW                  48   45/48 (0.94)      26     19         24/26 (0.92)                         -  24/48 (0.50)
+  PM_sit              36   22/36 (0.61)       3     19           2/3 (0.67)                         -   9/36 (0.25)
+  PM_lie              36   14/36 (0.39)       2     12           0/2 (0.00)                         -   0/36 (0.00)
+  Empty               36    0/36 (0.00)       0      0                    -                         -  36/36 (1.00)
+  S8c, round 4's still windows: present by V1 32/36 (0.89), by J1b-z 36/36 (1.00); carried room and class right 14/36 (0.39); full answer right 14/36 (0.39)
+    per step, still 10 s windows called present: DM4_C1 6/6; DM4_A2 6/6; DM4_C3 2/6; DM4_C2 6/6; DM4_A1 6/6; DM4_A3 6/6
+  Empty windows called present: V1 0/36 (0.00), J1b-z 0/36 (0.00)
+  secondary, set-up-walk cuts for Rooms A and C (DM windows of Rooms A and C): full answer right 100/180 (0.56) (leave-one-round-out levels on the same windows: 102/180 (0.57))
+  per step, most frequent full answer: DM r1-3 14/24; Empty 3/3; DM r4 moving 5/6; DM r4 still 2/6; DW 4/4; PM_sit 0/1; PM_lie 0/1
+    DM1_A1: A1 moving (right)
+    DM1_A3: C3 moving (wrong; truth A3 moving)
+    DM1_C3: C3 moving (right)
+    DM1_C1: C2 moving (wrong; truth C1 moving)
+    DM1_A2: A2 moving (right)
+    DM1_C2: C3 moving (wrong; truth C2 moving)
+    DM1_B2: B2 moving (right)
+    DM1_B3: B3 moving (right)
+    DM1_B1: B2 moving (wrong; truth B1 moving)
+    DM2_A3: A3 moving (right)
+    DM2_C1: C1 moving (right)
+    DM2_A2: A2 moving (right)
+    DM2_C3: C3 moving (right)
+    DM2_A1: A1 moving (right)
+    DM2_C2: C1 moving (wrong; truth C2 moving)
+    DM2_B2: B1 moving (wrong; truth B2 moving)
+    DM2_B1: C2 moving (wrong; truth B1 moving)
+    DM2_B3: B2 moving (wrong; truth B3 moving)
+    DM_E1: empty (right)
+    DM3_C3: C3 moving (right)
+    DM3_A3: A3 moving (right)
+    DM3_C1: C2 moving (wrong; truth C1 moving)
+    DM3_A1: A1 moving (right)
+    DM3_C2: C1 moving (wrong; truth C2 moving)
+    DM3_A2: A2 moving (right)
+    DM4_C1/moving: C1 moving (right)
+    DM4_C1/still: C1 still (right)
+    DM4_A2/moving: A2 moving (right)
+    DM4_A2/still: A3 still (wrong; truth A2 still)
+    DM4_C3/moving: C3 moving (right)
+    DM4_C3/still: empty (wrong; truth C3 still)
+    DM4_C2/moving: C2 moving (right)
+    DM4_C2/still: C1 still (wrong; truth C2 still)
+    DM4_A1/moving: A1 moving (right)
+    DM4_A1/still: A1 still (right)
+    DM4_A3/moving: C3 moving (wrong; truth A3 moving)
+    DM4_A3/still: C3 still (wrong; truth A3 still)
+    DM_E2: empty (right)
+    DW_A_long: A2 moving (right)
+    DW_A_short: A2 moving (right)
+    DW_C_long: C2 moving (right)
+    DW_C_short: C2 moving (right)
+    PM_sit: empty (wrong; truth Room B, present)
+    PM_lie: empty (wrong; truth Room B, present)
+    PM_E: empty (right)
+  wrong answers by the first stage that failed: DM r1-3: distance 52, room 18, activity (called still) 4; DM r4 still: distance 11, room 5, presence (called empty) 4, activity (called moving) 2; DM r4 moving: room 6, distance 1; DW: activity (called still) 19, presence (called empty) 3, room 2; PM_sit: presence (called empty) 14, room (Room C) 13; PM_lie: presence (called empty) 22, room (Room C) 12, room (none carried) 2
+  every window's answer in the user's format: phase1/analysis/2026-12-25_s8a_windows_L10.tsv
+  confusion, DM moving windows (true room+mark -> answer): A1->A1 moving: 20, A1->A2 moving: 3, A1->B2 moving: 1, A2->A1 moving: 2, A2->A2 moving: 19, A2->B3 moving: 2, A2->C2 moving: 1, A3->A3 moving: 9, A3->A3 still: 3, A3->C3 moving: 12, B1->B2 moving: 7, B1->C2 moving: 5, B2->B1 moving: 5, B2->B2 moving: 4, B2->B3 moving: 2, B2->C2 moving: 1, B3->B2 moving: 3, B3->B3 moving: 7, B3->C3 moving: 2, C1->C1 moving: 12, C1->C2 moving: 11, C1->C3 moving: 1, C2->C1 moving: 12, C2->C2 moving: 5, C2->C3 moving: 7, C3->C3 moving: 23, C3->still, room unknown: 1
+
+=== L = 30 s: V1 line from main step 2 (171 windows of 30 s every 3 s): best fast > 0.0109 or best slow > 0.0914
+  group          windows  present  moving  still  room right (moving)  class right (room right)  FULL ANSWER right
+  DM r1-3             48   48/48 (1.00)      48      0         44/48 (0.92)              29/44 (0.66)  29/48 (0.60)
+  DM r4 moving        12   12/12 (1.00)      12      0         10/12 (0.83)              10/10 (1.00)  10/12 (0.83)
+  DM r4 still         12   12/12 (1.00)       0     12                    -                         -  10/12 (0.83)
+  DW                  16   16/16 (1.00)       7      9           5/7 (0.71)                         -   5/16 (0.31)
+  PM_sit              12   10/12 (0.83)       0     10                    -                         -   0/12 (0.00)
+  PM_lie              12    9/12 (0.75)       0      9                    -                         -   0/12 (0.00)
+  Empty               12    0/12 (0.00)       0      0                    -                         -  12/12 (1.00)
+  S8c, round 4's still windows: present by V1 12/12 (1.00), by J1b-z 12/12 (1.00); carried room and class right 10/12 (0.83); full answer right 10/12 (0.83)
+  Empty windows called present: V1 0/12 (0.00), J1b-z 0/12 (0.00)
+  secondary, set-up-walk cuts for Rooms A and C (DM windows of Rooms A and C): full answer right 42/60 (0.70) (leave-one-round-out levels on the same windows: 44/60 (0.73))
+  per step, most frequent full answer: DM r1-3 14/24; Empty 3/3; DM r4 moving 5/6; DM r4 still 5/6; DW 2/4; PM_sit 0/1; PM_lie 0/1
+  wrong answers by the first stage that failed: DM r1-3: distance 15, room 4; DM r4 moving: room 2; DM r4 still: room 2; DW: activity (called still) 9, room 2; PM_sit: room (none carried) 10, presence (called empty) 2; PM_lie: room (none carried) 9, presence (called empty) 3
+  every window's answer in the user's format: phase1/analysis/2026-12-25_s8a_windows_L30.tsv
+  confusion, DM moving windows (true room+mark -> answer): A1->A1 moving: 8, A2->A2 moving: 8, A3->A3 moving: 4, A3->C3 moving: 4, B1->B2 moving: 2, B1->C2 moving: 2, B2->B1 moving: 2, B2->B2 moving: 2, B3->B2 moving: 1, B3->B3 moving: 3, C1->C1 moving: 4, C1->C2 moving: 4, C2->C1 moving: 4, C2->C2 moving: 2, C2->C3 moving: 2, C3->C3 moving: 8
+
+=== L = 60 s: V1 line from main step 2 (81 windows of 60 s every 6 s): best fast > 0.0012 or best slow > 0.0906
+  group          windows  present  moving  still  room right (moving)  class right (room right)  FULL ANSWER right
+  DM r1-3             24   24/24 (1.00)      24      0         22/24 (0.92)              15/22 (0.68)  15/24 (0.62)
+  DM r4 moving         6     6/6 (1.00)       6      0           5/6 (0.83)                5/5 (1.00)    5/6 (0.83)
+  DM r4 still          6     6/6 (1.00)       0      6                    -                         -    5/6 (0.83)
+  DW                   8     8/8 (1.00)       1      7           1/1 (1.00)                         -    1/8 (0.12)
+  PM_sit               6     6/6 (1.00)       0      6                    -                         -    0/6 (0.00)
+  PM_lie               6     6/6 (1.00)       0      6                    -                         -    0/6 (0.00)
+  Empty                6     0/6 (0.00)       0      0                    -                         -    6/6 (1.00)
+  S8c, round 4's still windows: present by V1 6/6 (1.00), by J1b-z 6/6 (1.00); carried room and class right 5/6 (0.83); full answer right 5/6 (0.83)
+  Empty windows called present: V1 0/6 (0.00), J1b-z 0/6 (0.00)
+  secondary, set-up-walk cuts for Rooms A and C (DM windows of Rooms A and C): full answer right 20/30 (0.67) (leave-one-round-out levels on the same windows: 22/30 (0.73))
+  per step, most frequent full answer: DM r1-3 15/24; Empty 3/3; DM r4 moving 5/6; DM r4 still 5/6; DW 1/4; PM_sit 0/1; PM_lie 0/1
+    DM1_A1: A1 moving (right)
+    DM1_A3: C3 moving (wrong; truth A3 moving)
+    DM1_C3: C3 moving (right)
+    DM1_C1: C2 moving (wrong; truth C1 moving)
+    DM1_A2: A2 moving (right)
+    DM1_C2: C3 moving (wrong; truth C2 moving)
+    DM1_B2: B1 moving (wrong; truth B2 moving)
+    DM1_B3: B3 moving (right)
+    DM1_B1: B2 moving (wrong; truth B1 moving)
+    DM2_A3: A3 moving (right)
+    DM2_C1: C1 moving (right)
+    DM2_A2: A2 moving (right)
+    DM2_C3: C3 moving (right)
+    DM2_A1: A1 moving (right)
+    DM2_C2: C1 moving (wrong; truth C2 moving)
+    DM2_B2: B2 moving (right)
+    DM2_B1: C2 moving (wrong; truth B1 moving)
+    DM2_B3: B3 moving (right)
+    DM_E1: empty (right)
+    DM3_C3: C3 moving (right)
+    DM3_A3: A3 moving (right)
+    DM3_C1: C2 moving (wrong; truth C1 moving)
+    DM3_A1: A1 moving (right)
+    DM3_C2: C1 moving (wrong; truth C2 moving)
+    DM3_A2: A2 moving (right)
+    DM4_C1/moving: C1 moving (right)
+    DM4_C1/still: C1 still (right)
+    DM4_A2/moving: A2 moving (right)
+    DM4_A2/still: A2 still (right)
+    DM4_C3/moving: C3 moving (right)
+    DM4_C3/still: C3 still (right)
+    DM4_C2/moving: C2 moving (right)
+    DM4_C2/still: C2 still (right)
+    DM4_A1/moving: A1 moving (right)
+    DM4_A1/still: A1 still (right)
+    DM4_A3/moving: C3 moving (wrong; truth A3 moving)
+    DM4_A3/still: C3 still (wrong; truth A3 still)
+    DM_E2: empty (right)
+    DW_A_long: still, room unknown (wrong; truth A moving)
+    DW_A_short: still, room unknown (wrong; truth A moving)
+    DW_C_long: C3 moving (right)
+    DW_C_short: still, room unknown (wrong; truth C moving)
+    PM_sit: still, room unknown (wrong; truth Room B, present)
+    PM_lie: still, room unknown (wrong; truth Room B, present)
+    PM_E: empty (right)
+  wrong answers by the first stage that failed: DM r1-3: distance 7, room 2; DM r4 moving: room 1; DM r4 still: room 1; DW: activity (called still) 7; PM_sit: room (none carried) 6; PM_lie: room (none carried) 6
+  every window's answer in the user's format: phase1/analysis/2026-12-25_s8a_windows_L60.tsv
+  the 60 s windows, in the user's format (truth -> answer):
+    DM1_A1      0- 60 s  Room A · moving · very close -> Room A · moving · very close
+    DM1_A3      0- 60 s  Room A · moving · far        -> Room C · moving · far   [wrong: room]
+    DM1_C3      0- 60 s  Room C · moving · far        -> Room C · moving · far
+    DM1_C1      0- 60 s  Room C · moving · very close -> Room C · moving · close   [wrong: distance]
+    DM1_A2      0- 60 s  Room A · moving · close      -> Room A · moving · close
+    DM1_C2      0- 60 s  Room C · moving · close      -> Room C · moving · far   [wrong: distance]
+    DM1_B2      0- 60 s  Room B · moving · close      -> Room B · moving · very close   [wrong: distance]
+    DM1_B3      0- 60 s  Room B · moving · far        -> Room B · moving · far
+    DM1_B1      0- 60 s  Room B · moving · very close -> Room B · moving · close   [wrong: distance]
+    DM2_A3      0- 60 s  Room A · moving · far        -> Room A · moving · far
+    DM2_C1      0- 60 s  Room C · moving · very close -> Room C · moving · very close
+    DM2_A2      0- 60 s  Room A · moving · close      -> Room A · moving · close
+    DM2_C3      0- 60 s  Room C · moving · far        -> Room C · moving · far
+    DM2_A1      0- 60 s  Room A · moving · very close -> Room A · moving · very close
+    DM2_C2      0- 60 s  Room C · moving · close      -> Room C · moving · very close   [wrong: distance]
+    DM2_B2      0- 60 s  Room B · moving · close      -> Room B · moving · close
+    DM2_B1      0- 60 s  Room B · moving · very close -> Room C · moving · close   [wrong: room]
+    DM2_B3      0- 60 s  Room B · moving · far        -> Room B · moving · far
+    DM3_C3      0- 60 s  Room C · moving · far        -> Room C · moving · far
+    DM3_A3      0- 60 s  Room A · moving · far        -> Room A · moving · far
+    DM3_C1      0- 60 s  Room C · moving · very close -> Room C · moving · close   [wrong: distance]
+    DM3_A1      0- 60 s  Room A · moving · very close -> Room A · moving · very close
+    DM3_C2      0- 60 s  Room C · moving · close      -> Room C · moving · very close   [wrong: distance]
+    DM3_A2      0- 60 s  Room A · moving · close      -> Room A · moving · close
+    DM4_C1      0- 60 s  Room C · moving · very close -> Room C · moving · very close
+    DM4_C1     60-120 s  Room C · still · very close -> Room C · still · very close (carried)
+    DM4_A2      0- 60 s  Room A · moving · close      -> Room A · moving · close
+    DM4_A2     60-120 s  Room A · still · close      -> Room A · still · close (carried)
+    DM4_C3      0- 60 s  Room C · moving · far        -> Room C · moving · far
+    DM4_C3     60-120 s  Room C · still · far        -> Room C · still · far (carried)
+    DM4_C2      0- 60 s  Room C · moving · close      -> Room C · moving · close
+    DM4_C2     60-120 s  Room C · still · close      -> Room C · still · close (carried)
+    DM4_A1      0- 60 s  Room A · moving · very close -> Room A · moving · very close
+    DM4_A1     60-120 s  Room A · still · very close -> Room A · still · very close (carried)
+    DM4_A3      0- 60 s  Room A · moving · far        -> Room C · moving · far   [wrong: room]
+    DM4_A3     60-120 s  Room A · still · far        -> Room C · still · far (carried)   [wrong: room]
+  confusion, DM moving windows (true room+mark -> answer): A1->A1 moving: 4, A2->A2 moving: 4, A3->A3 moving: 2, A3->C3 moving: 2, B1->B2 moving: 1, B1->C2 moving: 1, B2->B1 moving: 1, B2->B2 moving: 1, B3->B3 moving: 2, C1->C1 moving: 2, C1->C2 moving: 2, C2->C1 moving: 2, C2->C2 moving: 1, C2->C3 moving: 1, C3->C3 moving: 4

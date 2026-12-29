@@ -1,0 +1,36 @@
+ROOM A BLIND SCORER, one board (yellow), 27 December 2026. The window: 30-100 s.
+  STAND_CUT from 21 December round 1: standing #4 0.7447, #29 0.6713, #30 0.8780; sitting #3 0.1933, #7 0.3601, #11 0.3448 -> cut 0.5157
+  HOUSE_CUT from 24 December's 30 DM steps (own board, 10-55 s): 0.2178
+  LINE -12.16 dB from 129 windows of 70 s (yellow: 24 December's four truly empty recordings and the session's baseline)
+  Room A set-up walk SW_A: 119 moving sub-windows; cuts 0.601 / 0.248
+  descriptive lines: 30 s -9.49 dB, 60 s -11.94 dB
+  serial   1: standing  | yellow: fast -0.018, proj dB +8.1
+  serial   2: standing  | yellow: fast -0.032, proj dB +4.3
+  serial   3: standing  | yellow: fast -0.043, proj dB +1.1
+  serial   4: walking · far / far (secondary far)  | yellow: fast +0.150, proj dB +10.4
+  serial   5: walking · near / close (secondary near)  | yellow: fast +0.591, proj dB +1.1
+  serial   6: walking · near / close (secondary near)  | yellow: fast +0.523, proj dB +0.6
+  serial   7: walking · near / close (secondary near)  | yellow: fast +0.502, proj dB -0.7
+  serial   8: empty  | yellow: fast -0.046, proj dB -40.0
+  serial   9: empty  | yellow: fast -0.052, proj dB -40.0
+  serial  10: walking · near / close (secondary near)  | yellow: fast +0.571, proj dB -0.6
+  serial  11: sitting  | yellow: fast -0.042, proj dB -7.9
+  serial  12: walking · near / close (secondary near)  | yellow: fast +0.532, proj dB +1.2
+  serial  13: walking · far / far (secondary far)  | yellow: fast +0.076, proj dB +0.1
+  serial  14: standing  | yellow: fast -0.025, proj dB +9.2
+  serial  15: empty  | yellow: fast -0.041, proj dB -40.0
+  serial  16: walking · far / far (secondary far)  | yellow: fast +0.090, proj dB -1.5
+  serial  17: sitting  | yellow: fast -0.043, proj dB -10.6
+  serial  18: walking · near / close (secondary near)  | yellow: fast +0.598, proj dB -0.5
+  serial  19: walking · far / far (secondary far)  | yellow: fast +0.077, proj dB -1.3
+  serial  20: standing  | yellow: fast -0.038, proj dB +1.6
+  serial  21: sitting  | yellow: fast -0.051, proj dB -5.4
+  serial  22: walking · far / far (secondary far)  | yellow: fast +0.094, proj dB -1.7
+  serial  23: standing  | yellow: fast -0.048, proj dB +4.0
+  serial  24: walking · near / close (secondary near)  | yellow: fast +0.547, proj dB +0.4
+  serial  25: empty  | yellow: fast -0.052, proj dB -40.0
+  serial  26: standing  | yellow: fast -0.040, proj dB +2.5
+  serial  27: empty  | yellow: fast -0.043, proj dB -14.2
+  serial  28: walking · near / close (secondary near)  | yellow: fast +0.507, proj dB -0.6
+
+wrote /Users/camel/Documents/University/CSIWifi/phase1/analysis/2026-12-27_roomA_answers.json: 28 answers. Commit it before the truth is joined.

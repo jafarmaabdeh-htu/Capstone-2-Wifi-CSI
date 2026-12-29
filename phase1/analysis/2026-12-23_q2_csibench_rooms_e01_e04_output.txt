@@ -1,0 +1,29 @@
+==============================================================================================================
+QUESTION 2 ON CSI-BENCH'S THREE-ROOM HOMES (three links per sample)
+==============================================================================================================
+  CSI-Bench rooms E01 2G             one person: 179 (107 scored), two people: 118
+      (i) strongest link  : one person's room 0.85, both rooms of two 0.98 (assignment (2, 1, 0))
+      (ii) ranks (H)      : one person's room 0.79, both rooms of two 0.81 (assignment (2, 1, 0))
+      (iii) upper bound, trained in the home: one person's room 0.96
+  CSI-Bench rooms E01 5G             one person: 178 (107 scored), two people: 119
+      (i) strongest link  : one person's room 0.84, both rooms of two 0.71 (assignment (2, 1, 0))
+      (ii) ranks (H)      : one person's room 0.84, both rooms of two 0.79 (assignment (2, 1, 0))
+      (iii) upper bound, trained in the home: one person's room 0.89
+  CSI-Bench rooms E03 2G             one person: 60 (36 scored), two people: 60
+      (i) strongest link  : one person's room 0.81, both rooms of two 0.05 (assignment (1, 2, 0))
+      (ii) ranks (H)      : one person's room 0.58, both rooms of two 0.48 (assignment (0, 1, 2))
+      (iii) upper bound, trained in the home: one person's room nan
+  CSI-Bench rooms E03 5G             one person: 60 (36 scored), two people: 60
+      (i) strongest link  : one person's room 0.58, both rooms of two 0.00 (assignment (1, 2, 0))
+      (ii) ranks (H)      : one person's room 0.64, both rooms of two 0.03 (assignment (1, 2, 0))
+      (iii) upper bound, trained in the home: one person's room nan
+  CSI-Bench rooms E04 2G             one person: 177 (106 scored), two people: 120
+      (i) strongest link  : one person's room 0.46, both rooms of two 0.86 (assignment (2, 1, 0))
+      (ii) ranks (H)      : one person's room 0.55, both rooms of two 0.79 (assignment (2, 1, 0))
+      (iii) upper bound, trained in the home: one person's room 0.96
+  CSI-Bench rooms E04 5G             one person: 177 (106 scored), two people: 116
+      (i) strongest link  : one person's room 0.58, both rooms of two 0.37 (assignment (2, 1, 0))
+      (ii) ranks (H)      : one person's room 0.62, both rooms of two 0.62 (assignment (2, 1, 0))
+      (iii) upper bound, trained in the home: one person's room 0.94
+
+  MEAN OVER HOMES (chance 0.33): (i) strongest link one 0.69 (6); (i) strongest link two 0.49 (6); (ii) ranks (H) one 0.67 (6); (ii) ranks (H) two 0.59 (6); (iii) upper bound 0.94 (4)

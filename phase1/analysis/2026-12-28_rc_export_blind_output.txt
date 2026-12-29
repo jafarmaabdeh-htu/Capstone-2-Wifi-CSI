@@ -1,0 +1,16 @@
+exported 14 trials under serial numbers, 2 given recordings (main 2, SW_A) from 1 session file(s) to /Users/camel/Documents/University/CSIWifi/phase1/export/blind_rc_roomA
+  not counted: BT_15: not recorded
+  not counted: BT_16: not recorded
+  not counted: BT_17: not recorded
+  not counted: BT_18: not recorded
+  not counted: BT_19: not recorded
+  not counted: BT_20: not recorded
+  not counted: BT_21: not recorded
+  not counted: BT_22: not recorded
+  not counted: BT_23: not recorded
+  not counted: BT_24: not recorded
+  not counted: BT_25: not recorded
+  not counted: BT_26: not recorded
+  not counted: BT_27: not recorded
+  not counted: BT_28: not recorded
+key (never read by the scorer): /Users/camel/Documents/University/CSIWifi/phase1/export/blind_rc_roomA_key/key.json

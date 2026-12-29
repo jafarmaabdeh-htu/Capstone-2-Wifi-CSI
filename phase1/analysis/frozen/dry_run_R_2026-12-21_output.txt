@@ -1,0 +1,28 @@
+====================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT. On a 100 a second recording the 'full' rate is 100 and the thinned 50.
+Block R (what a higher packet rate gives): 2026-12-21_223210_session.json
+====================================================================================================
+packets a second per row and link (orange / white / yellow), and loss from sequence gaps:
+  R1 (#1, baseline  empty): TX1 99/s, loss 0.9 %; TX2 99/s, loss 1.1 %; TX3 99/s, loss 1.4 %
+  R2 (#7, teach Room B sitting): TX1 99/s, loss 1.3 %; TX2 100/s, loss 0.4 %; TX3 99/s, loss 1.1 %
+  R3 (#30, teach Room B standing): TX1 99/s, loss 0.9 %; TX2 100/s, loss 0.2 %; TX3 100/s, loss 0.5 %
+  R4 (#16, teach Room B lying): TX1 97/s, loss 3.4 %; TX2 99/s, loss 1.1 %; TX3 98/s, loss 1.9 %
+  R5 (#27, teach Room B walking): TX1 99/s, loss 0.9 %; TX2 100/s, loss 0.4 %; TX3 100/s, loss 0.4 %
+  (dry run: R2 is too short for a window from 60 s; read from 30 s)
+  (dry run: R4 is too short for a window from 60 s; read from 30 s)
+
+white's slow measures, full rate against thinned to half (S/N m in dB; the two phases averaged in dB); paired difference per window:
+  R1 plain slow: no window with both r above 0 (3 left out)
+  R1 projection: no window with both r above 0 (3 left out)
+  R2 plain slow: no window with both r above 0 (1 left out)
+  R2 projection: +2.96 dB, 95 % interval -inf to +inf (1 windows; 0 left out); predicted +2.7 dB (range 1.9-3.5): NOT MET
+  R3 plain slow: +2.27 dB, 95 % interval +0.83 to +3.72 (2 windows; 0 left out); predicted +2.8 dB (range 1.9-3.5): MET
+  R3 projection: +1.36 dB, 95 % interval +0.85 to +1.87 (2 windows; 0 left out); predicted +1.9 dB (range 1.9-3.5): NOT MET
+  R4 plain slow: no window with both r above 0 (1 left out)
+  R4 projection: no window with both r above 0 (1 left out)
+
+lying (R4) against nobody home (R1), white's projection at the full rate: AUC 0.00: not found (below 0.80), as predicted
+walking (R5), white's fast statistic over 10-60 s (descriptive; the 0.05 cut belongs to 100 a second): full +0.368, thinned +0.288
+serial link over R: 2107654 CSI lines, 497 damaged or unknown (0.024 %, 250 an hour; at 300 lines a second on 2026-12-21 about 0.02 %, 225 an hour); the receiver's queue drops grew by 0 (STAT lines)
+
+DRY RUN ON OLD DATA. NOT A RESULT.

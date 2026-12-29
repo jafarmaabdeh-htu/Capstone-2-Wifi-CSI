@@ -1,0 +1,287 @@
+{
+  "description": "Room demo run (docs/demo_room.md). The raw stream is the .csi.txt file of the same name: '<unix time> <line>', '#' lines are marks.",
+  "started": "2026-12-20T00:14:37",
+  "updated": "2026-12-20T00:34:13",
+  "stopped": "2026-12-20T00:34:13",
+  "raw_file": "2026-12-20_001437_room_test.csi.txt",
+  "raw_lines": 84160,
+  "run_log": "room_demo_2026-12-20_001437.log",
+  "git": {
+    "commit": "9cd7213080a3f477082b38b4b53d4e38b6cb1d35",
+    "dirty": true
+  },
+  "doors": "closed",
+  "rooms": {
+    "1": "Room C",
+    "2": "Room B",
+    "3": "Room A"
+  },
+  "boards": {
+    "1": "orange",
+    "2": "white",
+    "3": "yellow"
+  },
+  "settings": {
+    "window": 1.0,
+    "calib": 10.0,
+    "k": 2.0,
+    "floor": 0.02,
+    "delay": 10.0,
+    "teach_seconds": 15.0,
+    "test_delay": 20.0
+  },
+  "board_banner": {
+    "fw": "csi_rx",
+    "ver": "0.4.0",
+    "idf": "v5.5.6",
+    "board_mac": "88:13:bf:00:26:28",
+    "n_tx": "3",
+    "tx_macs": "1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03",
+    "tx_rate_hz": "100",
+    "channel": "6",
+    "bw": "HT20",
+    "lltf": "1",
+    "htltf": "1",
+    "ltf_merge": "0",
+    "chan_filter": "0",
+    "payload": "CSI2",
+    "serial_format": "4",
+    "country": "01",
+    "country_channels": "1-11"
+  },
+  "calibration": {
+    "time": "2026-12-20T00:15:25",
+    "k": 2.0,
+    "floor": 0.02,
+    "links": {
+      "1": {
+        "still_median": 0.0319,
+        "p95": 0.0347,
+        "threshold": 0.0693,
+        "scores": 97
+      },
+      "2": {
+        "still_median": 0.0213,
+        "p95": 0.0235,
+        "threshold": 0.047,
+        "scores": 97
+      },
+      "3": {
+        "still_median": 0.0315,
+        "p95": 0.0352,
+        "threshold": 0.0703,
+        "scores": 97
+      }
+    },
+    "movement_warning": null
+  },
+  "method": "taught",
+  "taught_places": {
+    "Room A": {
+      "pattern": {
+        "1": 0.3803,
+        "2": 0.3348,
+        "3": -0.7151
+      },
+      "frames": 51,
+      "frames_total": 145,
+      "frames_above_threshold": 51,
+      "spread": 0.327,
+      "taught_at": "2026-12-19T21:28:24",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    },
+    "Room B": {
+      "pattern": {
+        "1": 0.1306,
+        "2": 0.5621,
+        "3": -0.6927
+      },
+      "frames": 105,
+      "frames_total": 145,
+      "frames_above_threshold": 105,
+      "spread": 0.461,
+      "taught_at": "2026-12-19T21:28:50",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    },
+    "Room C": {
+      "pattern": {
+        "1": 0.2062,
+        "2": 0.0311,
+        "3": -0.2373
+      },
+      "frames": 145,
+      "frames_total": 145,
+      "frames_above_threshold": 1,
+      "spread": 0.177,
+      "taught_at": "2026-12-19T21:29:15",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    },
+    "Hallway": {
+      "pattern": {
+        "1": 0.3511,
+        "2": 0.3254,
+        "3": -0.6765
+      },
+      "frames": 117,
+      "frames_total": 145,
+      "frames_above_threshold": 117,
+      "spread": 0.37,
+      "taught_at": "2026-12-19T21:29:40",
+      "rx_board_mac": "88:13:bf:00:26:28",
+      "rx_fw": "0.3.1",
+      "channel": "6"
+    }
+  },
+  "tests": [],
+  "events": [
+    {
+      "time": "00:15:27",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 7.0,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 2.46,
+      "method": "taught"
+    },
+    {
+      "time": "00:15:44",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 22.2,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 5.86,
+      "method": "taught"
+    },
+    {
+      "time": "00:16:11",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 4.0,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 1.32,
+      "method": "taught"
+    },
+    {
+      "time": "00:16:15",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C > Room B > Room C > Room B > Room C > Room B > Room C",
+      "duration": 55.5,
+      "most_votes": "Room C",
+      "share": 0.77,
+      "peak": 6.5,
+      "method": "taught"
+    },
+    {
+      "time": "00:17:13",
+      "kind": "motion",
+      "place": "Room B",
+      "path": "Room C > Room B",
+      "duration": 20.1,
+      "most_votes": "Room B",
+      "share": 0.6,
+      "peak": 3.98,
+      "method": "taught"
+    },
+    {
+      "time": "00:17:40",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 1.8,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 1.64,
+      "method": "taught"
+    },
+    {
+      "time": "00:17:44",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 1.7,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 2.75,
+      "method": "taught"
+    },
+    {
+      "time": "00:31:30",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 10.8,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 3.92,
+      "method": "taught"
+    },
+    {
+      "time": "00:32:03",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 30.1,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 4.73,
+      "method": "taught"
+    },
+    {
+      "time": "00:32:34",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 2.1,
+      "most_votes": "Room C",
+      "share": 1.0,
+      "peak": 1.8,
+      "method": "taught"
+    },
+    {
+      "time": "00:32:46",
+      "kind": "motion",
+      "place": "Room B",
+      "path": "Room B",
+      "duration": 26.9,
+      "most_votes": "Room B",
+      "share": 0.96,
+      "peak": 7.74,
+      "method": "taught"
+    },
+    {
+      "time": "00:33:13",
+      "kind": "motion",
+      "place": "Room B",
+      "path": "Room B",
+      "duration": 10.4,
+      "most_votes": "Room B",
+      "share": 0.96,
+      "peak": 7.25,
+      "method": "taught"
+    },
+    {
+      "time": "00:33:29",
+      "kind": "motion",
+      "place": "Room C",
+      "path": "Room C",
+      "duration": 18.3,
+      "most_votes": "Room C",
+      "share": 0.95,
+      "peak": 3.84,
+      "method": "taught"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# ESP-IDF settings for the RX. tools/fw.sh regenerates sdkconfig from this file
+# whenever it changes, so edit here instead of using menuconfig.
+CONFIG_IDF_TARGET="esp32"
+
+# Console speed. One CSI line is ~400 bytes, so 100 lines/s is ~40 KB/s;
+# 115200 baud carries only ~11.5 KB/s.
+# macOS's built-in CH340 driver garbles 576000/921600/1152000; 1M, 1.5M and 2M
+# (exact divisions of the CH340's 12 MHz clock) work, but at 2M about 1 byte in
+# 4,400 is dropped. See docs/DECISIONS.md D-009.
+CONFIG_ESP_CONSOLE_UART_CUSTOM=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=1500000
+
+# CSI support in the Wi-Fi driver (off by default).
+CONFIG_ESP_WIFI_CSI_ENABLED=y
+
+# Promiscuous mode sees every frame on the channel: give the driver more RX buffers.
+CONFIG_ESP_WIFI_DYNAMIC_RX_BUFFER_NUM=128
+CONFIG_ESP_WIFI_AMPDU_TX_ENABLED=n
+
+# 1 ms scheduler tick.
+CONFIG_FREERTOS_HZ=1000

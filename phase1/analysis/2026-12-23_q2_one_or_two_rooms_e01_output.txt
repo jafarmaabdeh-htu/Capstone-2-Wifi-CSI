@@ -1,0 +1,3 @@
+r chosen on E01: 0.3
+  E01 (where r was chosen): CSI-Bench rooms E01 2G: one walker called two rooms 0.39 (107); two walkers called two rooms 0.74, with both rooms right 0.74 (118); balanced one/two 0.67
+  E01 (where r was chosen): CSI-Bench rooms E01 5G: one walker called two rooms 0.42 (107); two walkers called two rooms 0.60, with both rooms right 0.37 (118); balanced one/two 0.59

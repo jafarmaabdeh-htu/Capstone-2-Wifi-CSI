@@ -1,0 +1,59 @@
+L3. BETWEEN THE MOVEMENTS (24 December, Room B; plan 71c8d1c)
+
+(a) TIME COURSE AROUND THE CUES: mean over the 18 cues, dB of m; fast statistic over 2 s, projection's slow statistic over 6 s
+  fast: empty level (median) / line (99th pct) / 95 % band of an 18-cue mean (single windows): orange -40.0 / -15.4 / -40.0..-33.6; white -40.0 / -13.8 / -38.9..-30.6; yellow -40.0 / -14.3 / -39.3..-31.7
+    PM_sit orange: -4:-38.2 -3:-35.8 -2:floor -1:-37.8 +0:-37.3 +1:-34.7 +2:-19.7 +3:-14.8 +4:-17.5 +5:-22.8 +6:-27.0 +7:-30.3 +8:-34.2 +9:-33.7 +10:-35.4 +11:-35.9 +12:-34.4 +13:-36.8 +14:-38.6 +15:-39.2 +16:-38.2
+      late mean (+10..+16) -36.9 against the null 97.5th pct of a 7 s stretch's 18-mean -35.5: back to the empty level; first second from +6 inside the 95 % band: 8
+    PM_sit white : -4:-35.8 -3:-36.1 -2:-32.7 -1:-34.4 +0:-34.0 +1:-34.2 +2:-20.2 +3:-17.1 +4:-23.6 +5:-26.8 +6:-32.1 +7:-28.6 +8:-25.5 +9:-34.4 +10:-34.2 +11:-31.2 +12:-33.6 +13:-36.4 +14:-37.6 +15:-34.6 +16:-35.8
+      late mean (+10..+16) -34.8 against the null 97.5th pct of a 7 s stretch's 18-mean -33.0: back to the empty level; first second from +6 inside the 95 % band: 6
+    PM_sit yellow: -4:-36.8 -3:-33.9 -2:-35.7 -1:-32.3 +0:-35.6 +1:-37.4 +2:-39.2 +3:-32.3 +4:-34.1 +5:-33.7 +6:-33.8 +7:-34.0 +8:-36.7 +9:floor +10:-36.5 +11:-35.8 +12:-34.7 +13:-38.0 +14:-37.9 +15:-35.5 +16:-36.8
+      late mean (+10..+16) -36.5 against the null 97.5th pct of a 7 s stretch's 18-mean -33.6: back to the empty level; first second from +6 inside the 95 % band: 6
+    PM_lie orange: -4:-35.7 -3:-35.7 -2:-37.4 -1:-38.4 +0:-38.9 +1:-35.1 +2:-24.5 +3:-21.0 +4:-27.4 +5:-30.5 +6:-31.6 +7:-32.9 +8:-33.4 +9:-34.9 +10:-35.0 +11:-33.8 +12:-35.0 +13:-33.1 +14:-34.6 +15:-35.1 +16:-35.7
+      late mean (+10..+16) -34.6 against the null 97.5th pct of a 7 s stretch's 18-mean -35.4: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: 9
+    PM_lie white : -4:-39.2 -3:-38.7 -2:floor -1:-38.4 +0:-38.9 +1:-36.7 +2:-33.9 +3:-32.0 +4:-34.1 +5:-32.5 +6:-33.8 +7:-31.7 +8:-32.9 +9:-36.3 +10:-33.2 +11:-31.2 +12:-34.6 +13:-35.4 +14:-34.0 +15:-37.6 +16:-39.9
+      late mean (+10..+16) -35.1 against the null 97.5th pct of a 7 s stretch's 18-mean -33.0: back to the empty level; first second from +6 inside the 95 % band: 6
+    PM_lie yellow: -4:-37.0 -3:-37.3 -2:-37.2 -1:-35.1 +0:-34.2 +1:-35.8 +2:-31.8 +3:-33.7 +4:-31.7 +5:-32.5 +6:-30.3 +7:-32.0 +8:-33.5 +9:-31.9 +10:-30.2 +11:-35.8 +12:-36.1 +13:-35.9 +14:-35.7 +15:-33.7 +16:-37.0
+      late mean (+10..+16) -34.9 against the null 97.5th pct of a 7 s stretch's 18-mean -33.7: back to the empty level; first second from +6 inside the 95 % band: 7
+  proj: empty level (median) / line (99th pct) / 95 % band of an 18-cue mean (single windows): orange -40.0 / -6.6 / -37.4..-26.4; white -40.0 / -6.1 / -37.0..-24.9; yellow -40.0 / -5.9 / -35.6..-23.4
+    PM_sit orange: -4:-12.3 -3:-12.0 -2:-14.7 -1:-12.3 +0:-6.8 +1:-0.5 +2:+0.2 +3:+0.5 +4:+0.5 +5:-0.8 +6:-1.5 +7:-5.0 +8:-6.1 +9:-7.2 +10:-10.0 +11:-8.3 +12:-11.3 +13:-10.5 +14:-11.1 +15:-13.9 +16:-10.0
+      late mean (+10..+16) -10.7 against the null 97.5th pct of a 7 s stretch's 18-mean -28.2: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: none
+    PM_sit white : -4:-17.3 -3:-20.1 -2:-19.9 -1:-21.3 +0:-12.0 +1:-2.1 +2:-0.7 +3:+1.1 +4:+0.7 +5:-2.3 +6:-4.0 +7:-5.3 +8:-7.7 +9:-10.5 +10:-9.6 +11:-12.7 +12:-13.7 +13:-11.1 +14:-14.9 +15:-16.4 +16:-16.3
+      late mean (+10..+16) -13.5 against the null 97.5th pct of a 7 s stretch's 18-mean -27.2: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: none
+    PM_sit yellow: -4:-20.3 -3:-22.0 -2:-21.5 -1:-22.3 +0:-14.7 +1:-2.5 +2:-0.8 +3:+0.1 +4:-0.3 +5:-2.5 +6:-6.6 +7:-10.3 +8:-11.2 +9:-14.5 +10:-10.5 +11:-12.5 +12:-19.3 +13:-20.1 +14:-17.4 +15:-18.4 +16:-18.1
+      late mean (+10..+16) -16.6 against the null 97.5th pct of a 7 s stretch's 18-mean -25.3: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: none
+    PM_lie orange: -4:-11.5 -3:-19.2 -2:-20.9 -1:-19.9 +0:-9.0 +1:-1.2 +2:-0.8 +3:+0.7 +4:+0.1 +5:-4.4 +6:-6.3 +7:-9.4 +8:-11.3 +9:-14.1 +10:-14.0 +11:-12.3 +12:-12.8 +13:-11.5 +14:-11.9 +15:-11.3 +16:-11.5
+      late mean (+10..+16) -12.2 against the null 97.5th pct of a 7 s stretch's 18-mean -28.0: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: none
+    PM_lie white : -4:-20.1 -3:-20.7 -2:-23.5 -1:-21.7 +0:-16.8 +1:-4.7 +2:-2.4 +3:-2.2 +4:-4.1 +5:-8.9 +6:-14.5 +7:-18.5 +8:-20.5 +9:-19.4 +10:-23.2 +11:-21.0 +12:-18.8 +13:-18.5 +14:-20.4 +15:-19.0 +16:-20.4
+      late mean (+10..+16) -20.2 against the null 97.5th pct of a 7 s stretch's 18-mean -27.3: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: none
+    PM_lie yellow: -4:-21.5 -3:-26.2 -2:-24.5 -1:-23.2 +0:-17.2 +1:-11.1 +2:-9.0 +3:-7.9 +4:-8.6 +5:-17.5 +6:-21.4 +7:-19.4 +8:-20.7 +9:-23.2 +10:-22.9 +11:-19.4 +12:-16.9 +13:-22.1 +14:-18.8 +15:-21.2 +16:-21.1
+      late mean (+10..+16) -20.3 against the null 97.5th pct of a 7 s stretch's 18-mean -25.4: NOT back to the empty level by +16 s; first second from +6 inside the 95 % band: none
+
+(b) THE 18-GAP MEAN (gaps +8..+19 s) AGAINST GATED NULL GAPS (24 December nulls, grid at 4 phases from 60 s); 20,000 draws of 18
+  null gaps: 168 (overlapping across phases)
+  plain:
+    orange: null mean -35.83 sd 1.93; PM_sit -18.79 (pct 100.0, +8.8 SD); PM_lie -16.72 (pct 100.0, +9.9 SD)
+    white : null mean -32.78 sd 2.45; PM_sit -21.87 (pct 100.0, +4.5 SD); PM_lie -26.28 (pct 99.4, +2.7 SD)
+    yellow: null mean -31.77 sd 2.58; PM_sit -20.00 (pct 100.0, +4.6 SD); PM_lie -28.97 (pct 86.0, +1.1 SD)
+  projection:
+    orange: null mean -30.44 sd 2.83; PM_sit -3.97 (pct 100.0, +9.4 SD); PM_lie -6.21 (pct 100.0, +8.6 SD)
+    white : null mean -30.00 sd 2.88; PM_sit -8.30 (pct 100.0, +7.5 SD); PM_lie -14.56 (pct 100.0, +5.4 SD)
+    yellow: null mean -26.14 sd 3.09; PM_sit -8.79 (pct 100.0, +5.6 SD); PM_lie -16.25 (pct 99.9, +3.2 SD)
+  CM2 projection:
+    orange: null mean -32.56 sd 2.61; PM_sit -18.86 (pct 100.0, +5.3 SD); PM_lie -20.72 (pct 100.0, +4.5 SD)
+    white : null mean -28.94 sd 2.97; PM_sit -26.79 (pct 76.3, +0.7 SD); PM_lie -24.44 (pct 93.5, +1.5 SD)
+    yellow: null mean -27.55 sd 2.98; PM_sit -24.67 (pct 83.1, +1.0 SD); PM_lie -25.66 (pct 73.7, +0.6 SD)
+  J1b-z plain (c):
+    orange: null mean -0.02 sd 0.21; PM_sit +2.83 (pct 100.0, +13.7 SD); PM_lie +3.28 (pct 100.0, +15.8 SD)
+    white : null mean -0.03 sd 0.21; PM_sit +1.87 (pct 100.0, +9.1 SD); PM_lie +1.09 (pct 100.0, +5.3 SD)
+    yellow: null mean +0.14 sd 0.25; PM_sit +1.26 (pct 100.0, +4.5 SD); PM_lie +0.69 (pct 98.6, +2.2 SD)
+  J1b-z projection (c):
+    orange: null mean -0.01 sd 0.23; PM_sit +4.11 (pct 100.0, +17.9 SD); PM_lie +3.96 (pct 100.0, +17.2 SD)
+    white : null mean -0.05 sd 0.22; PM_sit +3.48 (pct 100.0, +16.1 SD); PM_lie +2.29 (pct 100.0, +10.7 SD)
+    yellow: null mean +0.40 sd 0.25; PM_sit +3.37 (pct 100.0, +11.7 SD); PM_lie +2.04 (pct 100.0, +6.5 SD)
+
+(d) STILL TIME OUTSIDE THE CUES: projection (dB of m) and its J1b-z, against null windows of the same length (every 5 s from 60 s)
+    PM_sit 1-29 s (28 s): orange -9.5 (null max -12.0, pct 100) z +3.1 (null max +2.3); white -11.9 (null max -10.6, pct 99) z +1.8 (null max +2.2); yellow -12.3 (null max -9.1, pct 95) z +2.2 (null max +3.5)
+    PM_sit 378-420 s (42 s): orange -0.8 (null max -12.7, pct 100) z +10.7 (null max +2.5); white -0.6 (null max -13.4, pct 100) z +9.4 (null max +1.9); yellow -2.6 (null max -10.2, pct 100) z +8.8 (null max +3.4)
+    PM_lie 1-29 s (28 s): orange -9.7 (null max -12.0, pct 100) z +3.2 (null max +2.3); white -5.4 (null max -10.6, pct 100) z +5.7 (null max +2.2); yellow -11.4 (null max -9.1, pct 96) z +2.3 (null max +3.5)
+    PM_lie 378-420 s (42 s): orange -3.8 (null max -12.9, pct 100) z +8.3 (null max +2.3); white -9.7 (null max -13.7, pct 100) z +3.2 (null max +2.3); yellow -17.2 (null max -10.2, pct 83) z +1.4 (null max +3.6)
+    still time before the step's start (the start delay): see L1; stretches under 10 s are not read.

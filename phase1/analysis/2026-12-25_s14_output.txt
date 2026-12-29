@@ -1,0 +1,67 @@
+S14. NEAR THE BOARD (exploratory, POST HOC; plan 8feaf0c). Own board, DM's moving 10-55 s; 200-packet windows, step 50, medians
+
+0. THE SHAPE: the scaled series' lag-k autocorrelation (k = 1, 2, 3) and the ratios, mean per room and mark
+  Room A: mark 1: rho 0.367 / 0.356 / 0.353, rho2/rho1 0.97, rho3/rho1 0.96; mark 2: rho 0.262 / 0.254 / 0.230, rho2/rho1 0.97, rho3/rho1 0.88; mark 3: rho 0.058 / 0.052 / 0.058, rho2/rho1 0.90, rho3/rho1 1.00
+  Room B: mark 1: rho 0.315 / 0.299 / 0.278, rho2/rho1 0.95, rho3/rho1 0.88; mark 2: rho 0.285 / 0.268 / 0.262, rho2/rho1 0.94, rho3/rho1 0.92; mark 3: rho 0.170 / 0.164 / 0.180, rho2/rho1 0.96, rho3/rho1 1.06
+  Room C: mark 1: rho 0.474 / 0.457 / 0.434, rho2/rho1 0.96, rho3/rho1 0.92; mark 2: rho 0.417 / 0.403 / 0.381, rho2/rho1 0.97, rho3/rho1 0.91; mark 3: rho 0.124 / 0.125 / 0.119, rho2/rho1 1.01, rho3/rho1 0.96
+
+(a) THE LEVEL SERIES per step: SD in dB and lag-1 (median over 200-packet windows); RSSI, raw level, fine level; the fast level beside
+  DM1_A1   fast 0.377 | RSSI SD 0.52 L1 +0.715 | raw SD 0.77 lag-1 +0.032 | fine SD 0.98 L2 +0.182 | other boards' L1 orange +0.256, white +0.702 | fine-level peak 0.25 Hz | RSSI -51
+  DM1_A3   fast 0.040 | RSSI SD 0.20 L1 -0.037 | raw SD 0.93 lag-1 -0.000 | fine SD 0.82 L2 -0.013 | other boards' L1 orange -0.006, white -0.015 | fine-level peak 5.59 Hz | RSSI -51
+  DM1_A2   fast 0.271 | RSSI SD 0.56 L1 +0.636 | raw SD 0.92 lag-1 -0.027 | fine SD 1.08 L2 +0.051 | other boards' L1 orange +0.506, white +0.256 | fine-level peak 0.68 Hz | RSSI -51
+  DM2_A3   fast 0.078 | RSSI SD 0.21 L1 -0.035 | raw SD 0.82 lag-1 -0.025 | fine SD 0.61 L2 -0.012 | other boards' L1 orange +0.110, white -0.009 | fine-level peak 7.48 Hz | RSSI -51
+  DM2_A2   fast 0.279 | RSSI SD 0.56 L1 +0.784 | raw SD 0.75 lag-1 -0.003 | fine SD 0.94 L2 +0.211 | other boards' L1 orange +0.554, white -0.009 | fine-level peak 0.38 Hz | RSSI -51
+  DM2_A1   fast 0.344 | RSSI SD 0.54 L1 +0.693 | raw SD 0.86 lag-1 +0.019 | fine SD 1.03 L2 +0.137 | other boards' L1 orange +0.478, white +0.590 | fine-level peak 0.29 Hz | RSSI -51
+  DM3_A3   fast 0.068 | RSSI SD 0.28 L1 +0.071 | raw SD 0.71 lag-1 -0.014 | fine SD 0.64 L2 +0.043 | other boards' L1 orange +0.511, white -0.014 | fine-level peak 8.24 Hz | RSSI -51
+  DM3_A1   fast 0.367 | RSSI SD 0.54 L1 +0.793 | raw SD 0.80 lag-1 +0.020 | fine SD 0.98 L2 +0.188 | other boards' L1 orange +0.700, white +0.670 | fine-level peak 0.29 Hz | RSSI -51
+  DM3_A2   fast 0.248 | RSSI SD 0.55 L1 +0.741 | raw SD 0.84 lag-1 +0.004 | fine SD 1.04 L2 +0.146 | other boards' L1 orange +0.615, white +nan | fine-level peak 1.66 Hz | RSSI -51
+  DM4_A2   fast 0.251 | RSSI SD 0.59 L1 +0.738 | raw SD 0.84 lag-1 -0.016 | fine SD 1.08 L2 +0.136 | other boards' L1 orange +0.393, white -0.009 | fine-level peak 0.50 Hz | RSSI -51
+  DM4_A1   fast 0.380 | RSSI SD 0.50 L1 +0.739 | raw SD 0.79 lag-1 +0.019 | fine SD 0.96 L2 +0.152 | other boards' L1 orange +0.607, white +0.670 | fine-level peak 0.29 Hz | RSSI -51
+  DM4_A3   fast 0.046 | RSSI SD 0.23 L1 -0.032 | raw SD 0.82 lag-1 -0.008 | fine SD 0.65 L2 -0.005 | other boards' L1 orange +0.605, white -0.009 | fine-level peak 4.83 Hz | RSSI -51
+  DM1_B2   fast 0.250 | RSSI SD 0.48 L1 +0.837 | raw SD 0.73 lag-1 -0.028 | fine SD 0.89 L2 +0.249 | other boards' L1 orange +0.062, yellow -0.019 | fine-level peak 0.49 Hz | RSSI -59
+  DM1_B3   fast 0.144 | RSSI SD 0.34 L1 +0.572 | raw SD 0.82 lag-1 -0.034 | fine SD 0.89 L2 +0.036 | other boards' L1 orange +0.136, yellow -0.033 | fine-level peak 1.07 Hz | RSSI -59
+  DM1_B1   fast 0.379 | RSSI SD 0.55 L1 +0.861 | raw SD 0.65 lag-1 -0.025 | fine SD 0.88 L2 +0.380 | other boards' L1 orange +0.614, yellow -0.017 | fine-level peak 0.36 Hz | RSSI -59
+  DM2_B2   fast 0.319 | RSSI SD 0.50 L1 +0.858 | raw SD 0.65 lag-1 -0.005 | fine SD 0.79 L2 +0.280 | other boards' L1 orange +0.553, yellow -0.017 | fine-level peak 0.67 Hz | RSSI -58
+  DM2_B1   fast 0.251 | RSSI SD 0.51 L1 +0.852 | raw SD 0.68 lag-1 +0.001 | fine SD 0.86 L2 +0.274 | other boards' L1 orange +0.533, yellow -0.023 | fine-level peak 0.43 Hz | RSSI -58
+  DM2_B3   fast 0.196 | RSSI SD 0.48 L1 +0.602 | raw SD 0.63 lag-1 +0.009 | fine SD 0.72 L2 +0.150 | other boards' L1 orange +0.352, yellow -0.025 | fine-level peak 0.29 Hz | RSSI -58
+  DM1_C3   fast 0.071 | RSSI SD 0.47 L1 +0.372 | raw SD 0.89 lag-1 +0.048 | fine SD 1.01 L2 +0.190 | other boards' L1 white -0.022, yellow -0.016 | fine-level peak 0.56 Hz | RSSI -70
+  DM1_C1   fast 0.380 | RSSI SD 1.28 L1 +0.895 | raw SD 0.76 lag-1 +0.018 | fine SD 1.40 L2 +0.692 | other boards' L1 white -0.021, yellow -0.016 | fine-level peak 0.92 Hz | RSSI -68
+  DM1_C2   fast 0.188 | RSSI SD 0.59 L1 +0.783 | raw SD 0.50 lag-1 +0.013 | fine SD 0.71 L2 +0.440 | other boards' L1 white -0.014, yellow -0.019 | fine-level peak 1.14 Hz | RSSI -69
+  DM2_C1   fast 0.589 | RSSI SD 1.44 L1 +0.930 | raw SD 0.81 lag-1 +0.009 | fine SD 1.72 L2 +0.716 | other boards' L1 white -0.011, yellow -0.019 | fine-level peak 0.22 Hz | RSSI -71
+  DM2_C3   fast 0.161 | RSSI SD 0.54 L1 +0.365 | raw SD 1.48 lag-1 -0.015 | fine SD 1.55 L2 +0.057 | other boards' L1 white +nan, yellow -0.033 | fine-level peak 0.46 Hz | RSSI -75
+  DM2_C2   fast 0.507 | RSSI SD 0.91 L1 +0.815 | raw SD 1.78 lag-1 +0.016 | fine SD 2.05 L2 +0.210 | other boards' L1 white +nan, yellow -0.019 | fine-level peak 0.56 Hz | RSSI -77
+  DM3_C3   fast 0.169 | RSSI SD 0.58 L1 +0.556 | raw SD 1.56 lag-1 -0.010 | fine SD 1.69 L2 +0.049 | other boards' L1 white -0.009, yellow -0.021 | fine-level peak 0.31 Hz | RSSI -76
+  DM3_C1   fast 0.381 | RSSI SD 1.16 L1 +0.879 | raw SD 0.98 lag-1 +0.013 | fine SD 1.53 L2 +0.572 | other boards' L1 white +nan, yellow -0.016 | fine-level peak 0.98 Hz | RSSI -70
+  DM3_C2   fast 0.596 | RSSI SD 1.05 L1 +0.837 | raw SD 1.15 lag-1 +0.169 | fine SD 1.68 L2 +0.521 | other boards' L1 white -0.010, yellow -0.020 | fine-level peak 0.22 Hz | RSSI -78
+  DM4_C1   fast 0.545 | RSSI SD 1.69 L1 +0.931 | raw SD 1.27 lag-1 +0.027 | fine SD 2.18 L2 +0.633 | other boards' L1 white -0.010, yellow -0.027 | fine-level peak 0.29 Hz | RSSI -72
+  DM4_C3   fast 0.096 | RSSI SD 0.62 L1 +0.620 | raw SD 0.79 lag-1 +0.025 | fine SD 0.97 L2 +0.219 | other boards' L1 white +nan, yellow -0.019 | fine-level peak 0.47 Hz | RSSI -77
+  DM4_C2   fast 0.379 | RSSI SD 1.31 L1 +0.859 | raw SD 1.78 lag-1 +0.008 | fine SD 2.31 L2 +0.337 | other boards' L1 white +nan, yellow -0.026 | fine-level peak 1.35 Hz | RSSI -77
+  means per room and mark (fast level | RSSI SD, L1 | fine SD, L2):
+    Room A: mark 1: 0.367 | 0.53, +0.735 | 0.99, +0.165; mark 2: 0.262 | 0.57, +0.725 | 1.04, +0.136; mark 3: 0.058 | 0.23, -0.008 | 0.68, +0.003
+    Room B: mark 1: 0.315 | 0.53, +0.856 | 0.87, +0.327; mark 2: 0.285 | 0.49, +0.848 | 0.84, +0.264; mark 3: 0.170 | 0.41, +0.587 | 0.81, +0.093
+    Room C: mark 1: 0.474 | 1.39, +0.909 | 1.71, +0.653; mark 2: 0.417 | 0.97, +0.823 | 1.69, +0.377; mark 3: 0.124 | 0.55, +0.478 | 1.31, +0.129
+  the null (Empty tests from 60 s): own boards' RSSI SD and L1, fine SD and L2
+    DM_E1: orange RSSI SD 0.36 L1 +0.004, fine SD 1.80 L2 -0.017; white RSSI SD 0.00 L1 -0.011, fine SD 0.83 L2 -0.005; yellow RSSI SD 0.16 L1 -0.025, fine SD 0.65 L2 -0.021
+    DM_E2: orange RSSI SD 0.28 L1 +0.008, fine SD 1.09 L2 +0.006; white RSSI SD 0.00 L1 -0.009, fine SD 0.89 L2 +0.003; yellow RSSI SD 0.21 L1 -0.027, fine SD 0.74 L2 -0.001
+    PM_E: orange RSSI SD 0.07 L1 -0.011, fine SD 0.61 L2 -0.012; white RSSI SD 0.00 L1 -0.009, fine SD 0.72 L2 -0.007; yellow RSSI SD 0.16 L1 -0.026, fine SD 0.52 L2 -0.010
+  mean peak frequency of the own board's fine level per mark (walking cadence of side steps about 1-2 Hz): A: m1 0.28, m2 0.80, m3 6.54; B: m1 0.39, m2 0.58, m3 0.68; C: m1 0.60, m2 0.82, m3 0.45
+
+(b)-(c) THE ESTIMATORS AND THE FAIR TESTS (combined rule: very close if L above its cut, else the fast level decides close or far)
+
+  L1:
+    three classes, leave one round out: 21/30 (A 7/12, B 4/6, C 10/12)  [to beat: 21/30; A 12/12, C 7/12, B 2/6]
+    very close against close, in spreads: A +0.2, B +0.8, C +2.9  [the fast level: A 6.4, B 0.5, C 0.5]
+    across rooms 18/30 [19/30]; one house-wide cut, leave one round out 20/30 [21/30]; 21 Dec -> tonight 15/30 [14/30]; tonight -> 21 Dec 4/9 [6/9]
+    21 Dec's circles' L1: A +0.874 / +0.830 / +0.277; B +0.829 / +0.914 / +0.737; C +0.848 / +0.639 / +0.614
+    orange's door: Spearman of Room C's L1 deviation with orange's RSSI -0.55 [the fast level -0.69]
+
+  L2:
+    three classes, leave one round out: 22/30 (A 8/12, B 4/6, C 10/12)  [to beat: 21/30; A 12/12, C 7/12, B 2/6]
+    very close against close, in spreads: A +0.6, B +1.1, C +2.6  [the fast level: A 6.4, B 0.5, C 0.5]
+    across rooms 18/30 [19/30]; one house-wide cut, leave one round out 22/30 [21/30]; 21 Dec -> tonight 17/30 [14/30]; tonight -> 21 Dec 5/9 [6/9]
+    21 Dec's circles' L2: A +0.408 / +0.182 / -0.022; B +0.571 / +0.780 / +0.332; C +0.601 / +0.342 / +0.417
+    orange's door: Spearman of Room C's L2 deviation with orange's RSSI -0.04 [the fast level -0.69]
+
+(d) Public data: CSI-Bench's files hold CSI amplitudes only (no RSSI, no gain): no public check is possible
+
+  resolution: the RSSI is logged in whole dB; median within-window SD of the RSSI and of the fine level over all DM steps: 0.55 and 0.98 dB

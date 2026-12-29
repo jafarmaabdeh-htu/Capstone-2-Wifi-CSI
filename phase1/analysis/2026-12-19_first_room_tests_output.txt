@@ -1,0 +1,57 @@
+# Output of phase1/analysis/2026-12-19_first_room_tests.py on phase1/data/2026-12-19_211058_room_test.csi.txt (+ .json)
+session 21:11:02-21:32:55 (21.9 min); CSI lines 130956, failed checksum 6 (0.005 %)
+STAT: queue drops at end 0, max queue fill 1/64, other frames total 3
+
+## per link
+TX1: 45225 packets in 21.9 min -> 34.4/s; lost (seq gaps) 364 = 0.80 %; TX reboots 1; gaps>=5 frames: 0, longest gap 2 frames (40 ms); RSSI mean -61.3, range -83..-43 dBm; RX-side LINK count 45215 vs lines parsed 45225
+TX2: 43991 packets in 21.9 min -> 33.5/s; lost (seq gaps) 195 = 0.44 %; TX reboots 1; gaps>=5 frames: 0, longest gap 2 frames (40 ms); RSSI mean -54.3, range -76..-32 dBm; RX-side LINK count 43981 vs lines parsed 43991
+TX3: 41734 packets in 21.9 min -> 31.8/s; lost (seq gaps) 478 = 1.13 %; TX reboots 1; gaps>=5 frames: 0, longest gap 3 frames (60 ms); RSSI mean -40.4, range -70..-31 dBm; RX-side LINK count 41726 vs lines parsed 41734
+
+## still levels per link (median / 95th pct of 1 s scores)
+setup 1 (calibration, operator at the Mac)    TX1 0.046/0.064  TX2 0.019/0.021  TX3 0.031/0.042
+setup 2 (calm gap between episodes)           TX1 0.021/0.038  TX2 0.022/0.034  TX3 0.025/0.035
+demo thresholds (from setup 1, never recalibrated): TX1 0.1235, TX2 0.0415, TX3 0.0844
+
+## teach segments (setup 2): median score as a multiple of the setup-2 still median, and share of 1 s windows above 2 x still p95
+place         TX1                     TX2                     TX3                  
+Room A       2.3x ( 39 % >2xp95)   1.4x ( 18 % >2xp95)   0.8x (  0 % >2xp95)
+Room A       1.4x ( 18 % >2xp95)   1.0x ( 14 % >2xp95)   0.8x (  0 % >2xp95)
+Room B       1.6x ( 11 % >2xp95)   2.4x ( 25 % >2xp95)   0.9x (  0 % >2xp95)
+Room C       1.4x (  0 % >2xp95)   1.3x (  0 % >2xp95)   0.9x (  0 % >2xp95)
+Hallway      2.6x ( 29 % >2xp95)   2.5x ( 18 % >2xp95)   0.9x (  0 % >2xp95)
+
+## spectrum of per-packet-normalised LLTF amplitude, 50 Hz grid (Welch, 5.1 s segments), mean over subcarriers
+segment          link   0.2-2   Hz     2-5   Hz     5-10  Hz    10-15  Hz    15-20  Hz    20-25  Hz   (power relative to the still stretch, same link and band)
+Room A           TX1        24.2x       52.8x       16.6x        4.6x        3.5x        2.8x
+Room A           TX2        15.9x        7.4x        1.5x        1.1x        1.0x        1.1x
+Room A           TX3         2.0x        0.8x        0.5x        0.5x        0.5x        0.5x
+Room A           TX1         7.2x        8.7x        6.3x        2.3x        2.1x        1.7x
+Room A           TX2        29.7x       14.4x        3.5x        1.4x        1.1x        1.2x
+Room A           TX3         0.7x        0.7x        0.5x        0.5x        0.5x        0.5x
+Room B           TX1         2.4x        3.9x        3.1x        2.6x        2.7x        2.3x
+Room B           TX2        69.7x       28.4x       18.9x        6.2x        4.5x        3.6x
+Room B           TX3         0.5x        0.5x        0.6x        0.6x        0.6x        0.5x
+Room C           TX1         1.0x        2.1x        2.6x        2.2x        2.1x        1.9x
+Room C           TX2         2.0x        1.3x        1.5x        1.6x        1.5x        1.6x
+Room C           TX3         0.4x        0.6x        0.7x        0.7x        0.6x        0.6x
+Hallway          TX1         6.2x       19.9x       11.3x        6.9x        6.1x        4.6x
+Hallway          TX2        20.0x        9.4x        3.4x        3.1x        2.9x        2.2x
+Hallway          TX3         0.7x        0.7x        0.7x        0.6x        0.7x        0.6x
+long episode     TX1        50.7x       67.3x       37.6x       13.9x        6.6x        4.2x
+long episode     TX2        20.3x       18.1x        9.4x        5.5x        4.3x        4.2x
+long episode     TX3        35.6x       10.0x        3.7x        1.2x        0.8x        0.7x
+
+share of the power ADDED by motion (motion minus still), per band, long episode:
+  TX1: 0.2-2 Hz 63.1 %  2-5 Hz 18.8 %  5-10 Hz 11.3 %  10-15 Hz  3.9 %  15-20 Hz  1.7 %  20-25 Hz  1.1 %
+  TX2: 0.2-2 Hz 48.5 %  2-5 Hz 19.7 %  5-10 Hz 13.6 %  10-15 Hz  7.2 %  15-20 Hz  5.5 %  20-25 Hz  5.2 %
+  TX3: 0.2-2 Hz 69.4 %  2-5 Hz 19.8 %  5-10 Hz  9.6 %  10-15 Hz  1.0 %  15-20 Hz  0.1 %  20-25 Hz  0.1 %
+
+## static (mean) profile differences, RMS over subcarriers in dB
+TX1: calm 1st vs 2nd half 0.10 dB; 5 s profile noise 0.07 dB; setup 1 vs setup 2 5.37 dB; Room A vs quiet 2.69; Room A vs quiet 2.67; Room B vs quiet 2.41; Room C vs quiet 2.13; Hallway vs quiet 1.68
+TX2: calm 1st vs 2nd half 0.15 dB; 5 s profile noise 0.09 dB; setup 1 vs setup 2 2.37 dB; Room A vs quiet 0.43; Room A vs quiet 0.62; Room B vs quiet 1.97; Room C vs quiet 1.50; Hallway vs quiet 1.45
+TX3: calm 1st vs 2nd half 0.60 dB; 5 s profile noise 0.29 dB; setup 1 vs setup 2 0.86 dB; Room A vs quiet 0.19; Room A vs quiet 0.20; Room B vs quiet 0.31; Room C vs quiet 0.48; Hallway vs quiet 0.41
+
+## loss vs motion: loss in 1 s windows by motion score (all links)
+TX1: loss in still windows 0.3 %, in motion windows 0.4 % (535 motion windows of 1418); worst 1 s window 12 %
+TX2: loss in still windows 0.3 %, in motion windows 0.3 % (335 motion windows of 1418); worst 1 s window 20 %
+TX3: loss in still windows 0.9 %, in motion windows 1.0 % (139 motion windows of 1418); worst 1 s window 16 %

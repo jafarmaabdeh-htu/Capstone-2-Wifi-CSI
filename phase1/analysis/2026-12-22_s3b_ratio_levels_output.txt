@@ -1,0 +1,9 @@
+  Wallhack LOS/BQ b1         main 0.512 (-5.82 dB); off 28.4 %: level 0.254 (-11.89 dB), step -6.07 dB (factor 0.497), above the main 3 %
+  Wallhack LOS/PIFA b1       main 0.507 (-5.90 dB); off 17.6 %: level 0.252 (-11.96 dB), step -6.06 dB (factor 0.498), above the main 0 %
+  Wallhack NLOS/BQ b1        main 0.256 (-11.83 dB); off  7.9 %: level 0.531 (-5.50 dB), step +6.33 dB (factor 2.072), above the main 98 %
+  Wallhack NLOS/PIFA b1      main 0.500 (-6.02 dB); off 12.3 %: level 0.246 (-12.18 dB), step -6.16 dB (factor 0.492), above the main 4 %
+  3DO d3/b1                  main 0.255 (-11.85 dB); off  3.1 %: level 0.530 (-5.52 dB), step +6.34 dB (factor 2.074), above the main 100 %
+  3DO d3/b2                  main 0.256 (-11.84 dB); off  1.2 %: level 0.532 (-5.48 dB), step +6.37 dB (factor 2.081), above the main 100 %
+  3DO d1/b1                  main 0.263 (-11.59 dB); off  0.0 %: level nan (+nan dB), step +nan dB (factor nan), above the main nan %
+  ours #33 orange            main 0.534 (-5.45 dB); off  0.6 %: level 1.039 (+0.33 dB), step +5.78 dB (factor 1.945), above the main 100 %
+  ours #33 yellow            main 0.526 (-5.58 dB); off 26.0 %: level 1.052 (+0.44 dB), step +6.02 dB (factor 2.000), above the main 100 %

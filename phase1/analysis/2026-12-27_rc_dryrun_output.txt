@@ -1,0 +1,42 @@
+stage 1: wrote /private/tmp/claude-501/s/441199467075/scratchpad/rc_dryrun/stage1.json (28 serials)
+stage 2: wrote /private/tmp/claude-501/s/441199467075/scratchpad/rc_dryrun/stage2.json (21 serials; fitted on 7)
+RC JOIN. Every exported trial: n, round, truth -> fixed / M27 / M27-z / one-round / M27+R1 | edge | breath
+  complete rounds [1, 2, 3, 4] of [1, 2, 3, 4]; not recorded: none; recorded but not counted: none
+  round 1's counted trials hold all five classes
+   1 r1 walking  A2 -> walking / walking / walking / (round 1) / (round 1) | close | -
+   2 r1 standing    -> standing / standing / standing / (round 1) / (round 1) | None | -
+   3 r1 empty       -> empty / empty / empty / (round 1) / (round 1) | None | -
+   4 r1 lying       -> sitting / lying / lying / (round 1) / (round 1) | None | breath
+   5 r1 walking  A3 -> walking / walking / walking / (round 1) / (round 1) | far | -
+   6 r1 sitting     -> standing / sitting / sitting / (round 1) / (round 1) | None | breath
+   7 r1 walking  A1 -> walking / walking / walking / (round 1) / (round 1) | very close | -
+   8 r2 sitting     -> standing / sitting / sitting / sitting / sitting | None | breath
+   9 r2 walking  A3 -> walking / walking / walking / walking / walking | far | -
+  10 r2 lying       -> empty / lying / lying / lying / lying | None | breath
+  11 r2 walking  A1 -> walking / walking / walking / walking / walking | very close | -
+  12 r2 standing    -> standing / standing / standing / standing / standing | None | -
+  13 r2 walking  A2 -> walking / walking / walking / walking / walking | close | -
+  14 r2 empty       -> empty / empty / empty / empty / empty | None | -
+  15 r3 walking  A1 -> walking / walking / walking / walking / walking | very close | -
+  16 r3 lying       -> sitting / lying / lying / lying / lying | None | breath
+  17 r3 walking  A3 -> walking / walking / walking / walking / walking | far | -
+  18 r3 walking  A2 -> walking / walking / walking / walking / walking | close | -
+  19 r3 empty       -> empty / empty / empty / empty / empty | None | -
+  20 r3 standing    -> standing / standing / standing / sitting / standing | None | -
+  21 r3 sitting     -> standing / sitting / sitting / sitting / sitting | None | breath
+  22 r4 empty       -> empty / empty / empty / empty / empty | None | -
+  23 r4 walking  A3 -> walking / walking / walking / walking / walking | far | -
+  24 r4 sitting     -> standing / sitting / sitting / walking / sitting | None | -
+  25 r4 standing    -> walking / standing / standing / standing / standing | far | -
+  26 r4 walking  A2 -> walking / walking / walking / walking / walking | close | -
+  27 r4 lying       -> sitting / lying / lying / lying / lying | None | breath
+  28 r4 walking  A1 -> walking / walking / walking / walking / walking | very close | -
+
+ENDPOINTS on the counted trials of the complete rounds [1, 2, 3, 4]; one-round and M27+R1 on those of rounds 2 onwards (exact 95 % intervals)
+  fixed: five classes 19/28 (0.68; 95 % 0.48-0.84); empty or not 27/28 (0.96; 95 % 0.82-1.00); empty 4/4, walking 12/12, standing 3/4, sitting 0/4, lying 0/4
+  M27: five classes 28/28 (1.00; 95 % 0.88-1.00); empty or not 28/28 (1.00; 95 % 0.88-1.00); empty 4/4, walking 12/12, standing 4/4, sitting 4/4, lying 4/4
+  M27z: five classes 28/28 (1.00; 95 % 0.88-1.00); empty or not 28/28 (1.00; 95 % 0.88-1.00); empty 4/4, walking 12/12, standing 4/4, sitting 4/4, lying 4/4
+  one_round: five classes 19/21 (0.90; 95 % 0.70-0.99); empty or not 21/21 (1.00; 95 % 0.84-1.00); empty 3/3, walking 9/9, standing 2/3, sitting 2/3, lying 3/3
+  m27_plus_r1: five classes 21/21 (1.00; 95 % 0.84-1.00); empty or not 21/21 (1.00; 95 % 0.84-1.00); empty 3/3, walking 9/9, standing 3/3, sitting 3/3, lying 3/3
+  distance, walking trials: spectral edge three classes 12/12 (1.00; 95 % 0.74-1.00), far against near 12/12 (1.00; 95 % 0.74-1.00); registered fast-level rule three classes 8/12 (0.67; 95 % 0.35-0.90), far against near 12/12 (1.00; 95 % 0.74-1.00)
+  breathing: lying called breathing 4/4 (1.00; 95 % 0.40-1.00); nobody-home called not breathing 4/4 (1.00; 95 % 0.40-1.00); (descriptive) sitting 3/4, standing 0/4

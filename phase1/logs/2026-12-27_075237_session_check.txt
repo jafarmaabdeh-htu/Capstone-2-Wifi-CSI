@@ -1,0 +1,88 @@
+== Board ==
+  fw=csi_rx, ver=0.4.0, idf=v5.5.6, board_mac=88:13:bf:00:26:28, n_tx=3, tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03, tx_rate_hz=100, channel=6, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, payload=CSI2, serial_format=4, country=01, country_channels=1-11
+  survey_aps_found=2
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    1    -80 dBm     0
+   2    0          -     0
+   3    0          -     0
+   4    0          -     0
+   5    1    -80 dBm     1
+   6    0          -     0   <- link channel
+   7    0          -     0
+   8    0          -     0
+   9    0          -     0
+  10    0          -     0
+  11    0          -     0
+  12    0          -     0
+  13    0          -     0
+
+== RX device counters (last STAT line, all TXs together) ==
+  CSI records from our TXs: 2086, lost over the air: 749 (26.4 %), queue drops: 0, missing seq: 0, queue high-water: 0/64
+  frames from other devices on the link channel: 8/s
+  TX1: CSI records 166, lost over the air 668 (80.1 %), missing seq 0
+  TX2: CSI records 930, lost over the air 70 (7.0 %), missing seq 0
+  TX3: CSI records 990, lost over the air 11 (1.1 %), missing seq 0
+
+== CSI stream from TX1 (8.3 s) ==
+  packets: 166  ->  19.8/s (expected 100)
+  packet loss from seq gaps: 80.10 %  (166 of 834)   TX reboots seen: 0
+  RSSI: mean -89.2 dBm, std 0.9, range -92..-87; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   complete CSI records (LLTF + HT-LTF): 100.0 % (bytes per record: [216])   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 50.47 ms, std 53.43 ms, max 470.0 ms
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26; '·' = invalid):
+    -26 ▅▆▅▆▆▇▇█▇▇█▇▇▇▇▆▇▇█▇▇▇▇█▇█ | ·▆▆▅▆▅▅▅▄▄▄▄▃▄▃▄▃▃▃▂▂▂▁▁▁▁ +26
+  temporal variation (median over subcarriers, per-packet normalised): 0.269   <- compare: everyone still vs. someone walking between the boards
+
+== CSI stream from TX2 (10.0 s) ==
+  packets: 930  ->  93.0/s (expected 100)
+  packet loss from seq gaps: 7.00 %  (930 of 1000)   TX reboots seen: 0
+  RSSI: mean -84.2 dBm, std 0.6, range -86..-83; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   complete CSI records (LLTF + HT-LTF): 100.0 % (bytes per record: [216])   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 10.75 ms, std 3.58 ms, max 38.9 ms
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26; '·' = invalid):
+    -26 ▁▁▁▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▆▆▆▆▇▇█ | ·▇█▇██▇▇▆▇▇▇▆▇▇▇▆▇▆▆▅▅▄▅▄▄ +26
+  temporal variation (median over subcarriers, per-packet normalised): 0.146   <- compare: everyone still vs. someone walking between the boards
+
+== CSI stream from TX3 (10.0 s) ==
+  packets: 990  ->  98.9/s (expected 100)
+  packet loss from seq gaps: 1.10 %  (990 of 1001)   TX reboots seen: 0
+  RSSI: mean -56.0 dBm, std 0.3, range -57..-55; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   complete CSI records (LLTF + HT-LTF): 100.0 % (bytes per record: [216])   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 10.11 ms, std 2.42 ms, max 21.1 ms
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26; '·' = invalid):
+    -26 ▆▇▇▇▇▇▇▇▇▇███▇▇▇▇▇▇▇▇▇▇▇▇▇ | ·▇▇▆▆▆▅▅▅▄▅▄▄▄▄▄▃▃▃▂▂▂▂▁▁▁ +26
+  temporal variation (median over subcarriers, per-packet normalised): 0.034   <- compare: everyone still vs. someone walking between the boards
+
+  serial link: 0 of 2142 lines failed the checksum (0.00 %), malformed CSI after checksum: 0
+  TXs heard: TX1, TX2, TX3
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  FAIL  TX1: packet rate 19.8/s >= 90/s
+  PASS  TX1: sequence number present in 100.0 % of packets
+  FAIL  TX1: packet loss 80.10 % < 5 %
+  PASS  TX1: TX did not reboot during the capture (0 reboots)
+  PASS  TX1: HT 20 MHz frames 100.0 % >= 99 %
+  PASS  TX1: complete CSI records (LLTF + HT-LTF) 100.0 % >= 99 %
+  PASS  TX2: packet rate 93.0/s >= 90/s
+  PASS  TX2: sequence number present in 100.0 % of packets
+  FAIL  TX2: packet loss 7.00 % < 5 %
+  PASS  TX2: TX did not reboot during the capture (0 reboots)
+  PASS  TX2: HT 20 MHz frames 100.0 % >= 99 %
+  PASS  TX2: complete CSI records (LLTF + HT-LTF) 100.0 % >= 99 %
+  PASS  TX3: packet rate 98.9/s >= 90/s
+  PASS  TX3: sequence number present in 100.0 % of packets
+  PASS  TX3: packet loss 1.10 % < 5 %
+  PASS  TX3: TX did not reboot during the capture (0 reboots)
+  PASS  TX3: HT 20 MHz frames 100.0 % >= 99 %
+  PASS  TX3: complete CSI records (LLTF + HT-LTF) 100.0 % >= 99 %
+  PASS  malformed CSI lines: 0
+  PASS  serial corruption 0.00 % <= 0.5 % of lines
+
+RESULT: FAIL

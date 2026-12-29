@@ -1,0 +1,1 @@
+stage 2: wrote phase1/analysis/2026-12-28_rc_stage2.json (7 serials; fitted on 7)

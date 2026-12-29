@@ -1,0 +1,89 @@
+RB-2, after the test (plan 5564048). Yellow alone, 30-100 s.
+
+  empty references (median, robust spread, windows):
+    today main 2: F1 -0.0275 / 0.0100 (51); r -0.0312 / 0.0159 (51); F3 +0.1989 / 0.0196 (51); F4 +0.0000 / 0.0200 (51)
+    21 Dec #1 #2 #33: F1 -0.0257 / 0.0100 (63); r -0.0118 / 0.0331 (63); F3 +0.2209 / 0.0337 (63); F4 +0.0000 / 0.0200 (63)
+  21 December, the Mac's Wi-Fi: off for #29, #31 and #33; on for #1, #2, #3, #6, #12, #21, #23, #26 (and #9, #17).
+
+=== RA's cross-night test rerun (unnormalised features)
+  RA's set with #9, #17 (13 steps):
+    C1 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 4; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: empty 2, sitting 2
+    C1 today -> 21 Dec: 6/13 (0.46; 95 % 0.19-0.75)
+    C2 21 Dec -> today: five classes 14/28 (0.50; 95 % 0.31-0.69); standing/sitting named right 4/8; empty: lying 4; walking: walking 10, standing 2; standing: standing 4; sitting: standing 4; lying: sitting 4
+    C2 today -> 21 Dec: 7/13 (0.54; 95 % 0.25-0.81)
+    C3 21 Dec -> today: five classes 12/28 (0.43; 95 % 0.24-0.63); standing/sitting named right 4/8; empty: lying 4; walking: walking 8, sitting 4; standing: standing 4; sitting: standing 4; lying: sitting 4
+    C3 today -> 21 Dec: 7/13 (0.54; 95 % 0.25-0.81)
+    C4 21 Dec -> today: five classes 20/28 (0.71; 95 % 0.51-0.87); standing/sitting named right 4/8; empty: empty 4; walking: walking 12; standing: standing 4; sitting: walking 1, standing 3; lying: empty 4
+    C4 today -> 21 Dec: 4/13 (0.31; 95 % 0.09-0.61)
+    C6 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 4; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: empty 2, sitting 2
+    C6 today -> 21 Dec: 6/13 (0.46; 95 % 0.19-0.75)
+  the corrected set (#29, #31 only) (11 steps):
+    C1 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 4; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: empty 2, sitting 2
+    C1 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77)
+    C2 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: lying 4; walking: walking 12; standing: standing 4; sitting: standing 4; lying: sitting 4
+    C2 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77)
+    C3 21 Dec -> today: five classes 12/28 (0.43; 95 % 0.24-0.63); standing/sitting named right 4/8; empty: lying 4; walking: walking 8, sitting 4; standing: standing 4; sitting: standing 4; lying: sitting 4
+    C3 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77)
+    C4 21 Dec -> today: five classes 19/28 (0.68; 95 % 0.48-0.84); standing/sitting named right 4/8; empty: empty 3, lying 1; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: lying 4
+    C4 today -> 21 Dec: 4/11 (0.36; 95 % 0.11-0.69)
+    C6 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 4; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: empty 2, sitting 2
+    C6 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77)
+
+=== Features as robust z against each session's own empty recording (corrected 21 Dec set)
+  z values (z F1, z r, z F3, z F4):
+    21 Dec # 1 empty        +0.5     +1.6     +0.9     +0.0
+    21 Dec # 2 empty        -1.1     +1.1     -0.7     +0.0
+    21 Dec # 3 sitting      +0.4     +6.2     +2.7     +0.0
+    21 Dec # 6 walking     +40.6    +18.1     +9.8    +48.5
+    21 Dec #12 lying        -0.4     +1.2     +0.5     +0.0
+    21 Dec #21 lying        -0.4     +0.2     +0.4     +0.0
+    21 Dec #23 walking     +34.8    +16.8     +8.4    +48.2
+    21 Dec #26 sitting      +0.3     -0.4     +0.6     +0.0
+    21 Dec #29 standing     +0.5    +18.2    +13.1     +0.0
+    21 Dec #31 standing     +3.2    +26.9    +20.4     +6.4
+    21 Dec #33 empty        -0.8     -0.7     -0.7     +0.0
+    27 Dec # 1 walking     +59.9    +31.2    +15.6    +50.0
+    27 Dec # 2 standing     +1.0    +56.5    +34.7     +5.9
+    27 Dec # 3 empty        -2.4     -1.0     +1.0     +0.0
+    27 Dec # 4 lying        -1.5     +7.1     +4.6     +0.0
+    27 Dec # 5 walking     +10.4    +28.8    +14.4    +36.4
+    27 Dec # 6 sitting      -2.0    +47.2    +23.9     +0.0
+    27 Dec # 7 walking     +57.4    +34.9     +9.4    +50.0
+    27 Dec # 8 sitting      -1.2    +42.4    +25.4     +0.0
+    27 Dec # 9 walking     +12.1    +27.5    +13.2    +41.9
+    27 Dec #10 lying        -1.6     +4.3     +4.1     +0.0
+    27 Dec #11 walking     +52.9    +30.9    +17.7    +50.0
+    27 Dec #12 standing     +0.3    +58.2    +24.3     +4.4
+    27 Dec #13 walking     +61.8    +37.5    +20.2    +50.0
+    27 Dec #14 empty        -2.4     +0.2     +0.3     +0.0
+    27 Dec #15 walking     +53.4    +31.2     +9.8    +50.0
+    27 Dec #16 lying        -2.3    +16.0     +8.8     +0.0
+    27 Dec #17 walking     +10.3    +33.7    +13.2    +34.6
+    27 Dec #18 walking     +62.5    +31.6    +16.1    +50.0
+    27 Dec #19 empty        -1.9     -1.4     -0.1     +0.0
+    27 Dec #20 standing     -0.4    +47.8    +28.1     +2.6
+    27 Dec #21 sitting      -1.1    +39.0    +19.6     +0.7
+    27 Dec #22 empty        -1.4     -2.8     -0.4     +0.0
+    27 Dec #23 walking     +11.8    +28.1    +13.1    +39.1
+    27 Dec #24 sitting      -1.5    +37.4    +24.9     +2.2
+    27 Dec #25 standing    +17.8    +59.8    +37.5    +33.5
+    27 Dec #26 walking     +55.9    +37.8    +18.7    +50.0
+    27 Dec #27 lying        -1.5    +10.8     +7.7     +0.0
+    27 Dec #28 walking     +55.0    +35.5    +18.3    +50.0
+    C1 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 4; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: standing 1, sitting 3
+    C1 today -> 21 Dec: 6/11 (0.55; 95 % 0.23-0.83); #1 empty->empty, #2 empty->empty, #3 sitting->sitting, #6 walking->walking, #12 lying->empty, #21 lying->empty, #23 walking->walking, #26 sitting->empty, #29 standing->sitting, #31 standing->sitting, #33 empty->empty
+    C2 21 Dec -> today: five classes 15/28 (0.54; 95 % 0.34-0.72); standing/sitting named right 4/8; empty: empty 2, lying 2; walking: walking 9, standing 3; standing: standing 4; sitting: standing 4; lying: standing 1, sitting 3
+    C2 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77); #1 empty->empty, #2 empty->empty, #3 sitting->lying, #6 walking->walking, #12 lying->empty, #21 lying->empty, #23 walking->walking, #26 sitting->empty, #29 standing->lying, #31 standing->sitting, #33 empty->empty
+    C3 21 Dec -> today: five classes 15/28 (0.54; 95 % 0.34-0.72); standing/sitting named right 3/8; empty: lying 4; walking: walking 12; standing: empty 1, standing 3; sitting: standing 4; lying: standing 2, sitting 2
+    C3 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77); #1 empty->empty, #2 empty->empty, #3 sitting->lying, #6 walking->walking, #12 lying->empty, #21 lying->empty, #23 walking->walking, #26 sitting->empty, #29 standing->lying, #31 standing->sitting, #33 empty->empty
+    C4 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 1, lying 3; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: standing 1, lying 3
+    C4 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77); #1 empty->empty, #2 empty->empty, #3 sitting->lying, #6 walking->walking, #12 lying->empty, #21 lying->empty, #23 walking->walking, #26 sitting->empty, #29 standing->lying, #31 standing->lying, #33 empty->empty
+    C6 21 Dec -> today: five classes 16/28 (0.57; 95 % 0.37-0.76); standing/sitting named right 4/8; empty: empty 4; walking: walking 8, standing 4; standing: standing 4; sitting: standing 4; lying: standing 1, sitting 3
+    C6 today -> 21 Dec: 5/11 (0.45; 95 % 0.17-0.77); #1 empty->empty, #2 empty->empty, #3 sitting->lying, #6 walking->walking, #12 lying->empty, #21 lying->empty, #23 walking->walking, #26 sitting->empty, #29 standing->lying, #31 standing->sitting, #33 empty->empty
+
+=== Walking distance across nights, fast level over the session's walk moving median
+  walk moving medians: 24 Dec 0.214, today 0.337
+  24 Dec: A1 1.77, 1.61, 1.72, 1.78; A2 1.27, 1.31, 1.16, 1.17; A3 0.19, 0.37, 0.32, 0.22
+  today: A1 1.62, 1.49, 1.50, 1.55; A2 1.70, 1.75, 1.78, 1.58; A3 0.23, 0.28, 0.23, 0.27
+  fitted on 24 Dec, tested on today: three classes (nearest training median) 8/12; far against near 12/12
+  fitted on today, tested on 24 Dec: three classes (nearest training median) 5/12; far against near 12/12

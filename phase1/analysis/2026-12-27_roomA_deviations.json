@@ -1,0 +1,14 @@
+{
+ "description": "Deviations for the Room A blind test (session 2026-12-27_084520), collected after the answers were committed (7edf141). The page holds one note (08:45:51), the set-up measurements, which names no trial. No deviation changes the truth of any trial, so the deviations list is empty. Two protocol notes from the inventory are recorded below with the tester's answers; they change no truth.",
+ "deviations": [],
+ "protocol_notes": [
+  {"trials": [19], "what": "nobody-home trial: no 'Truth: Empty' click on the page (trials 3, 14 and 22 have one)",
+   "asked": "did you leave the building as on the other three nobody-home trials?",
+   "tester": "yes", "time": "10:56", "truth_changed": false},
+  {"trials": [9, 10, 11, 12, 13, 15, 17, 21, 24, 26, 27, 28], "what": "start delay 10 s (trials 9 and 11) or 20 s (the others) instead of the card's 30 s",
+   "asked": "were you in place and doing what the card said within about half a minute after the start sound?",
+   "tester": "yes", "time": "10:56", "truth_changed": false},
+  {"trials": "all", "what": "anything else that differed from a card, and anyone else in the building",
+   "asked": "anything else?", "tester": "nothing", "time": "10:50", "truth_changed": false}
+ ]
+}

@@ -1,0 +1,33 @@
+====================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT. Stand-ins of one person stand in for the helper.
+Option P, the helper alone: 2026-12-21_223210_session.json
+====================================================================================================
+THE COUNTS (registered rules and cuts, J1b-z; no pass mark):
+  P1 helper Room A walking: called walking; strongest board names Room A (right)
+  P2 helper Room B standing: present, called still
+  P3 helper Room C walking: called walking; strongest board names Room C (right)
+  P4 helper Room A standing: present, called still
+  P5 helper Room B walking: called walking; strongest board names Room B (right)
+  P6 helper Room B sitting: found by the plain statistic: no; by the projection: yes
+  walks called walking 3 of 3, rooms right 3 of 3 (predicted 3 of 3 and 3 of 3); stands present and called still 2 of 2 (predicted 2 of 2)
+  sitting (P6): found by the plain statistic: no; by the projection: yes; to be read against the user's own rate with the same rule on 2026-12-21 (cold start, 30-100 s): projection 4 of 6 in the frozen run (4 of 6 in S19's: near z 5 the shuffles decide), plain 0 of 6
+
+THE SIZES (best of 3 links), headline first: the clean pairs, same night and same place
+  P1 against E1 (both walking in Room A, same night): fast +0.339 against +0.365; slow +0.489 against +0.495
+  P6 against E0 (both sitting, same night): slow +0.010 against -0.015; projection +0.360 against +0.082 (sitting does not repeat well even for one person (about 8 dB between rounds))
+
+  each step against the user's range of the same kind:
+  P1 (walking): against 2026-12-21: fast +0.339 (inside +0.142 to +0.368); slow +0.489 (inside +0.383 to +0.700) [against 2026-12-21 the comparison mixes person and night (the boards were taped anew; levels differ)]
+  P1 (walking): against the same night's main session: fast +0.339 (above +0.142 to +0.328); slow +0.489 (inside +0.383 to +0.591)
+  P2 (standing): against 2026-12-21: fast -0.005 (inside -0.011 to +0.121); slow +0.662 (inside +0.033 to +0.822) [against 2026-12-21 the comparison mixes person and night (the boards were taped anew; levels differ)]
+  P2 (standing): against the same night's main session: fast -0.005 (inside -0.011 to -0.004); slow +0.662 (above +0.312 to +0.314)
+  P3 (walking): against 2026-12-21: fast +0.242 (inside +0.142 to +0.368); slow +0.700 (inside +0.383 to +0.700) [against 2026-12-21 the comparison mixes person and night (the boards were taped anew; levels differ)]
+  P3 (walking): against the same night's main session: fast +0.242 (inside +0.142 to +0.328); slow +0.700 (above +0.383 to +0.591)
+  P4 (standing): against 2026-12-21: fast -0.008 (inside -0.011 to +0.121); slow +0.486 (inside +0.033 to +0.822) [against 2026-12-21 the comparison mixes person and night (the boards were taped anew; levels differ)]
+  P4 (standing): against the same night's main session: fast -0.008 (inside -0.011 to -0.004); slow +0.486 (above +0.312 to +0.314)
+  P5 (walking): against 2026-12-21: fast +0.368 (inside +0.142 to +0.368); slow +0.483 (inside +0.383 to +0.700) [against 2026-12-21 the comparison mixes person and night (the boards were taped anew; levels differ)]
+  P5 (walking): against the same night's main session: fast +0.368 (above +0.142 to +0.328); slow +0.483 (inside +0.383 to +0.591)
+  P6 (sitting): against 2026-12-21: fast -0.015 (inside -0.015 to -0.006); slow +0.010 (inside -0.020 to +0.028); proj +0.360 (inside +0.082 to +0.360) [against 2026-12-21 the comparison mixes person and night (the boards were taped anew; levels differ)]
+  P6 (sitting): against the same night's main session: fast -0.015 (below -0.013 to -0.006); slow +0.010 (below +0.023 to +0.028); proj +0.360 (above +0.193 to +0.345)
+
+DRY RUN ON OLD DATA. NOT A RESULT.

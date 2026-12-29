@@ -1,0 +1,12 @@
+S4b (post hoc): the slow statistic in nobody recordings, 50 s windows from 60 s: median value, and windows with J1b-z slow above 5
+
+  Wallhack LOS/BQ              (packets off the main level ratio 28.4 %): as registered +0.609, z>5 in 10/10; main level only +0.556, z>5 in 10/10; first component out +0.475, z>5 in 10/10
+  Wallhack LOS/PIFA            (packets off the main level ratio 17.6 %): as registered +0.427, z>5 in 10/10; main level only +0.389, z>5 in 10/10; first component out +0.224, z>5 in 10/10
+  Wallhack NLOS/BQ             (packets off the main level ratio  7.9 %): as registered +0.370, z>5 in 10/10; main level only +0.485, z>5 in 10/10; first component out +0.290, z>5 in 10/10
+  Wallhack NLOS/PIFA           (packets off the main level ratio 12.3 %): as registered +0.361, z>5 in 9/10; main level only +0.506, z>5 in 9/10; first component out +0.270, z>5 in 10/10
+  3DO d1/b1                    (packets off the main level ratio  0.0 %): as registered -0.031, z>5 in 0/10; main level only -0.031, z>5 in 0/10; first component out -0.030, z>5 in 0/10
+  3DO d1/b2                    (packets off the main level ratio  0.0 %): as registered -0.037, z>5 in 0/10; main level only -0.037, z>5 in 0/10; first component out -0.036, z>5 in 0/10
+  3DO d3/b1                    (packets off the main level ratio  3.1 %): as registered -0.034, z>5 in 1/10; main level only -0.035, z>5 in 1/10; first component out -0.035, z>5 in 1/10
+  3DO d3/b2                    (packets off the main level ratio  1.2 %): as registered -0.029, z>5 in 0/10; main level only -0.030, z>5 in 0/10; first component out -0.031, z>5 in 0/10
+  ours 2026-12-21 #33 orange   (packets off the main level ratio  0.6 %): as registered -0.043, z>5 in 0/4; main level only -0.039, z>5 in 0/4; first component out -0.028, z>5 in 0/4
+  ours 2026-12-21 #33 yellow   (packets off the main level ratio 26.0 %): as registered -0.044, z>5 in 0/4; main level only -0.044, z>5 in 0/4; first component out -0.032, z>5 in 0/4

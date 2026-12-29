@@ -1,0 +1,18 @@
+====================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT.
+Option N, a night with nobody downstairs: 2026-12-21_223210_session.json #33, 2026-12-22 00:44 to 00:49 (ended by STOP)
+====================================================================================================
+
+PRIMARY: the cold-start rule (J1b-z, fast or plain slow z above 5 on any link) fires in 0 of 4 windows of 50 s (0.00 %, exact 95 % interval 0.00-60.24 %), 0.00 alarms an hour over 0.1 hours; predicted under 1 % of windows: as predicted
+secondary: V1 (thresholds fast +0.0080, slow +0.0333 from the first 10 minutes) fires in 0 of 0 later windows (0.00 %, nan-nan %)
+secondary: the projection's J1b-z fires in 0 of 4 windows (0.00 %, 0.00-60.24 %)
+
+every alarm (clock time; which reading; each link's z fast / plain slow / projection; loss):
+  none
+
+link levels and loss per hour (median over the hour's windows; description):
+  hour 1 (from 00:45): orange -59 dBm, loss 1.0 %; white -65 dBm, loss 0.6 %; yellow -51 dBm, loss 1.4 %
+
+This measures nobody on THIS floor; people upstairs are part of the real world the system is meant to stay quiet for.
+
+DRY RUN ON OLD DATA. NOT A RESULT.

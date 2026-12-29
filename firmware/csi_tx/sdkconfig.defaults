@@ -1,0 +1,15 @@
+# ESP-IDF settings for the TX. tools/fw.sh regenerates sdkconfig from this file
+# whenever it changes, so edit here instead of using menuconfig.
+CONFIG_IDF_TARGET="esp32"
+
+# Console at the same speed as the RX, so one monitor speed fits both.
+# (Why this value: see csi_rx/sdkconfig.defaults and docs/DECISIONS.md D-009.)
+CONFIG_ESP_CONSOLE_UART_CUSTOM=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=1500000
+
+# 1 ms scheduler tick so the send loop hits its 10 ms period exactly.
+CONFIG_FREERTOS_HZ=1000
+
+# Room for the ESP-NOW send queue on a busy channel (from Espressif's csi_send).
+CONFIG_ESP_WIFI_DYNAMIC_TX_BUFFER_NUM=128
+CONFIG_ESP_WIFI_AMPDU_TX_ENABLED=n

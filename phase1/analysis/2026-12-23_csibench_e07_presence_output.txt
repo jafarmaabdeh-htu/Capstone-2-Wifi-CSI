@@ -1,0 +1,3 @@
+CSI-Bench rooms E07 5G: scored 105 with people walking, 36 empty; no fast statistic at 30 a second: the walking cut is not scored
+   presence, no-setup rule: people found 46/105, false alarms 1/36, balanced 0.71
+   presence, V1 (five spreads): people found 1/105, false alarms 0/36, balanced 0.50

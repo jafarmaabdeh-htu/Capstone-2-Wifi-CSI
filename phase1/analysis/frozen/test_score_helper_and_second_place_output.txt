@@ -1,0 +1,129 @@
+1. quiet seconds: the frozen code against i2 / i_two_people
+ a. the same amplitudes given to both (code equality)
+  ok   walking #6 +10 s: per-second band power (3 x 50)                       max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #6 +10 s: floor power                                          max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #6 +10 s: band and floor powers of the spectrum                max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #23 +10 s: per-second band power (3 x 50)                      max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #23 +10 s: floor power                                         max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #23 +10 s: band and floor powers of the spectrum               max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #23 +60 s: per-second band power (3 x 50)                      max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #23 +60 s: floor power                                         max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #23 +60 s: band and floor powers of the spectrum               max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   sitting #3 +60 s: per-second band power (3 x 50)                       max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   sitting #3 +60 s: floor power                                          max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   sitting #3 +60 s: band and floor powers of the spectrum                max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   Empty #2 +60 s: per-second band power (3 x 50)                         max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   Empty #2 +60 s: floor power                                            max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   Empty #2 +60 s: band and floor powers of the spectrum                  max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   Empty #33 +110 s: per-second band power (3 x 50)                       max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   Empty #33 +110 s: floor power                                          max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   Empty #33 +110 s: band and floor powers of the spectrum                max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   baseline #1 +0 s: per-second band power (3 x 50)                       max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   baseline #1 +0 s: floor power                                          max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   baseline #1 +0 s: band and floor powers of the spectrum                max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   baseline #1 +50 s: per-second band power (3 x 50)                      max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   baseline #1 +50 s: floor power                                         max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   baseline #1 +50 s: band and floor powers of the spectrum               max |difference| (relative) 0.00e+00 (tolerance 1e-09)
+  ok   walking #6 +10 s: quiet-second share                                   max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   walking #23 +10 s: quiet-second share                                  max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   walking #23 +60 s: quiet-second share                                  max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   sitting #3 +60 s: quiet-second share                                   max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   Empty #2 +60 s: quiet-second share                                     max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   Empty #33 +110 s: quiet-second share                                   max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   baseline #1 +0 s: quiet-second share                                   max |difference| 0.00e+00 (tolerance 0e+00)
+  ok   baseline #1 +50 s: quiet-second share                                  max |difference| 0.00e+00 (tolerance 0e+00)
+ b. against the amplitude cache i2 read (per field, float16 storage)
+  ok   walking #6 +10 s: per-second band power, against the cache             max |difference| (relative) 5.21e-04 (tolerance 2e-03)
+  ok   walking #6 +10 s: floor power, against the cache                       max |difference| (relative) 6.37e-05 (tolerance 2e-03)
+  ok   walking #23 +10 s: per-second band power, against the cache            max |difference| (relative) 6.13e-04 (tolerance 2e-03)
+  ok   walking #23 +10 s: floor power, against the cache                      max |difference| (relative) 8.11e-05 (tolerance 2e-03)
+  ok   walking #23 +60 s: per-second band power, against the cache            max |difference| (relative) 5.51e-04 (tolerance 2e-03)
+  ok   walking #23 +60 s: floor power, against the cache                      max |difference| (relative) 3.64e-05 (tolerance 2e-03)
+  ok   sitting #3 +60 s: per-second band power, against the cache             max |difference| (relative) 5.69e-04 (tolerance 2e-03)
+  ok   sitting #3 +60 s: floor power, against the cache                       max |difference| (relative) 1.02e-04 (tolerance 2e-03)
+  ok   Empty #2 +60 s: per-second band power, against the cache               max |difference| (relative) 7.02e-04 (tolerance 2e-03)
+  ok   Empty #2 +60 s: floor power, against the cache                         max |difference| (relative) 8.05e-05 (tolerance 2e-03)
+  ok   Empty #33 +110 s: per-second band power, against the cache             max |difference| (relative) 7.14e-04 (tolerance 2e-03)
+  ok   Empty #33 +110 s: floor power, against the cache                       max |difference| (relative) 4.33e-05 (tolerance 2e-03)
+  ok   baseline #1 +0 s: per-second band power, against the cache             max |difference| (relative) 7.57e-04 (tolerance 2e-03)
+  ok   baseline #1 +0 s: floor power, against the cache                       max |difference| (relative) 7.11e-05 (tolerance 2e-03)
+  ok   baseline #1 +50 s: per-second band power, against the cache            max |difference| (relative) 8.81e-04 (tolerance 2e-03)
+  ok   baseline #1 +50 s: floor power, against the cache                      max |difference| (relative) 3.91e-05 (tolerance 2e-03)
+  ok   empty-house band-to-floor ratio, against the cache                     max |difference| (relative) 8.33e-05 (tolerance 2e-03)
+  ok   walking #6 +10 s: quiet-second share, against the cache                max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   walking #23 +10 s: quiet-second share, against the cache               max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   walking #23 +60 s: quiet-second share, against the cache               max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   sitting #3 +60 s: quiet-second share, against the cache                max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   Empty #2 +60 s: quiet-second share, against the cache                  max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   Empty #33 +110 s: quiet-second share, against the cache                max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   baseline #1 +0 s: quiet-second share, against the cache                max |difference| 0.00e+00 (tolerance 2e-02)
+  ok   baseline #1 +50 s: quiet-second share, against the cache               max |difference| 0.00e+00 (tolerance 2e-02)
+
+2. rule H's feature: the replay at the pinned page commit against the H study's feature cache, and the installed page against the pin
+  ok   pinned page 423629a: window times (2026-12-20_020702, 2810 windows)    max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   pinned page 423629a: place vectors                                     max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #2            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #3            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #4            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #5            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #6            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #7            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #8            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #9            max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   installed page (phase1/session) against the pin, segment #10           max |difference| 0.00e+00 (tolerance 1e-12)
+
+3. rule H's decision: the frozen rule_h against the H study's scaled / predict, window by window
+  ok   rule H answers, all 2810 windows (h = 0.35)                            identical
+  ok   rule H answers at h = 0.2 (the threshold is used the same way)         identical
+  ok   rule H answers at h = 0.5 (the threshold is used the same way)         identical
+  ok   rule H answers at h = 0.8 (the threshold is used the same way)         identical
+
+4. block C's rules as block F applies them
+  ok   packet cleaning, walk #6 TX1: times, sequence numbers, amplitudes      identical
+  ok   packet cleaning, walk #6 TX2: times, sequence numbers, amplitudes      identical
+  ok   packet cleaning, walk #6 TX3: times, sequence numbers, amplitudes      identical
+  ok   packet cleaning, stand #4 TX1: times, sequence numbers, amplitudes     identical
+  ok   packet cleaning, stand #4 TX2: times, sequence numbers, amplitudes     identical
+  ok   packet cleaning, stand #4 TX3: times, sequence numbers, amplitudes     identical
+  ok   packet cleaning, empty #33 TX1: times, sequence numbers, amplitudes    identical
+  ok   packet cleaning, empty #33 TX2: times, sequence numbers, amplitudes    identical
+  ok   packet cleaning, empty #33 TX3: times, sequence numbers, amplitudes    identical
+  ok   packet cleaning, walk2 #27 TX1: times, sequence numbers, amplitudes    identical
+  ok   packet cleaning, walk2 #27 TX2: times, sequence numbers, amplitudes    identical
+  ok   packet cleaning, walk2 #27 TX3: times, sequence numbers, amplitudes    identical
+  ok   packet cleaning, sit #7 TX1: times, sequence numbers, amplitudes       identical
+  ok   packet cleaning, sit #7 TX2: times, sequence numbers, amplitudes       identical
+  ok   packet cleaning, sit #7 TX3: times, sequence numbers, amplitudes       identical
+  ok   packet cleaning, base #1 TX1: times, sequence numbers, amplitudes      identical
+  ok   packet cleaning, base #1 TX2: times, sequence numbers, amplitudes      identical
+  ok   packet cleaning, base #1 TX3: times, sequence numbers, amplitudes      identical
+  ok   statistics, walk #6 TX1 (fast, plain slow, projection)                 max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, walk #6 TX2 (fast, plain slow, projection)                 max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, walk #6 TX3 (fast, plain slow, projection)                 max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, stand #4 TX1 (fast, plain slow, projection)                max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, stand #4 TX2 (fast, plain slow, projection)                max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, stand #4 TX3 (fast, plain slow, projection)                max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, empty #33 TX1 (fast, plain slow, projection)               max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, empty #33 TX2 (fast, plain slow, projection)               max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, empty #33 TX3 (fast, plain slow, projection)               max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, walk2 #27 TX1 (fast, plain slow, projection)               max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, walk2 #27 TX2 (fast, plain slow, projection)               max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, walk2 #27 TX3 (fast, plain slow, projection)               max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, sit #7 TX1 (fast, plain slow, projection)                  max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, sit #7 TX2 (fast, plain slow, projection)                  max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   statistics, sit #7 TX3 (fast, plain slow, projection)                  max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   V1 thresholds from the baseline #1 (block F's way against block C's)   max |difference| 0.00e+00 (tolerance 1e-12)
+  ok   calls, walk #6 10-60 s: walking / walking, strongest board Room A      identical
+  ok   calls, stand #4 10-60 s: still / still, strongest board Room C         identical
+  ok   calls, empty #33 60-110 s: not present / not present, strongest board Room B identical
+  ok   calls, walk2 #27 10-60 s: walking / walking, strongest board Room B    identical
+  ok   calls, sit #7 10-60 s: not present / not present, strongest board Room C identical
+
+5. the exact 95 % interval against published values
+  ok   Clopper-Pearson 0 of 8                                                 max |difference| 1.66e-05 (tolerance 1e-04)
+  ok   Clopper-Pearson 1 of 20                                                max |difference| 3.49e-05 (tolerance 1e-04)
+  ok   Clopper-Pearson 3 of 20                                                max |difference| 2.91e-05 (tolerance 1e-04)
+  ok   Clopper-Pearson 20 of 20                                               max |difference| 3.35e-05 (tolerance 1e-04)
+
+ALL CHECKS PASSED
+exit 0

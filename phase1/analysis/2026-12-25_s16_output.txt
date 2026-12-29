@@ -1,0 +1,19 @@
+S16. THE BODY IS NOT A POINT (a model only; exploratory, POST HOC; plan a789be2). Point 1/(d1^2 d2^2), pole 1/(d1 d2 (d1+d2)), plate 1/(d1+d2)^2; walls as the two-leg model
+
+(a) THE PER-MARK FORECAST: steps mark 1 -> 2 / 2 -> 3 (dB), median over the forecast's geometries; the model's error about 3.7 dB per difference
+  Room A: point +14.6 / +10.2; pole +10.2 / +7.5; plate +5.7 / +4.8 | data +2.1 / +7.6; pole minus data +8.1 / -0.1 | old forecast +14.6 / +10.2 | first Fresnel radius at marks 1/2/3: 0.23 / 0.38 / 0.53 m
+  Room B: point +10.2 / +9.3; pole +5.7 / +6.6; plate +1.1 / +3.9 | data +0.6 / +2.9; pole minus data +5.1 / +3.7 | old forecast +10.2 / +9.3 | first Fresnel radius at marks 1/2/3: 0.23 / 0.40 / 0.55 m
+  Room C: point +11.8 / +8.1; pole +7.2 / +5.5; plate +2.4 / +2.9 | data +1.0 / +7.0; pole minus data +6.2 / -1.5 | old forecast +11.8 / +8.1 | first Fresnel radius at marks 1/2/3: 0.24 / 0.42 / 0.57 m
+
+(b) BLOCK D AND D-X with the pole law (median over spots and the four beds; a vertical pole is a crude stand-in for a lying body)
+  point: block D over normal lying +14.4, sitting +10.9; D-x over block D lying +9.6, sitting +3.0; D-x over normal lying +24.0
+  pole: block D over normal lying +13.8, sitting +9.7; D-x over block D lying +7.0, sitting +2.8; D-x over normal lying +20.7
+
+(c) ORANGE'S ANTENNA: the frame's head piece (1.9 m) against its side piece on the hallway side at chest height; pink at 0.75 m
+  head piece 1.9 m: mirror height at C1/C2/C3 1.81 / 1.67 / 1.55 m (standing trunk 0.9-1.5, head to 1.7); on Room C's bed 1.61 m (standing on, sitting off, lying off); direct path to pink 5.99 m (plan-view walls the same for both spots)
+  side piece 1.0 m: mirror height at C1/C2/C3 0.98 / 0.95 / 0.92 m (standing trunk 0.9-1.5, head to 1.7); on Room C's bed 0.94 m (standing on, sitting on, lying off); direct path to pink 5.88 m (plan-view walls the same for both spots)
+  side piece 1.1 m: mirror height at C1/C2/C3 1.07 / 1.03 / 0.99 m (standing trunk 0.9-1.5, head to 1.7); on Room C's bed 1.01 m (standing on, sitting on, lying off); direct path to pink 5.88 m (plan-view walls the same for both spots)
+  side piece 1.2 m: mirror height at C1/C2/C3 1.17 / 1.11 / 1.06 m (standing trunk 0.9-1.5, head to 1.7); on Room C's bed 1.09 m (standing on, sitting on, lying off); direct path to pink 5.89 m (plan-view walls the same for both spots)
+  side piece 1.3 m: mirror height at C1/C2/C3 1.26 / 1.19 / 1.13 m (standing trunk 0.9-1.5, head to 1.7); on Room C's bed 1.16 m (standing on, sitting on, lying off); direct path to pink 5.90 m (plan-view walls the same for both spots)
+  both spots sit on the fixed frame, so neither moves with the door; the model's walls are in plan view, so a wall or lintel above the door is not seen
+  heights compatible with today's curves: for the mirror height at C1 to lie on a standing body (at most about 1.6 m), the antenna must be below about 1.7 m; any height from the floor to about head height meets this, so the model cannot pin today's heights

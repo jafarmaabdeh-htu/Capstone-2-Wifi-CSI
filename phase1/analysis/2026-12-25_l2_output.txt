@@ -1,0 +1,36 @@
+L2. A KNOWN-ANSWER CHECK OF A BREATHING DETECTOR (fixed in plan 71c8d1c before any of our recordings was read with it)
+  S1: max over 0.15-0.50 Hz of the mean over the projection series of P(f) + 0.5 P(2f), each series whitened by its median over 0.08-1.0 Hz;
+  S2: share of the 0.1-0.6 Hz power of the window's first principal component in its strongest bin. 5 Hz blocks, trend under 0.08 Hz removed.
+
+  3DO (ESP32-S3, one person lying on the floor between directional antennas, through plasterboard): 111 lying and 151 empty 60 s windows
+    S1: AUC lying against empty 0.958 (p by recordings 0.0005); by day d1 0.95; d2 1.00; d3 0.89; medians lying 7.761, empty 3.981
+    S2: AUC lying against empty 0.653 (p by recordings 0.0055); by day d1 0.64; d2 0.79; d3 0.47; medians lying 0.039, empty 0.033
+
+  CSI-Bench E09 (a home, 5 GHz, 30 packets/s, 10 s samples): 399 asleep, 298 empty
+    S1: AUC asleep against empty, pooled 0.765 (p 0.0001); per device (description): EchoDot_2gen 0.93; EchoDot_3gen 0.74; EchoPlus 0.58; GoogleNestHub 0.76; EchoDot_2gen nan; EchoDot_3gen nan; EchoPlus nan; GoogleNestHub nan; EchoDot_2gen 0.91; EchoDot_3gen 0.93; EchoPlus 0.85; GoogleNestHub 0.87; EchoDot_2gen 0.92; EchoDot_3gen 0.75; EchoPlus 0.73; GoogleNestHub 0.69
+    S2: AUC asleep against empty, pooled 0.549 (p 0.0156); per device (description): EchoDot_2gen 0.65; EchoDot_3gen 0.69; EchoPlus 0.53; GoogleNestHub 0.55; EchoDot_2gen nan; EchoDot_3gen nan; EchoPlus nan; GoogleNestHub nan; EchoDot_2gen 0.65; EchoDot_3gen 0.64; EchoPlus 0.50; GoogleNestHub 0.67; EchoDot_2gen 0.36; EchoDot_3gen 0.56; EchoPlus 0.55; GoogleNestHub 0.45
+
+  Intel (CSI_complex1_aligned_fixedPiOffset_20MHz_OneSitting_IFcomputer): 3771 packets over 69 s (55/s)
+
+  Intel (CSI_complex1_aligned_fixedPiOffset_20MHz_Empty): 4480 packets over 81 s (55/s)
+    S1: AUC sitting at the computer against empty nan (0 vs 1 windows; one recording each, so no p)
+    S2: AUC sitting at the computer against empty nan (0 vs 1 windows; one recording each, so no p)
+
+  PASS (S1 AUC >= 0.80 with p < 0.05 on 3DO lying or CSI-Bench E09): YES
+
+  OUR HOUSE (read only after the pass)
+  nulls: 68 60 s windows of every night (from 60 s, every 30 s)
+    S1 board orange: lying AUC 0.59, above the nulls' 99th pct 0/12; sitting AUC 0.68, above the nulls' 99th pct 0/12; standing AUC 1.00, above the nulls' 99th pct 12/12
+    S1 board white : lying AUC 0.51, above the nulls' 99th pct 1/12; sitting AUC 0.60, above the nulls' 99th pct 1/12; standing AUC 0.77, above the nulls' 99th pct 8/12
+    S1 board yellow: lying AUC 0.61, above the nulls' 99th pct 0/12; sitting AUC 0.67, above the nulls' 99th pct 0/12; standing AUC 0.96, above the nulls' 99th pct 6/12
+    S1 best board  : lying AUC 0.64, above the nulls' 99th pct 0/12; sitting AUC 0.72, above the nulls' 99th pct 1/12; standing AUC 1.00, above the nulls' 99th pct 12/12
+    S2 board orange: lying AUC 0.51, above the nulls' 99th pct 2/12; sitting AUC 0.50, above the nulls' 99th pct 2/12; standing AUC 0.74, above the nulls' 99th pct 3/12
+    S2 board white : lying AUC 0.53, above the nulls' 99th pct 0/12; sitting AUC 0.50, above the nulls' 99th pct 1/12; standing AUC 0.83, above the nulls' 99th pct 0/12
+    S2 board yellow: lying AUC 0.61, above the nulls' 99th pct 0/12; sitting AUC 0.60, above the nulls' 99th pct 0/12; standing AUC 0.74, above the nulls' 99th pct 0/12
+    S2 best board  : lying AUC 0.54, above the nulls' 99th pct 0/12; sitting AUC 0.54, above the nulls' 99th pct 1/12; standing AUC 0.81, above the nulls' 99th pct 0/12
+
+  24 December PM, gated (cut-outs -1..+8 s around each cue; windows from 30 to 330 s every 30 s; nulls with the same cut-outs)
+    PM_sit S1: orange AUC 0.94, above 99th pct 9/11; white AUC 0.79, above 99th pct 3/11; yellow AUC 0.87, above 99th pct 4/11; best AUC 0.93, above 99th pct 6/11
+    PM_sit S2: orange AUC 0.85, above 99th pct 7/11; white AUC 0.83, above 99th pct 4/11; yellow AUC 0.74, above 99th pct 5/11; best AUC 0.93, above 99th pct 8/11
+    PM_lie S1: orange AUC 0.91, above 99th pct 5/11; white AUC 0.61, above 99th pct 3/11; yellow AUC 0.71, above 99th pct 1/11; best AUC 0.89, above 99th pct 6/11
+    PM_lie S2: orange AUC 0.75, above 99th pct 6/11; white AUC 0.59, above 99th pct 0/11; yellow AUC 0.55, above 99th pct 1/11; best AUC 0.86, above 99th pct 6/11

@@ -1,0 +1,38 @@
+RB-3b, after the test (plan 00cca4f). Frozen cuts: very close under 5.96 Hz, far above 22.7 Hz.
+
+=== 1. Sensitivity (Room A, yellow): A1 against A2 fitted on one night, tested on the other; three classes by the training night's medians
+  80 %               A1/A2: 24->27 8/8, 27->24 8/8 | three classes: 24->27 12/12, 27->24 12/12 | A1 2.7, 3.1, 3.1, 3.1, 3.1, 3.1, 2.3, 3.1; A2 5.5, 5.5, 5.1, 5.1, 5.1, 5.1, 4.3, 4.7
+  85 %               A1/A2: 24->27 8/8, 27->24 8/8 | three classes: 24->27 12/12, 27->24 12/12 | A1 3.5, 3.9, 3.9, 3.5, 3.5, 3.5, 3.1, 3.5; A2 6.2, 6.2, 5.9, 5.5, 5.9, 5.9, 5.1, 5.9
+  90 %               A1/A2: 24->27 8/8, 27->24 8/8 | three classes: 24->27 12/12, 27->24 12/12 | A1 4.3, 4.7, 5.1, 4.3, 4.7, 4.7, 3.9, 4.3; A2 9.8, 8.2, 7.4, 7.0, 7.0, 7.4, 6.2, 7.0
+  95 %               A1/A2: 24->27 4/8, 27->24 4/8 | three classes: 24->27 8/12, 27->24 7/12 | A1 12.5, 12.9, 9.4, 8.6, 6.2, 7.0, 5.5, 6.6; A2 28.1, 14.5, 11.3, 14.1, 9.4, 9.4, 8.2, 9.0
+  90 %, first half   A1/A2: 24->27 8/8, 27->24 7/8 | three classes: 24->27 12/12, 27->24 12/12 | A1 5.5, 4.3, 5.1, 3.9, 4.3, 4.3, 3.5, 4.3; A2 6.2, 7.0, 7.0, 7.0, 6.6, 7.4, 6.6, 7.0
+  90 %, second half  A1/A2: 24->27 8/8, 27->24 8/8 | three classes: 24->27 11/12, 27->24 12/12 | A1 3.9, 5.1, 5.1, 4.3, 4.7, 4.7, 3.9, 4.3; A2 15.2, 9.4, 7.8, 6.6, 7.4, 7.8, 5.9, 7.0
+
+=== 2. Luck over the list: A1/A2 labels shuffled within each night, all nine candidates, 1000 runs
+  the real labels: candidates at 8/8 both ways: ['DOPPLER']
+  shuffled: runs where any candidate reached 8/8 both ways: 0 of 1000 -> p = 0.0010; by candidate: none
+
+=== 3. Out of sample, frozen cuts, no refit (three classes; far against near)
+  Room A, 24 Dec + today (the walks the cuts came from; in sample): three classes 24/24; far against near 24/24 | mark 1 4.3 Hz -> very close; mark 3 41.4 Hz -> far; mark 2 9.8 Hz -> close; mark 3 35.5 Hz -> far; mark 2 8.2 Hz -> close; mark 1 4.7 Hz -> very close; mark 3 39.1 Hz -> far; mark 1 5.1 Hz -> very close; mark 2 7.4 Hz -> close; mark 2 7.0 Hz -> close; mark 1 4.3 Hz -> very close; mark 3 40.6 Hz -> far; mark 2 7.0 Hz -> close; mark 3 36.7 Hz -> far; mark 1 4.7 Hz -> very close; mark 3 34.4 Hz -> far; mark 1 4.7 Hz -> very close; mark 2 7.4 Hz -> close; mark 1 3.9 Hz -> very close; mark 3 36.7 Hz -> far; mark 2 6.2 Hz -> close; mark 3 35.5 Hz -> far; mark 2 7.0 Hz -> close; mark 1 4.3 Hz -> very close
+  a) 21 Dec Room A small circles, yellow: three classes 2/3; far against near 3/3 | mark 1 10.5 Hz -> close; mark 2 8.2 Hz -> close; mark 3 39.1 Hz -> far
+  b) 24 Dec Room C distance steps, orange: three classes 8/12; far against near 11/12 | mark 3 38.3 Hz -> far; mark 1 5.5 Hz -> very close; mark 2 28.5 Hz -> far; mark 1 5.1 Hz -> very close; mark 3 36.3 Hz -> far; mark 2 5.5 Hz -> very close; mark 3 35.5 Hz -> far; mark 1 5.9 Hz -> very close; mark 2 5.5 Hz -> very close; mark 1 5.5 Hz -> very close; mark 3 37.5 Hz -> far; mark 2 4.7 Hz -> very close
+  b) 24 Dec Room B distance steps, white: three classes 4/6; far against near 6/6 | mark 2 19.5 Hz -> close; mark 3 35.2 Hz -> far; mark 1 8.6 Hz -> close; mark 2 13.3 Hz -> close; mark 1 12.9 Hz -> close; mark 3 36.3 Hz -> far
+  b) 21 Dec Room B small circles, white: three classes 1/3; far against near 2/3 | mark 1 8.6 Hz -> close; mark 2 10.2 Hz -> close; mark 3 11.3 Hz -> close
+  b) 21 Dec Room C small circles, orange: three classes 1/3; far against near 2/3 | mark 1 12.9 Hz -> close; mark 2 31.6 Hz -> far; mark 3 38.7 Hz -> far
+  marks on 21 Dec: A1-A3, B1-B3, C1-C3 at 0.5 / 1.75 / 3.70 m from each room's door board = very close / close / far (60 s small circles on the mark)
+  c) today SW_A: 23 windows of 10 s: very close 0, close 11, far 12
+  c) 24 Dec long Room A walk: 23 windows of 10 s: very close 0, close 9, far 14
+
+=== 4. A still person and the empty house (today, 30-100 s): the 90 % point
+  standing: 44.5, 44.5, 44.9, 42.2 Hz -> far, far, far, far
+  sitting: 44.9, 44.9, 44.9, 44.1 Hz -> far, far, far, far
+  lying: 45.3, 44.9, 44.9, 44.9 Hz -> far, far, far, far
+  empty: 45.3, 44.9, 44.9, 44.9 Hz -> far, far, far, far
+
+=== TABLE (frozen cuts)
+  Room A, 24 Dec + today (the walks the cuts came from; in sample) | n 24 | three classes 24/24 | far against near 24/24
+  a) 21 Dec Room A small circles, yellow | n 3 | three classes 2/3 | far against near 3/3
+  b) 24 Dec Room C distance steps, orange | n 12 | three classes 8/12 | far against near 11/12
+  b) 24 Dec Room B distance steps, white | n 6 | three classes 4/6 | far against near 6/6
+  b) 21 Dec Room B small circles, white | n 3 | three classes 1/3 | far against near 2/3
+  b) 21 Dec Room C small circles, orange | n 3 | three classes 1/3 | far against near 2/3

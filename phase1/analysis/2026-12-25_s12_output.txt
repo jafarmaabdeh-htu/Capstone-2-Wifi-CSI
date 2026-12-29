@@ -1,0 +1,36 @@
+S12. LARGE MOVEMENTS AND A HIGH LINE (exploratory, POST HOC; plan f340495). s = max(z_fast, z_slow) per board on the night's own baseline scale (S9.3)
+
+(a) Response by kind (cue windows -2..+6 s): median [range] of s over the 3 repetitions
+  sitting hand to head         any 8.8 [7.9-9.1]; orange 8.2 [3.4-9.1]; white 7.9 [5.7-8.8]
+  sitting look at the watch    any 8.6 [8.4-13.1]; orange 8.6 [8.4-13.1]; white 6.0 [3.9-7.0]
+  sitting shift weight         any 6.9 [5.4-12.1]; orange 6.4 [5.4-12.1]; white 5.0 [5.0-6.9]
+  sitting cross legs           any 11.2 [9.7-11.6]; orange 11.2 [9.7-11.6]; white 5.1 [5.1-9.1]
+  sitting reach to the side    any 9.7 [7.4-9.8]; orange 9.7 [7.4-9.8]; white 3.5 [2.3-8.7]
+  sitting scratch face         any 15.3 [8.1-15.3]; orange 15.3 [8.1-15.3]; white 5.1 [4.2-6.9]
+  lying   turn head            any 5.5 [2.0-13.6]; orange 5.5 [2.0-13.6]; white 1.3 [0.9-1.3]
+  lying   hand to chest        any 7.3 [4.5-11.1]; orange 7.3 [4.5-11.1]; white 1.1 [0.4-1.8]
+  lying   bend a knee          any 9.2 [8.4-11.1]; orange 9.2 [8.4-11.1]; white 4.8 [1.6-5.1]
+  lying   shift shoulders      any 10.6 [8.7-13.6]; orange 10.6 [8.7-13.6]; white 4.5 [4.0-6.2]
+  lying   half turn            any 11.8 [6.2-13.8]; orange 11.8 [6.2-13.8]; white 3.5 [1.5-4.1]
+  lying   scratch face         any 4.3 [2.6-4.4]; orange 4.3 [2.6-4.4]; white 1.9 [1.2-3.8]
+
+(b) The high line from every nobody-home recording of the four nights (from 60 s; 8 s windows every 4 s; any-board s on each night's own scale)
+  575 windows over 39.0 nobody-home minutes; the highest window s = 4.9; THE HIGH LINE = 9.8
+  measured: 0 false windows in 39.0 minutes (0.65 h); by the rule of three the rate of windows above it is below 4.6 per hour with 95 % confidence
+  cued kinds above the high line (of 3):
+    sitting: hand to head 0; look at the watch 1; shift weight 1; cross legs 2; reach to the side 0; scratch face 2
+    lying: turn head 1; hand to chest 1; bend a knee 1; shift shoulders 2; half turn 2; scratch face 0
+  walking in and sitting down (60 s before PM_sit): largest s 86.6 -> ABOVE the high line
+  lying down (between PM_sit and PM_lie): largest s 75.3 -> ABOVE the high line
+  getting up and walking out (60 s after PM_lie): largest s 87.4 -> ABOVE the high line
+  leaving the house before DM_E1: largest s 20.2 -> ABOVE the high line
+  leaving the house before DM_E2: largest s 25.6 -> ABOVE the high line
+  leaving the house before PM_E: largest s 71.0 -> ABOVE the high line
+
+  operating curve at the high line: share of the known large movements above it p_L = 1.00 (6 of 6)
+    6.8/h (large movements in sleep, median (Ibrahim et al. 2023)): P(found within 5/10/20/30/60 min) = 0.43 / 0.68 / 0.90 / 0.97 / 1.00
+    3.4/h (the same in deep sleep): P(found within 5/10/20/30/60 min) = 0.25 / 0.43 / 0.68 / 0.82 / 0.97
+    1.6/h (changes of sleeping position (Skarpsno et al. 2017)): P(found within 5/10/20/30/60 min) = 0.12 / 0.23 / 0.41 / 0.55 / 0.80
+
+(c) Hours of empty recording needed (rule of three, no window crossing): R = 1 per hour -> 3 h; R = 0.3 per hour -> 10 h; the high line's own rate below 1 per hour -> 3 h without a crossing
+  block N's frozen analysis (2026-12-22_n_night_soak.py) reads non-overlapping 50 s windows with J1b-z and V1; it does not read 8 s windows against S9.3's lines or the high line, so it needs a dated addition (written before any night is recorded) to answer this

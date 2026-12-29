@@ -1,0 +1,44 @@
+L7. MIRROR POINTS ON A LYING BODY (geometry only; plan 71c8d1c). Trunk as a horizontal cylinder at 0.85 m, 0.3-1.0 m from the head end;
+    a specular point exists where (u_board + u_pink) . a = 0 (a = head to feet). Printed: the value at 0.3 m and at 1.0 m, and the crossing if any.
+
+  BOARDS AT 1.0 m, pink (3.05, -1.00, 0.75)
+    Room B bed (gap 1.0, width 1.6), body along the middle (y 1.80): orange -0.95/-1.26 none; white -1.12/-1.55 none; yellow -1.74/-1.80 none
+    Room B bed (gap 1.0, width 1.6), body along the 0.4 m from the south edge (y 1.40): orange -0.97/-1.25 none; white -1.33/-1.72 none; yellow -1.80/-1.85 none
+    Room B bed (gap 1.0, width 1.6), body along the 0.4 m from the north edge (y 2.20): orange -0.94/-1.30 none; white -0.99/-1.39 none; yellow -1.67/-1.75 none
+    Room B bed (gap 1.0, width 2.0), body along the middle (y 2.00): orange -0.94/-1.28 none; white -1.05/-1.46 none; yellow -1.71/-1.77 none
+    Room B bed (gap 1.0, width 2.0), body along the 0.4 m from the south edge (y 1.40): orange -0.97/-1.25 none; white -1.33/-1.72 none; yellow -1.80/-1.85 none
+    Room B bed (gap 1.0, width 2.0), body along the 0.4 m from the north edge (y 2.60): orange -0.95/-1.35 none; white -0.90/-1.26 none; yellow -1.60/-1.68 none
+    Room B bed (gap 1.4, width 1.6), body along the middle (y 2.20): orange -0.94/-1.30 none; white -0.99/-1.39 none; yellow -1.67/-1.75 none
+    Room B bed (gap 1.4, width 1.6), body along the 0.4 m from the south edge (y 1.80): orange -0.95/-1.26 none; white -1.12/-1.55 none; yellow -1.74/-1.80 none
+    Room B bed (gap 1.4, width 1.6), body along the 0.4 m from the north edge (y 2.60): orange -0.95/-1.35 none; white -0.90/-1.26 none; yellow -1.60/-1.68 none
+    Room B bed (gap 1.4, width 2.0), body along the middle (y 2.40): orange -0.94/-1.32 none; white -0.94/-1.32 none; yellow -1.63/-1.71 none
+    Room B bed (gap 1.4, width 2.0), body along the 0.4 m from the south edge (y 1.80): orange -0.95/-1.26 none; white -1.12/-1.55 none; yellow -1.74/-1.80 none
+    Room B bed (gap 1.4, width 2.0), body along the 0.4 m from the north edge (y 3.00): orange -1.00/-1.44 none; white -0.82/-1.15 none; yellow -1.52/-1.62 none
+    Room C bed (head end x -1.35, along y 5.6): orange -1.32/-1.47 none; white -0.91/-1.08 none; yellow -1.32/-1.42 none
+    Room A single bed (head end x 8.75, along y 1.5): orange +1.86/+1.83 none; white +1.90/+1.88 none; yellow +1.89/+1.86 none
+    Room A single bed (head end x 8.75, along y 3.5): orange +1.77/+1.72 none; white +1.72/+1.66 none; yellow +1.63/+1.55 none
+
+  BOARDS AT 2.0 m, pink (3.05, -1.00, 0.75)
+    Room B bed (gap 1.0, width 1.6), body along the middle (y 1.80): orange -0.93/-1.22 none; white -1.02/-1.40 none; yellow -1.71/-1.78 none
+    Room B bed (gap 1.0, width 1.6), body along the 0.4 m from the south edge (y 1.40): orange -0.95/-1.22 none; white -1.11/-1.50 none; yellow -1.77/-1.83 none
+    Room B bed (gap 1.0, width 1.6), body along the 0.4 m from the north edge (y 2.20): orange -0.91/-1.24 none; white -0.94/-1.30 none; yellow -1.64/-1.72 none
+    Room B bed (gap 1.0, width 2.0), body along the middle (y 2.00): orange -0.92/-1.23 none; white -0.98/-1.35 none; yellow -1.67/-1.75 none
+    Room B bed (gap 1.0, width 2.0), body along the 0.4 m from the south edge (y 1.40): orange -0.95/-1.22 none; white -1.11/-1.50 none; yellow -1.77/-1.83 none
+    Room B bed (gap 1.0, width 2.0), body along the 0.4 m from the north edge (y 2.60): orange -0.90/-1.26 none; white -0.87/-1.20 none; yellow -1.57/-1.66 none
+    Room B bed (gap 1.4, width 1.6), body along the middle (y 2.20): orange -0.91/-1.24 none; white -0.94/-1.30 none; yellow -1.64/-1.72 none
+    Room B bed (gap 1.4, width 1.6), body along the 0.4 m from the south edge (y 1.80): orange -0.93/-1.22 none; white -1.02/-1.40 none; yellow -1.71/-1.78 none
+    Room B bed (gap 1.4, width 1.6), body along the 0.4 m from the north edge (y 2.60): orange -0.90/-1.26 none; white -0.87/-1.20 none; yellow -1.57/-1.66 none
+    Room B bed (gap 1.4, width 2.0), body along the middle (y 2.40): orange -0.90/-1.25 none; white -0.90/-1.25 none; yellow -1.60/-1.69 none
+    Room B bed (gap 1.4, width 2.0), body along the 0.4 m from the south edge (y 1.80): orange -0.93/-1.22 none; white -1.02/-1.40 none; yellow -1.71/-1.78 none
+    Room B bed (gap 1.4, width 2.0), body along the 0.4 m from the north edge (y 3.00): orange -0.90/-1.29 none; white -0.80/-1.11 none; yellow -1.50/-1.60 none
+    Room C bed (head end x -1.35, along y 5.6): orange -1.24/-1.41 none; white -0.90/-1.07 none; yellow -1.31/-1.41 none
+    Room A single bed (head end x 8.75, along y 1.5): orange +1.86/+1.82 none; white +1.89/+1.87 none; yellow +1.87/+1.83 none
+    Room A single bed (head end x 8.75, along y 3.5): orange +1.76/+1.71 none; white +1.71/+1.65 none; yellow +1.61/+1.52 none
+
+  THE APPROVED ROOM B TEST: white (0.05, 2.10, 0.90), pink (-2.00, -0.05, 0.75), body along y 1.70 (the taped chest spot)
+    white (D-x): -0.02/-0.46, no crossing
+    chest spot (-0.55, 1.70, 0.85): 0.16 m from the direct line, first Fresnel radius there 0.26 m: INSIDE
+    trunk axis 0.3-1.0 m from the head end: 51 % of its length inside the first Fresnel zone (distance 0.03-0.52 m, radius 0.24-0.29 m)
+      body along y 1.5: 82 % of the trunk inside
+      body along y 1.9: 15 % of the trunk inside
+      body along y 2.3: 0 % of the trunk inside

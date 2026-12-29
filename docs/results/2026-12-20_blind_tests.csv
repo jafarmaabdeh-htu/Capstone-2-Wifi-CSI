@@ -1,0 +1,105 @@
+report,class_or_truth,precision_or_said,recall_or_count,f1,support
+home-downstairs: blind tests per test,ALL,0.8666666666666667,0.8666666666666666,0.8428571428571429,15
+home-downstairs: blind tests per test,Empty,1.0,0.3333333333333333,0.5,3
+home-downstairs: blind tests per test,Hallway,1.0,1.0,1.0,3
+home-downstairs: blind tests per test,Room A,1.0,1.0,1.0,3
+home-downstairs: blind tests per test,Room B,0.75,1.0,0.8571428571428571,3
+home-downstairs: blind tests per test,Room C,0.75,1.0,0.8571428571428571,3
+home-downstairs: blind tests per test,confusion,Empty,Empty,1,
+home-downstairs: blind tests per test,confusion,Empty,Hallway,0,
+home-downstairs: blind tests per test,confusion,Empty,Room A,0,
+home-downstairs: blind tests per test,confusion,Empty,Room B,1,
+home-downstairs: blind tests per test,confusion,Empty,Room C,1,
+home-downstairs: blind tests per test,confusion,Hallway,Empty,0,
+home-downstairs: blind tests per test,confusion,Hallway,Hallway,3,
+home-downstairs: blind tests per test,confusion,Hallway,Room A,0,
+home-downstairs: blind tests per test,confusion,Hallway,Room B,0,
+home-downstairs: blind tests per test,confusion,Hallway,Room C,0,
+home-downstairs: blind tests per test,confusion,Room A,Empty,0,
+home-downstairs: blind tests per test,confusion,Room A,Hallway,0,
+home-downstairs: blind tests per test,confusion,Room A,Room A,3,
+home-downstairs: blind tests per test,confusion,Room A,Room B,0,
+home-downstairs: blind tests per test,confusion,Room A,Room C,0,
+home-downstairs: blind tests per test,confusion,Room B,Empty,0,
+home-downstairs: blind tests per test,confusion,Room B,Hallway,0,
+home-downstairs: blind tests per test,confusion,Room B,Room A,0,
+home-downstairs: blind tests per test,confusion,Room B,Room B,3,
+home-downstairs: blind tests per test,confusion,Room B,Room C,0,
+home-downstairs: blind tests per test,confusion,Room C,Empty,0,
+home-downstairs: blind tests per test,confusion,Room C,Hallway,0,
+home-downstairs: blind tests per test,confusion,Room C,Room A,0,
+home-downstairs: blind tests per test,confusion,Room C,Room B,0,
+home-downstairs: blind tests per test,confusion,Room C,Room C,3,
+home-downstairs: blind tests per step,ALL,0.8966463414634146,0.7357725889878454,0.7255553421745289,3280
+home-downstairs: blind tests per step,Empty,,0.0,0.0,68
+home-downstairs: blind tests per step,Hallway,0.8602711157455682,0.9915865384615384,0.9212730318257957,832
+home-downstairs: blind tests per step,Room A,1.0,0.7323290845886443,0.845484949832776,863
+home-downstairs: blind tests per step,Room B,0.822289156626506,0.9855595667870036,0.896551724137931,831
+home-downstairs: blind tests per step,Room C,0.9595959595959596,0.9693877551020408,0.964467005076142,686
+home-downstairs: blind tests per step,confusion,Empty,Empty,0,
+home-downstairs: blind tests per step,confusion,Empty,Hallway,0,
+home-downstairs: blind tests per step,confusion,Empty,Room A,0,
+home-downstairs: blind tests per step,confusion,Empty,Room B,40,
+home-downstairs: blind tests per step,confusion,Empty,Room C,28,
+home-downstairs: blind tests per step,confusion,Hallway,Empty,0,
+home-downstairs: blind tests per step,confusion,Hallway,Hallway,825,
+home-downstairs: blind tests per step,confusion,Hallway,Room A,0,
+home-downstairs: blind tests per step,confusion,Hallway,Room B,7,
+home-downstairs: blind tests per step,confusion,Hallway,Room C,0,
+home-downstairs: blind tests per step,confusion,Room A,Empty,0,
+home-downstairs: blind tests per step,confusion,Room A,Hallway,113,
+home-downstairs: blind tests per step,confusion,Room A,Room A,632,
+home-downstairs: blind tests per step,confusion,Room A,Room B,118,
+home-downstairs: blind tests per step,confusion,Room A,Room C,0,
+home-downstairs: blind tests per step,confusion,Room B,Empty,0,
+home-downstairs: blind tests per step,confusion,Room B,Hallway,12,
+home-downstairs: blind tests per step,confusion,Room B,Room A,0,
+home-downstairs: blind tests per step,confusion,Room B,Room B,819,
+home-downstairs: blind tests per step,confusion,Room B,Room C,0,
+home-downstairs: blind tests per step,confusion,Room C,Empty,0,
+home-downstairs: blind tests per step,confusion,Room C,Hallway,9,
+home-downstairs: blind tests per step,confusion,Room C,Room A,0,
+home-downstairs: blind tests per step,confusion,Room C,Room B,12,
+home-downstairs: blind tests per step,confusion,Room C,Room C,665,
+room model honest check per step,ALL,0.8747330960854093,0.8762842773793504,0.8742341275662107,2810
+room model honest check per step,Hallway,0.9928366762177651,0.9985590778097982,0.9956896551724138,694
+room model honest check per step,Room A,0.8615384615384616,0.6274509803921569,0.7260940032414912,714
+room model honest check per step,Room B,0.6961325966850829,0.8948863636363636,0.7830950901180859,704
+room model honest check per step,Room C,1.0,0.9842406876790831,0.992057761732852,698
+room model honest check per step,confusion,Hallway,Hallway,693,
+room model honest check per step,confusion,Hallway,Room A,0,
+room model honest check per step,confusion,Hallway,Room B,1,
+room model honest check per step,confusion,Hallway,Room C,0,
+room model honest check per step,confusion,Room A,Hallway,0,
+room model honest check per step,confusion,Room A,Room A,448,
+room model honest check per step,confusion,Room A,Room B,266,
+room model honest check per step,confusion,Room A,Room C,0,
+room model honest check per step,confusion,Room B,Hallway,5,
+room model honest check per step,confusion,Room B,Room A,69,
+room model honest check per step,confusion,Room B,Room B,630,
+room model honest check per step,confusion,Room B,Room C,0,
+room model honest check per step,confusion,Room C,Hallway,0,
+room model honest check per step,confusion,Room C,Room A,3,
+room model honest check per step,confusion,Room C,Room B,8,
+room model honest check per step,confusion,Room C,Room C,687,
+room model honest check per walk,ALL,0.875,0.875,0.8666666666666667,8
+room model honest check per walk,Hallway,1.0,1.0,1.0,2
+room model honest check per walk,Room A,1.0,0.5,0.6666666666666666,2
+room model honest check per walk,Room B,0.6666666666666666,1.0,0.8,2
+room model honest check per walk,Room C,1.0,1.0,1.0,2
+room model honest check per walk,confusion,Hallway,Hallway,2,
+room model honest check per walk,confusion,Hallway,Room A,0,
+room model honest check per walk,confusion,Hallway,Room B,0,
+room model honest check per walk,confusion,Hallway,Room C,0,
+room model honest check per walk,confusion,Room A,Hallway,0,
+room model honest check per walk,confusion,Room A,Room A,1,
+room model honest check per walk,confusion,Room A,Room B,1,
+room model honest check per walk,confusion,Room A,Room C,0,
+room model honest check per walk,confusion,Room B,Hallway,0,
+room model honest check per walk,confusion,Room B,Room A,0,
+room model honest check per walk,confusion,Room B,Room B,2,
+room model honest check per walk,confusion,Room B,Room C,0,
+room model honest check per walk,confusion,Room C,Hallway,0,
+room model honest check per walk,confusion,Room C,Room A,0,
+room model honest check per walk,confusion,Room C,Room B,0,
+room model honest check per walk,confusion,Room C,Room C,2,

@@ -1,0 +1,29 @@
+S30 (exploratory; plan docs/results/2026-12-22_s30_plan.md). Model values in dB (the moving part relative to each link's direct path); typical model error per value about 2.6 dB (S27's fit)
+
+1. PINK OVER THE ENTRANCE (relative to the spot of 20 and 21 December)
+  absolute at the 20-21 December spot: Room A own -27.9 best -24.4 (averaged own -30.6, best -25.3); Room B own -19.1 best -19.1 (averaged own -22.0, best -22.0); Room C own -36.4 best -36.4 (averaged own -34.3, best -34.3)
+  20-21 December (hallway door, 1 m in)      (+3.05, -1.00): A own +0.0 / best +0.0 (room-averaged own +0.0, best +0.0); B own +0.0 / best +0.0 (room-averaged own +0.0, best +0.0); C own +0.0 / best +0.0 (room-averaged own +0.0, best +0.0); worst room's best (averaged) +0.0; direct paths orange 5.9 m, white 3.5 m, yellow 1.9 m (<3 m)
+  block D (under Room B's bed)               (-2.20, -0.30): A own +8.7 / best +5.2 (room-averaged own +10.6, best +5.2); B own +12.5 / best +16.2 (room-averaged own +13.5, best +20.2); C own +24.4 / best +24.4 (room-averaged own +21.3, best +21.3); worst room's best (averaged) +14.3; direct paths orange 4.9 m, white 2.5 m (<3 m), yellow 6.0 m
+  best for the worst room (room-averaged best link) (-4.00, -0.80): A own +19.4 / best +15.8 (room-averaged own +21.3, best +15.9); B own +13.9 / best +21.6 (room-averaged own +16.7, best +24.4); C own +25.7 / best +26.3 (room-averaged own +23.0, best +23.2); worst room's best (averaged) +23.2; direct paths orange 6.3 m, white 4.3 m, yellow 7.9 m
+  best for the worst room, at least 3 m from every board (-4.00, -0.80): A own +19.4 / best +15.8 (room-averaged own +21.3, best +15.9); B own +13.9 / best +21.6 (room-averaged own +16.7, best +24.4); C own +25.7 / best +26.3 (room-averaged own +23.0, best +23.2); worst room's best (averaged) +23.2; direct paths orange 6.3 m, white 4.3 m, yellow 7.9 m
+  over the 119 spots the worst room's value spans -5.7 to +23.2 dB relative to 20-21 December
+
+2. ANTENNA HEIGHT (relative to 1.0 m; bed 2.5-4 m from the door; pink at 0.75 m, assumed)
+  standing (1.2 m, sideways)                      : 1.0 m 0.0 dB; 1.5 m -0.0 dB; 2.0 m -0.4 dB
+  sitting on the 0.7 m bed (1.1 m, forwards)      : 1.0 m 0.0 dB; 1.5 m -0.1 dB; 2.0 m -0.5 dB
+  lying on the 0.7 m bed (chest 0.9 m, vertical)  : 1.0 m 0.0 dB; 1.5 m +10.8 dB; 2.0 m +14.7 dB
+  where on the hallway side (plan view, line from the antenna to each room's middle):
+     Room A (yellow) in the door's plane               : loss on the line to the room's middle 3 dB
+     Room A (yellow) on the frame, at the door's edge  : loss on the line to the room's middle 10 dB
+     Room A (yellow) on the wall, 0.3 m beside the door: loss on the line to the room's middle 10 dB
+     Room B (white) in the door's plane               : loss on the line to the room's middle 3 dB
+     Room B (white) on the frame, at the door's edge  : loss on the line to the room's middle 10 dB
+     Room B (white) on the wall, 0.3 m beside the door: loss on the line to the room's middle 10 dB
+     Room C (orange) in the door's plane               : loss on the line to the room's middle 3 dB
+     Room C (orange) on the frame, at the door's edge  : loss on the line to the room's middle 3 dB
+     Room C (orange) on the wall, 0.3 m beside the door: loss on the line to the room's middle 20 dB
+
+3b. DATA CHECK: each link's level against its own room's person-to-static ratio (four sessions)
+  orange (Room C): level median -61 dBm (9 nobody-home recordings); own-room walking m -7.8 dB (6), standing m -1.1 dB (9)
+  white  (Room B): level median -58 dBm (9 nobody-home recordings); own-room walking m -3.1 dB (7), standing m +2.0 dB (8)
+  yellow (Room A): level median -55 dBm (9 nobody-home recordings); own-room walking m -2.7 dB (8), standing m +1.6 dB (9)

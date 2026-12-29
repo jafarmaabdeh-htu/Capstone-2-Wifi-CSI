@@ -1,0 +1,230 @@
+{
+ "seed": 9677799476723891981,
+ "design": "room_a_4x7",
+ "trials": [
+  {
+   "trial": 1,
+   "round": 1,
+   "half": 1,
+   "kind": "walk",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 2,
+   "round": 1,
+   "half": 1,
+   "kind": "stand",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 3,
+   "round": 1,
+   "half": 1,
+   "kind": "empty",
+   "room": null,
+   "mark": null
+  },
+  {
+   "trial": 4,
+   "round": 1,
+   "half": 1,
+   "kind": "lie",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 5,
+   "round": 1,
+   "half": 1,
+   "kind": "walk",
+   "room": "A",
+   "mark": 3
+  },
+  {
+   "trial": 6,
+   "round": 1,
+   "half": 1,
+   "kind": "sit",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 7,
+   "round": 1,
+   "half": 1,
+   "kind": "walk",
+   "room": "A",
+   "mark": 1
+  },
+  {
+   "trial": 8,
+   "round": 2,
+   "half": 1,
+   "kind": "sit",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 9,
+   "round": 2,
+   "half": 1,
+   "kind": "walk",
+   "room": "A",
+   "mark": 3
+  },
+  {
+   "trial": 10,
+   "round": 2,
+   "half": 1,
+   "kind": "lie",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 11,
+   "round": 2,
+   "half": 1,
+   "kind": "walk",
+   "room": "A",
+   "mark": 1
+  },
+  {
+   "trial": 12,
+   "round": 2,
+   "half": 1,
+   "kind": "stand",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 13,
+   "round": 2,
+   "half": 1,
+   "kind": "walk",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 14,
+   "round": 2,
+   "half": 1,
+   "kind": "empty",
+   "room": null,
+   "mark": null
+  },
+  {
+   "trial": 15,
+   "round": 3,
+   "half": 2,
+   "kind": "walk",
+   "room": "A",
+   "mark": 1
+  },
+  {
+   "trial": 16,
+   "round": 3,
+   "half": 2,
+   "kind": "lie",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 17,
+   "round": 3,
+   "half": 2,
+   "kind": "walk",
+   "room": "A",
+   "mark": 3
+  },
+  {
+   "trial": 18,
+   "round": 3,
+   "half": 2,
+   "kind": "walk",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 19,
+   "round": 3,
+   "half": 2,
+   "kind": "empty",
+   "room": null,
+   "mark": null
+  },
+  {
+   "trial": 20,
+   "round": 3,
+   "half": 2,
+   "kind": "stand",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 21,
+   "round": 3,
+   "half": 2,
+   "kind": "sit",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 22,
+   "round": 4,
+   "half": 2,
+   "kind": "empty",
+   "room": null,
+   "mark": null
+  },
+  {
+   "trial": 23,
+   "round": 4,
+   "half": 2,
+   "kind": "walk",
+   "room": "A",
+   "mark": 3
+  },
+  {
+   "trial": 24,
+   "round": 4,
+   "half": 2,
+   "kind": "sit",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 25,
+   "round": 4,
+   "half": 2,
+   "kind": "stand",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 26,
+   "round": 4,
+   "half": 2,
+   "kind": "walk",
+   "room": "A",
+   "mark": 2
+  },
+  {
+   "trial": 27,
+   "round": 4,
+   "half": 2,
+   "kind": "lie",
+   "room": "A",
+   "mark": null
+  },
+  {
+   "trial": 28,
+   "round": 4,
+   "half": 2,
+   "kind": "walk",
+   "room": "A",
+   "mark": 1
+  }
+ ]
+}

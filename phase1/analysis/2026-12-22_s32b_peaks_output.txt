@@ -1,0 +1,52 @@
+lying steps (20-120 s): per link beta_proj (z against 300 shuffles, peak Hz) | beta_plain (peak Hz) | 2nd-harmonic ratio
+  # 5 Room B: orange 6.74 (z +11.3, 0.361 Hz) | 1.43 (0.361) | h2 2.0; white 1.72 (z -0.9, 0.381 Hz) | 1.48 (0.301) | h2 2.8; yellow 2.64 (z +0.7, 0.341 Hz) | 2.03 (0.251) | h2 0.9
+  # 8 Room C: orange 2.72 (z +0.6, 0.150 Hz) | 1.46 (0.381) | h2 3.2; white 2.29 (z -0.3, 0.221 Hz) | 1.73 (0.241) | h2 0.7; yellow 1.96 (z -0.4, 0.301 Hz) | 1.28 (0.281) | h2 1.5
+  #12 Room A: orange 1.99 (z -0.0, 0.241 Hz) | 2.03 (0.321) | h2 1.7; white 2.79 (z +1.2, 0.391 Hz) | 1.35 (0.281) | h2 0.8; yellow 3.27 (z +1.7, 0.241 Hz) | 1.71 (0.291) | h2 0.5
+  #16 Room B: orange 2.67 (z +1.0, 0.221 Hz) | 1.87 (0.251) | h2 0.8; white 4.15 (z +2.4, 0.321 Hz) | 2.02 (0.331) | h2 1.2; yellow 2.58 (z +0.9, 0.301 Hz) | 1.40 (0.341) | h2 0.7
+  #21 Room A: orange 1.92 (z -0.4, 0.331 Hz) | 1.54 (0.251) | h2 0.8; white 1.82 (z -0.9, 0.150 Hz) | 1.42 (0.291) | h2 1.0; yellow 3.16 (z +2.7, 0.321 Hz) | 1.25 (0.361) | h2 1.7
+  #25 Room C: orange 2.36 (z +0.2, 0.231 Hz) | 1.65 (0.231) | h2 1.7; white 2.77 (z +1.2, 0.231 Hz) | 1.60 (0.391) | h2 0.7; yellow 2.64 (z +0.6, 0.231 Hz) | 1.37 (0.241) | h2 0.6
+N1 nobody home (60-160, 160-260 s):
+  2026-12-20_013941 #1 60-160 s: orange 2.44 (z +0.4, 0.391 Hz); white 1.43 (z -1.6, 0.251 Hz); yellow 2.52 (z +0.9, 0.311 Hz)
+  2026-12-20_013941 #1 160-260 s: orange 1.94 (z -0.7, 0.190 Hz); white 2.12 (z -0.1, 0.311 Hz); yellow 1.71 (z -0.8, 0.321 Hz)
+  2026-12-20_020702 #2 60-160 s: orange 2.29 (z +0.3, 0.301 Hz); white 1.98 (z -0.4, 0.170 Hz); yellow 2.24 (z +0.2, 0.150 Hz)
+  2026-12-20_020702 #2 160-260 s: orange 6.22 (z +6.1, 0.291 Hz); white 2.27 (z +0.1, 0.201 Hz); yellow 2.13 (z +0.1, 0.361 Hz)
+  2026-12-20_222340 #1 60-160 s: orange 2.54 (z +1.2, 0.301 Hz); white 4.01 (z +2.5, 0.241 Hz); yellow 1.64 (z -1.0, 0.160 Hz)
+  2026-12-20_222340 #1 160-260 s: orange 1.95 (z -0.2, 0.361 Hz); white 2.81 (z +0.5, 0.211 Hz); yellow 1.90 (z -0.4, 0.361 Hz)
+  2026-12-21_223210 #1 60-160 s: orange 2.04 (z -0.5, 0.211 Hz); white 1.97 (z -0.7, 0.211 Hz); yellow 2.88 (z +1.1, 0.351 Hz)
+  2026-12-21_223210 #1 160-260 s: orange 2.86 (z +1.2, 0.211 Hz); white 2.53 (z +0.3, 0.241 Hz); yellow 1.75 (z -1.0, 0.281 Hz)
+  2026-12-21_223210 #2 60-160 s: orange 1.42 (z -1.6, 0.301 Hz); white 2.32 (z -0.2, 0.261 Hz); yellow 2.70 (z +1.0, 0.391 Hz)
+  2026-12-21_223210 #2 160-260 s: orange 2.55 (z +0.5, 0.221 Hz); white 2.29 (z -0.3, 0.160 Hz); yellow 2.74 (z +0.9, 0.170 Hz)
+  2026-12-21_223210 #33 60-160 s: orange 2.45 (z +0.5, 0.241 Hz); white 2.77 (z +1.4, 0.281 Hz); yellow 1.80 (z -0.7, 0.221 Hz)
+  2026-12-21_223210 #33 160-260 s: orange 2.34 (z +0.5, 0.381 Hz); white 3.51 (z +2.7, 0.221 Hz); yellow 2.30 (z +0.3, 0.271 Hz)
+standing and sitting steps of 2026-12-21 (20-120 s), projected beta and peak, own board and orange:
+  # 4 standing Room C: orange 7.63 (z +8.9, 0.150 Hz)
+  #20 standing Room C: orange 7.72 (z +7.4, 0.321 Hz)
+  #24 standing Room B: orange 8.72 (z +13.6, 0.180 Hz); white 13.81 (z +15.9, 0.231 Hz)
+  #29 standing Room A: orange 13.02 (z +21.5, 0.150 Hz); yellow 7.88 (z +9.4, 0.150 Hz)
+  #30 standing Room B: orange 11.49 (z +14.6, 0.221 Hz); white 19.14 (z +16.8, 0.221 Hz)
+  #31 standing Room A: orange 9.95 (z +14.6, 0.180 Hz); yellow 18.02 (z +25.4, 0.190 Hz)
+  # 3 sitting Room A: orange 2.47 (z +0.2, 0.391 Hz); yellow 2.21 (z -0.6, 0.321 Hz)
+  # 7 sitting Room B: orange 4.34 (z +2.2, 0.150 Hz); white 2.96 (z +1.4, 0.160 Hz)
+  #11 sitting Room C: orange 4.61 (z +4.4, 0.281 Hz)
+  #19 sitting Room B: orange 3.12 (z +2.0, 0.341 Hz); white 9.88 (z +11.8, 0.351 Hz)
+  #22 sitting Room C: orange 2.17 (z -0.7, 0.331 Hz)
+  #26 sitting Room A: orange 2.32 (z +0.5, 0.261 Hz); yellow 2.01 (z -0.4, 0.341 Hz)
+rank test (post hoc): the room's two lying windows against the null windows; exact one-sided p of their rank sum; 3 rooms x 3 links x 2 versions = 18 comparisons
+  Room A orange projected: lying 1.99, 1.92; null n 12, max 6.22, median 2.39; p 0.9341
+  Room A orange plain    : lying 2.03, 1.54; null n 12, max 1.93, median 1.64; p 0.2198
+  Room A white  projected: lying 2.79, 1.82; null n 12, max 4.01, median 2.30; p 0.6703
+  Room A white  plain    : lying 1.35, 1.42; null n 12, max 1.98, median 1.68; p 0.9341
+  Room A yellow projected: lying 3.27, 3.16; null n 16, max 2.88, median 2.27; p 0.0065  (own board)
+  Room A yellow plain    : lying 1.71, 1.25; null n 16, max 2.19, median 1.58; p 0.7647  (own board)
+  Room B orange projected: lying 6.74, 2.67; null n 12, max 6.22, median 2.39; p 0.0440
+  Room B orange plain    : lying 1.43, 1.87; null n 12, max 1.93, median 1.64; p 0.5385
+  Room B white  projected: lying 1.72, 4.15; null n 16, max 4.01, median 2.31; p 0.4706  (own board)
+  Room B white  plain    : lying 1.48, 2.02; null n 16, max 1.98, median 1.63; p 0.2353  (own board)
+  Room B yellow projected: lying 2.64, 2.58; null n 12, max 2.88, median 2.19; p 0.1758
+  Room B yellow plain    : lying 2.03, 1.40; null n 12, max 2.19, median 1.60; p 0.4615
+  Room C orange projected: lying 2.72, 2.36; null n 16, max 6.74, median 2.39; p 0.2745  (own board)
+  Room C orange plain    : lying 1.46, 1.65; null n 16, max 2.03, median 1.64; p 0.6797  (own board)
+  Room C white  projected: lying 2.29, 2.77; null n 12, max 4.01, median 2.30; p 0.3956
+  Room C white  plain    : lying 1.73, 1.60; null n 12, max 1.98, median 1.68; p 0.5385
+  Room C yellow projected: lying 1.96, 2.64; null n 12, max 2.88, median 2.19; p 0.3956
+  Room C yellow plain    : lying 1.28, 1.37; null n 12, max 2.19, median 1.60; p 0.9341

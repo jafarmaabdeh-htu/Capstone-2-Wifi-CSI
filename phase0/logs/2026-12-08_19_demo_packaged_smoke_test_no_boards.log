@@ -1,0 +1,44 @@
+17:07:07  phase 0 motion demo: window 1.0 s, room A, log demo_2026-12-08_170707.log
+17:07:07  using saved threshold on 0.142, off 0.099 (2026-12-08, room A, offline: 67 s seated stretch at the end of demo run 1, same rule (2 x 95th percentile))
+17:07:07  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:07  waiting for the RX to be plugged in
+17:07:07  open http://localhost:8790
+17:07:08  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:09  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:10  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:11  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:12  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:13  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:14  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:51  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:53  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:54  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:55  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:56  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:57  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:58  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:07:59  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:00  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:01  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:02  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:03  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:04  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:05  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:06  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:07  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:08  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:09  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:10  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:11  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:12  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:13  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:14  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:15  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:16  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:17  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:18  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:19  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:20  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:21  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:22  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0
+17:08:24  nodata      score   -    threshold 0.142  motion no     0.0 pkt/s  bad lines 0

@@ -1,0 +1,301 @@
+20:54:25  MODEL: loaded the model trained 2026-12-22T02:19:07: its place part is used after a baseline; check it with blind tests
+20:54:25  code version: commit ac6982c33b700a45b33ee16f4108adc55f3050ba
+20:54:25  site home-downstairs (Home, Down Stairs), person P1
+20:54:25  step guide: 2026-12-23_sheet_steps.json, 71 recording steps from docs/test_day_2026-12-23.md
+20:54:25  session page: doors closed; log session_2026-12-24_205425.log; recording 2026-12-24_205425_session.csi.txt
+20:54:25  open http://localhost:8792
+20:54:25  RX rebooted to log its boot banner; data starts in ~4 s
+20:54:25  serial: reading /dev/cu.usbserial-1240 at 1500000 baud
+20:54:26  RX boot banner: INFO,fw=csi_rx,ver=0.4.0,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=100,channel=6,bw=HT20,lltf=1,htltf=1,ltf_merge=0,chan_filter=0,payload=CSI2,serial_format=4,country=01,country_channels=1-11
+20:54:37  step guide: 16 of 16 action words ready (macOS voice, offline)
+21:08:57  NOTE: Set-up measurements: Floor marks A1-A3, B1-B3, C1-C3 at 0.5 / 1.75 / 3.70 m from each room's door board: still there | Direction of each row (straight in from the door? towards the bed?): All Rows are infornt of all rooms bed end | Room B's bed: distance from the door wall ___ ; mattress height ___:
+21:08:57  page: /note -> noted
+21:13:45  page: /cue_test -> sound check: 16 actions, about 4 s apart, starting in 20 s
+21:13:53  NOTE: Set-up measurements: Floor marks A1-A3, B1-B3, C1-C3 at 0.5 / 1.75 / 3.70 m from each room's door board: still there | Direction of each row (straight in from the door? towards the bed?): All Rows are infornt of all rooms bed end | Room B's bed: distance from the door wall ___ ; mattress height ___:
+21:13:53  page: /note -> noted
+21:19:28  page: /cue_test -> sound check: 16 actions, about 4 s apart, starting in 20 s
+21:26:02  page: /start -> #1 baseline (house empty): starts in 90 s, records for 10:00 min and stops by itself
+21:27:32  SEGMENT: #1 baseline (house empty) started, stops by itself after 10:00 min
+21:37:32  SEGMENT: #1 baseline (house empty) finished after 600.0 s. baseline in use: TX1 threshold 0.0877; TX2 threshold 0.1083; TX3 threshold 0.0906
+21:39:02  NOTE: W0: TX2 (white) level after the baseline: -60.0 dBm
+21:39:02  page: /note -> noted
+21:39:50  page: /start -> #2 teach: Room A, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:40:10  SEGMENT: #2 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+21:41:06  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+21:41:10  SEGMENT: #2 teach: Room A, walking, 1 people finished after 60.0 s. 120 windows, motion seen 100 % of the time
+21:41:28  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:41:43  page: /start -> #3 teach: Room A, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+21:42:13  SEGMENT: #3 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+21:42:43  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+21:42:57  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:43:13  SEGMENT: #3 teach: Room A, walking, 1 people finished after 60.1 s. 121 windows, motion seen 93 % of the time
+21:43:39  page: /start -> #4 teach: Room C, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+21:44:09  SEGMENT: #4 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+21:45:10  SEGMENT: #4 teach: Room C, walking, 1 people finished after 60.0 s. 121 windows, motion seen 87 % of the time
+21:45:45  page: /start -> #5 teach: Room C, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:46:05  SEGMENT: #5 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+21:46:46  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+21:47:03  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:47:05  SEGMENT: #5 teach: Room C, walking, 1 people finished after 60.1 s. 121 windows, motion seen 90 % of the time
+21:47:34  page: /start -> #6 teach: Room A, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:47:54  SEGMENT: #6 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+21:48:35  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+21:48:54  SEGMENT: #6 teach: Room A, walking, 1 people finished after 60.0 s. 121 windows, motion seen 99 % of the time
+21:48:56  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:49:08  page: /start -> #7 teach: Room C, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:49:28  SEGMENT: #7 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+21:50:28  SEGMENT: #7 teach: Room C, walking, 1 people finished after 60.0 s. 120 windows, motion seen 100 % of the time. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 3 s and the last 0 s (Segments table: use)
+21:50:52  page: /start -> #8 teach: Room B, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:51:12  SEGMENT: #8 teach: Room B, walking, 1 people started, stops by itself after 1:00 min
+21:52:13  SEGMENT: #8 teach: Room B, walking, 1 people finished after 60.2 s. 121 windows, motion seen 100 % of the time
+21:52:26  INTERFERENCE: Radio interference on TX1 (orange, 12 % lost): room naming paused, motion from the other links
+21:52:29  page: /start -> #9 teach: Room B, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+21:52:43  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:53:00  SEGMENT: #9 teach: Room B, walking, 1 people started, stops by itself after 1:00 min
+21:54:00  SEGMENT: #9 teach: Room B, walking, 1 people finished after 60.1 s. 120 windows, motion seen 96 % of the time
+21:54:31  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+21:54:53  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:55:13  page: /start -> #10 teach: Room B, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:55:33  SEGMENT: #10 teach: Room B, walking, 1 people started, stops by itself after 1:00 min
+21:56:34  SEGMENT: #10 teach: Room B, walking, 1 people finished after 60.2 s. 121 windows, motion seen 100 % of the time
+21:57:16  page: /start -> #11 teach: Room A, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+21:57:46  SEGMENT: #11 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+21:58:03  INTERFERENCE: Radio interference on TX1 (orange, 10 % lost): room naming paused, motion from the other links
+21:58:22  INTERFERENCE: radio interference over (clear for 10 s): results back
+21:58:46  SEGMENT: #11 teach: Room A, walking, 1 people finished after 60.0 s. 120 windows, motion seen 93 % of the time
+21:59:18  page: /start -> #12 teach: Room C, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+21:59:38  SEGMENT: #12 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+22:00:27  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+22:00:38  SEGMENT: #12 teach: Room C, walking, 1 people finished after 60.2 s. 121 windows, motion seen 98 % of the time
+22:00:48  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:01:06  page: /start -> #13 teach: Room A, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:01:26  SEGMENT: #13 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+22:02:26  SEGMENT: #13 teach: Room A, walking, 1 people finished after 60.1 s. 121 windows, motion seen 100 % of the time
+22:02:45  page: /start -> #14 teach: Room C, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+22:03:16  SEGMENT: #14 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+22:03:46  INTERFERENCE: Radio interference on TX1 (orange, 10 % lost): room naming paused, motion from the other links
+22:03:59  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:04:16  SEGMENT: #14 teach: Room C, walking, 1 people finished after 60.1 s. 121 windows, motion seen 94 % of the time
+22:04:42  page: /start -> #15 teach: Room A, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:05:02  SEGMENT: #15 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+22:06:02  SEGMENT: #15 teach: Room A, walking, 1 people finished after 60.2 s. 121 windows, motion seen 100 % of the time
+22:06:20  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+22:06:21  page: /start -> #16 teach: Room C, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:06:39  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:06:42  SEGMENT: #16 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+22:07:42  SEGMENT: #16 teach: Room C, walking, 1 people finished after 60.1 s. 120 windows, motion seen 100 % of the time
+22:08:08  page: /start -> #17 teach: Room B, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:08:28  SEGMENT: #17 teach: Room B, walking, 1 people started, stops by itself after 1:00 min
+22:09:28  SEGMENT: #17 teach: Room B, walking, 1 people finished after 60.1 s. 120 windows, motion seen 100 % of the time
+22:09:30  INTERFERENCE: Radio interference on TX3 (yellow, 10 % lost): room naming paused, motion from the other links
+22:09:46  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:09:48  page: /start -> #18 teach: Room B, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:10:08  SEGMENT: #18 teach: Room B, walking, 1 people started, stops by itself after 1:00 min
+22:11:08  SEGMENT: #18 teach: Room B, walking, 1 people finished after 60.1 s. 120 windows, motion seen 100 % of the time
+22:11:30  page: /start -> #19 teach: Room B, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+22:12:00  SEGMENT: #19 teach: Room B, walking, 1 people started, stops by itself after 1:00 min
+22:12:14  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+22:12:35  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:13:00  SEGMENT: #19 teach: Room B, walking, 1 people finished after 60.0 s. 120 windows, motion seen 98 % of the time
+22:13:35  page: /start -> #20 blind test: starts in 90 s, records for 2:00 min and stops by itself
+22:15:06  SEGMENT: #20 blind test started, stops by itself after 2:00 min
+22:17:06  SEGMENT: #20 blind test finished after 120.2 s. the page said Room C (100 % of the time): now tell it where the person really was
+22:18:06  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+22:18:28  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:24:32  TEST: #20 blind test: truly in Empty; the page said Room C: wrong
+22:24:32  page: /truth -> saved
+22:25:44  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+22:26:06  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:26:57  page: /start -> #21 teach: Room C, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+22:27:27  SEGMENT: #21 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+22:28:27  SEGMENT: #21 teach: Room C, walking, 1 people finished after 60.2 s. 121 windows, motion seen 100 % of the time
+22:28:57  page: /start -> #22 teach: Room A, walking, 1 people: starts in 30 s, records for 1:00 min and stops by itself
+22:29:27  SEGMENT: #22 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+22:29:53  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+22:30:15  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:30:27  SEGMENT: #22 teach: Room A, walking, 1 people finished after 60.0 s. 121 windows, motion seen 80 % of the time
+22:30:44  page: /start -> #23 teach: Room C, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:31:04  SEGMENT: #23 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+22:31:28  INTERFERENCE: Radio interference on TX1 (orange, 10 % lost): room naming paused, motion from the other links
+22:31:41  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:32:04  SEGMENT: #23 teach: Room C, walking, 1 people finished after 60.0 s. 121 windows, motion seen 96 % of the time
+22:32:27  page: /start -> #24 teach: Room A, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:32:48  SEGMENT: #24 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+22:33:48  SEGMENT: #24 teach: Room A, walking, 1 people finished after 60.1 s. 121 windows, motion seen 100 % of the time
+22:34:01  page: /start -> #25 teach: Room C, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:34:21  SEGMENT: #25 teach: Room C, walking, 1 people started, stops by itself after 1:00 min
+22:35:21  SEGMENT: #25 teach: Room C, walking, 1 people finished after 60.2 s. 121 windows, motion seen 100 % of the time. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 1 s and the last 0 s (Segments table: use)
+22:35:44  page: /start -> #26 teach: Room A, walking, 1 people: starts in 20 s, records for 1:00 min and stops by itself
+22:35:48  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+22:36:04  SEGMENT: #26 teach: Room A, walking, 1 people started, stops by itself after 1:00 min
+22:36:13  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:37:04  SEGMENT: #26 teach: Room A, walking, 1 people finished after 60.1 s. 120 windows, motion seen 100 % of the time
+22:38:57  page: /start -> #27 teach: Room C, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+22:39:17  SEGMENT: #27 teach: Room C, walking, 1 people started, stops by itself after 2:00 min
+22:40:17  timed action 60 s (stand still): 2 ms after the planned time
+22:41:18  SEGMENT: #27 teach: Room C, walking, 1 people finished after 120.2 s. 241 windows, motion seen 69 % of the time
+22:41:44  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+22:42:09  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:42:09  page: /start -> #28 teach: Room A, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+22:42:30  SEGMENT: #28 teach: Room A, walking, 1 people started, stops by itself after 2:00 min
+22:43:30  timed action 60 s (stand still): 1 ms after the planned time
+22:44:30  SEGMENT: #28 teach: Room A, walking, 1 people finished after 120.2 s. 241 windows, motion seen 68 % of the time
+22:44:47  page: /start -> #29 teach: Room C, walking, 1 people: starts in 30 s, records for 2:00 min and stops by itself
+22:45:17  SEGMENT: #29 teach: Room C, walking, 1 people started, stops by itself after 2:00 min
+22:46:17  timed action 60 s (stand still): 1 ms after the planned time
+22:47:17  SEGMENT: #29 teach: Room C, walking, 1 people finished after 120.0 s. 240 windows, motion seen 100 % of the time
+22:47:38  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+22:48:02  page: /start -> #30 teach: Room C, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+22:48:04  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:48:22  SEGMENT: #30 teach: Room C, walking, 1 people started, stops by itself after 2:00 min
+22:49:22  timed action 60 s (stand still): 0 ms after the planned time
+22:50:22  SEGMENT: #30 teach: Room C, walking, 1 people finished after 120.0 s. 240 windows, motion seen 100 % of the time
+22:50:46  page: /start -> #31 teach: Room A, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+22:51:06  SEGMENT: #31 teach: Room A, walking, 1 people started, stops by itself after 2:00 min
+22:52:06  timed action 60 s (stand still): 1 ms after the planned time
+22:53:06  SEGMENT: #31 teach: Room A, walking, 1 people finished after 120.2 s. 241 windows, motion seen 100 % of the time
+22:53:33  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+22:53:58  INTERFERENCE: radio interference over (clear for 10 s): results back
+22:59:32  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+22:59:55  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:03:20  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+23:07:04  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:11:17  INTERFERENCE: Radio interference on TX1 (orange, 10 % lost): room naming paused, motion from the other links
+23:11:33  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:11:35  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+23:11:50  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:17:02  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+23:17:16  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:17:33  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+23:17:55  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:22:49  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+23:23:07  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:23:34  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+23:23:54  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:28:33  INTERFERENCE: Radio interference on TX1 (orange, 12 % lost): room naming paused, motion from the other links
+23:28:36  page: /start -> #32 teach: Room A, walking, 1 people: starts in 30 s, records for 2:00 min and stops by itself
+23:28:53  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:29:06  SEGMENT: #32 teach: Room A, walking, 1 people started, stops by itself after 2:00 min
+23:29:38  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+23:29:57  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:30:06  timed action 60 s (stand still): 1 ms after the planned time
+23:31:06  SEGMENT: #32 teach: Room A, walking, 1 people finished after 120.0 s. 240 windows, motion seen 99 % of the time
+23:31:39  page: /start -> #33 blind test: starts in 90 s, records for 2:00 min and stops by itself
+23:33:09  SEGMENT: #33 blind test started, stops by itself after 2:00 min
+23:35:09  SEGMENT: #33 blind test finished after 120.1 s. no motion seen during the test
+23:35:34  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+23:35:53  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:37:34  TEST: #33 blind test: truly in Empty; the page said None: wrong
+23:37:34  page: /truth -> saved
+23:39:19  page: /start -> #34 teach: Room A, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+23:39:39  SEGMENT: #34 teach: Room A, walking, 1 people started, stops by itself after 2:00 min
+23:39:49  timed action 10 s (walk to the far mark): 1 ms after the planned time
+23:40:09  timed action 30 s (walk back to mark 1): 1 ms after the planned time
+23:40:29  timed action 50 s (walk out): 2 ms after the planned time
+23:40:49  timed action 70 s (walk back): 1 ms after the planned time
+23:41:09  timed action 90 s (walk out): 2 ms after the planned time
+23:41:25  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+23:41:29  timed action 110 s (walk back): 0 ms after the planned time
+23:41:39  SEGMENT: #34 teach: Room A, walking, 1 people finished after 120.2 s. 241 windows, motion seen 86 % of the time
+23:41:46  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:41:56  page: /start -> #35 teach: Room A, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+23:42:16  SEGMENT: #35 teach: Room A, walking, 1 people started, stops by itself after 2:00 min
+23:42:26  timed action 10 s (walk to the far mark): 0 ms after the planned time
+23:42:46  timed action 30 s (walk back to mark 1): 0 ms after the planned time
+23:43:06  timed action 50 s (walk out): 0 ms after the planned time
+23:43:26  timed action 70 s (walk back): 2 ms after the planned time
+23:43:46  timed action 90 s (walk out): 2 ms after the planned time
+23:44:06  timed action 110 s (walk back): 2 ms after the planned time
+23:44:16  SEGMENT: #35 teach: Room A, walking, 1 people finished after 120.1 s. 241 windows, motion seen 86 % of the time
+23:44:33  page: /start -> #36 teach: Room C, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+23:44:53  SEGMENT: #36 teach: Room C, walking, 1 people started, stops by itself after 2:00 min
+23:45:03  timed action 10 s (walk to the far mark): 0 ms after the planned time
+23:45:23  timed action 30 s (walk back to mark 1): 1 ms after the planned time
+23:45:43  timed action 50 s (walk out): 0 ms after the planned time
+23:46:03  timed action 70 s (walk back): 1 ms after the planned time
+23:46:23  timed action 90 s (walk out): 1 ms after the planned time
+23:46:43  timed action 110 s (walk back): 0 ms after the planned time
+23:46:53  SEGMENT: #36 teach: Room C, walking, 1 people finished after 120.0 s. 241 windows, motion seen 78 % of the time. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 4 s and the last 0 s (Segments table: use)
+23:47:21  INTERFERENCE: Radio interference on TX3 (yellow, 10 % lost): room naming paused, motion from the other links
+23:47:42  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:47:59  page: /start -> #37 teach: Room C, walking, 1 people: starts in 20 s, records for 2:00 min and stops by itself
+23:48:19  SEGMENT: #37 teach: Room C, walking, 1 people started, stops by itself after 2:00 min
+23:48:29  timed action 10 s (walk to the far mark): 0 ms after the planned time
+23:48:49  timed action 30 s (walk back to mark 1): 0 ms after the planned time
+23:49:09  timed action 50 s (walk out): 2 ms after the planned time
+23:49:29  timed action 70 s (walk back): 2 ms after the planned time
+23:49:49  timed action 90 s (walk out): 0 ms after the planned time
+23:50:09  timed action 110 s (walk back): 0 ms after the planned time
+23:50:19  SEGMENT: #37 teach: Room C, walking, 1 people finished after 120.1 s. 241 windows, motion seen 90 % of the time. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 2 s and the last 0 s (Segments table: use)
+23:51:08  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+23:51:26  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:53:13  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+23:53:34  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:53:51  page: /start -> #38 teach: Room B, sitting, 1 people: starts in 30 s, records for 7:00 min and stops by itself
+23:54:21  SEGMENT: #38 teach: Room B, sitting, 1 people started, stops by itself after 7:00 min
+23:54:51  timed action 30 s (hand to head): 1 ms after the planned time
+23:55:11  timed action 50 s (look at the watch): 3 ms after the planned time
+23:55:31  timed action 70 s (shift your weight): 1 ms after the planned time
+23:55:51  timed action 90 s (cross your legs, or uncross): 2 ms after the planned time
+23:56:11  timed action 110 s (reach to the side): 0 ms after the planned time
+23:56:31  timed action 130 s (scratch your face): 2 ms after the planned time
+23:56:45  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+23:56:51  timed action 150 s (hand to head): 0 ms after the planned time
+23:57:00  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:57:11  timed action 170 s (look at the watch): 1 ms after the planned time
+23:57:31  timed action 190 s (shift your weight): 2 ms after the planned time
+23:57:51  timed action 210 s (cross your legs, or uncross): 1 ms after the planned time
+23:58:11  timed action 230 s (reach to the side): 1 ms after the planned time
+23:58:31  timed action 250 s (scratch your face): 1 ms after the planned time
+23:58:51  timed action 270 s (hand to head): 2 ms after the planned time
+23:59:04  INTERFERENCE: Radio interference on TX2 (white, 11 % lost): room naming paused, motion from the other links
+23:59:11  timed action 290 s (look at the watch): 1 ms after the planned time
+23:59:27  INTERFERENCE: radio interference over (clear for 10 s): results back
+23:59:31  timed action 310 s (shift your weight): 2 ms after the planned time
+23:59:51  timed action 330 s (cross your legs, or uncross): 0 ms after the planned time
+00:00:11  timed action 350 s (reach to the side): 4 ms after the planned time
+00:00:31  timed action 370 s (scratch your face): 1 ms after the planned time
+00:01:22  SEGMENT: #38 teach: Room B, sitting, 1 people finished after 420.2 s. 841 windows, motion seen 12 % of the time
+00:01:52  page: /start -> #39 teach: Room B, lying, 1 people: starts in 30 s, records for 7:00 min and stops by itself
+00:02:21  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+00:02:22  SEGMENT: #39 teach: Room B, lying, 1 people started, stops by itself after 7:00 min
+00:02:35  INTERFERENCE: radio interference over (clear for 10 s): results back
+00:02:52  timed action 30 s (turn your head): 1 ms after the planned time
+00:03:12  timed action 50 s (hand to chest): 0 ms after the planned time
+00:03:32  timed action 70 s (bend a knee): 1 ms after the planned time
+00:03:52  timed action 90 s (shift your shoulders): 0 ms after the planned time
+00:04:12  timed action 110 s (half turn to the side and back): 0 ms after the planned time
+00:04:32  timed action 130 s (scratch your face): 1 ms after the planned time
+00:04:52  timed action 150 s (turn your head): 1 ms after the planned time
+00:04:56  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+00:05:12  timed action 170 s (hand to chest): 2 ms after the planned time
+00:05:19  INTERFERENCE: radio interference over (clear for 10 s): results back
+00:05:32  timed action 190 s (bend a knee): 1 ms after the planned time
+00:05:52  timed action 210 s (shift your shoulders): 0 ms after the planned time
+00:06:12  timed action 230 s (half turn to the side and back): 1 ms after the planned time
+00:06:32  timed action 250 s (scratch your face): 2 ms after the planned time
+00:06:52  timed action 270 s (turn your head): 0 ms after the planned time
+00:07:12  timed action 290 s (hand to chest): 3 ms after the planned time
+00:07:32  timed action 310 s (bend a knee): 3 ms after the planned time
+00:07:52  timed action 330 s (shift your shoulders): 0 ms after the planned time
+00:07:58  INTERFERENCE: Radio interference on TX1 (orange, 10 % lost): room naming paused, motion from the other links
+00:08:12  timed action 350 s (half turn to the side and back): 4 ms after the planned time
+00:08:12  INTERFERENCE: radio interference over (clear for 10 s): results back
+00:08:32  timed action 370 s (scratch your face): 0 ms after the planned time
+00:09:22  SEGMENT: #39 teach: Room B, lying, 1 people finished after 420.2 s. 841 windows, motion seen 10 % of the time
+00:09:55  page: /start -> #40 blind test: starts in 90 s, records for 5:00 min and stops by itself
+00:10:49  INTERFERENCE: Radio interference on TX2 (white, 10 % lost): room naming paused, motion from the other links
+00:11:06  INTERFERENCE: radio interference over (clear for 10 s): results back
+00:11:25  SEGMENT: #40 blind test started, stops by itself after 5:00 min
+00:13:34  INTERFERENCE: Radio interference on TX1 (orange, 10 % lost): room naming paused, motion from the other links
+00:13:47  INTERFERENCE: radio interference over (clear for 10 s): results back
+00:16:25  SEGMENT: #40 blind test finished after 300.1 s. no motion seen during the test
+00:16:47  INTERFERENCE: Radio interference on TX3 (yellow, 12 % lost): room naming paused, motion from the other links
+00:17:04  INTERFERENCE: radio interference over (clear for 10 s): results back
+00:17:18  INTERFERENCE: Radio interference on TX1 (orange, 11 % lost): room naming paused, motion from the other links
+00:17:18  TEST: #40 blind test: truly in Empty; the page said None: wrong
+00:17:18  page: /truth -> saved
+00:17:35  serial: read failed: [Errno 6] Device not configured; retrying in 2 s
+00:17:37  waiting for the RX (pink) to be plugged in
+00:22:00  stopped
+00:22:00  saved: 2026-12-24_205425_session.csi.txt (3653067 lines) and 2026-12-24_205425_session.json in /Users/camel/Documents/University/CSIWifi/phase1/data

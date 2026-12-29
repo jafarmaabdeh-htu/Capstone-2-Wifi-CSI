@@ -1,0 +1,110 @@
+==============================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT. It only shows that the frozen code runs end to end and prints every table.
+Frozen analysis of 2026-12-21_223210_session.json; raw 2026-12-21_223210_session.csi.txt
+==============================================================================================================
+note: step 2 (#1) lasted 300 s, registered 600 s
+note: step 3 (#3) lasted 120 s, registered 600 s
+note: step 4 (#2) lasted 300 s, registered 600 s
+note: step 5 (#7) lasted 120 s, registered 600 s
+note: step 6 (#11) lasted 120 s, registered 600 s
+note: step 7 (#33) lasted 300 s, registered 600 s
+note: step 8 (#16) lasted 120 s, registered 600 s
+note: step 9a (#26) lasted 120 s, registered 600 s
+note: step H1 (#2) lasted 300 s, registered 420 s
+note: step H2 (#33) lasted 300 s, registered 420 s
+note: step H2 (#33): its note does not say 'H2' (the map is taken as the statement)
+note: step H3 (#2) lasted 300 s, registered 420 s
+note: step H3 (#2): its note does not say 'H3' (the map is taken as the statement)
+note: block G: the circles were not recorded in the registered order (dry run: continued)
+DRY RUN: the stand-in sittings are too short for 120 s chunks after the first 60 s; block A uses 50 s chunks instead (registered: 120 s)
+packet loss per step and link (reported; no limit is registered): 2 1%/1%/1%; 3 1%/2%/2%; 4 1%/1%/1%; 5 1%/0%/1%; 6 2%/1%/2%; 7 1%/1%/1%; 8 3%/1%/2%; 9a 2%/1%/2%; 10 1%/1%/1%; 11 1%/1%/2%; 12 1%/1%/2%; 13 1%/1%/2%; 14 1%/1%/1%; 15 2%/0%/1%; 16 1%/1%/1%; 17 1%/0%/0%; 18 2%/1%/3%; 19 1%/0%/0%; 20 2%/4%/0%; 21 1%/1%/1%; 22 1%/0%/0%; 23 1%/1%/1%; G1 0%/0%/1%; G2 0%/1%/2%; G3 1%/0%/1%; G4 1%/1%/1%; G5 0%/0%/0%; G6 1%/0%/0%; G7 2%/1%/2%; G8 0%/2%/3%; G9 1%/0%/0%; G_empty 1%/1%/1%; H1 1%/1%/1%; H2 1%/1%/1%; H3 1%/1%/1%; 15a 1%/0%/1%; 22a 1%/1%/0%
+
+=== BLOCK A, natural sitting (confirmatory; projection primary, plain secondary)
+  lost or cut short (declared): step 9 (2026-12-21 has only three nobody-home recordings (dry run))
+  recordings: sitting 3, 5, 6, 9a; nobody home 2, 4, 7; chunks of 50 s from 60 s: sitting 4, nobody home 12
+  labellings 35; smallest possible p 0.029
+  PRIMARY, smooth projection: AUC 1.000; permutation p 0.029 (observed labelling ranks 1 of 35); pass needs p < 0.05 and AUC >= 0.8: PASS
+     chunk values: step 3 +0.100; step 5 +0.433; step 6 +0.329; step 9a +0.125; step 2 +0.031, -0.054, +0.027, +0.001; step 4 +0.024, +0.010, +0.037, +0.003; step 7 +0.098, +0.037, -0.005, +0.089
+  secondary, plain slow statistic: AUC 0.917; permutation p 0.029 (observed labelling ranks 1 of 35); pass needs p < 0.05 and AUC >= 0.8: PASS
+     chunk values: step 3 -0.007; step 5 +0.084; step 6 +0.030; step 9a -0.013; step 2 -0.018, -0.040, -0.014, -0.035; step 4 -0.019, -0.016, -0.016, +0.002; step 7 -0.030, +0.007, -0.032, -0.024
+  reported with it, cold start (J1b-z on the projection, chunks at z > 5): sitting 2/4, nobody home 0/12
+  reported with it, room of a sitter (own board highest of 3, median projection over the chunks): step 3 Room A: Room A right; step 5 Room B: Room C wrong; step 6 Room C: Room C right; step 9a Room A: Room B wrong
+  reported with it, time to detect (J1b-z on the projection over the first T s after the first 60 s): 30 s: sitting 2/4, nobody home 0/3; 60 s: sitting 2/4, nobody home 0/3; 120 s: sitting 0/0, nobody home 0/3; 300 s: sitting 0/0, nobody home 0/0
+
+=== BLOCK B, natural lying in Room B (prediction: no separation; AUC >= 0.80 would count as new)
+  smooth projection: lying chunks +0.019; AUC against the 12 nobody-home chunks 0.417: no separation, as predicted
+  plain slow statistic: lying chunks -0.017; AUC against the 12 nobody-home chunks 0.583: no separation, as predicted
+
+=== BLOCK C, the frozen activity rule and the room of a walker (judged twice: V1 with the baseline, J1b-z without)
+  V1 thresholds from step 2 (39 windows): fast +0.0147, slow +0.0596
+  V1: walks called walking 6/6 (needs 5): PASS; standing present 6/6 (needs 5): PASS; standing called still 6/6 (needs 4): PASS; Empty tests called resting or empty 2/2 (needs 3): NOT TESTABLE (steps lost)
+        room (strongest board, walks called walking): 6/6 (needs 5): PASS; binomial p against 1/3 0.001
+        per step: 10 Room A walking -> walking (Room A); 12 Room C walking -> walking (Room C); 14 Room B walking -> walking (Room B); 17 Room C walking -> walking (Room C); 19 Room B walking -> walking (Room B); 21 Room A walking -> walking (Room A); 11 Room B standing -> still; 13 Room A standing -> still; 15 Room C standing -> still; 18 Room A standing -> still; 20 Room C standing -> still; 22 Room B standing -> still; 16 Empty -> not present; 23 Empty -> not present
+  J1b-z: walks called walking 6/6 (needs 5): PASS; standing present 6/6 (needs 5): PASS; standing called still 6/6 (needs 4): PASS; Empty tests called resting or empty 2/2 (needs 3): NOT TESTABLE (steps lost)
+        room (strongest board, walks called walking): 6/6 (needs 5): PASS; binomial p against 1/3 0.001
+        per step: 10 Room A walking -> walking (Room A); 12 Room C walking -> walking (Room C); 14 Room B walking -> walking (Room B); 17 Room C walking -> walking (Room C); 19 Room B walking -> walking (Room B); 21 Room A walking -> walking (Room A); 11 Room B standing -> still; 13 Room A standing -> still; 15 Room C standing -> still; 18 Room A standing -> still; 20 Room C standing -> still; 22 Room B standing -> still; 16 Empty -> not present; 23 Empty -> not present
+  room of every walk by the strongest board, whatever the activity call (secondary): 10 Room A->Room A, 12 Room C->Room C, 14 Room B->Room B, 17 Room C->Room C, 19 Room B->Room B, 21 Room A->Room A
+  not computed here (reported next to block C by their own scripts): H (2026-12-22_h_labelfree_room.py) and the installed pooled model (D-040)
+  packet loss above 5 % in a scored step (reported; no loss limit is registered, nothing excluded): none
+
+=== LOSS REDOS (the rule of about 09:20): every original recorded again for loss, next to its redo; the redo is the one scored
+  step 17: original #18 (loss TX1 12 %, TX2 9 %, TX3 2 %): V1 walking; J1b-z walking | redo #32 (loss TX1 1 %, TX2 0 %, TX3 0 %): V1 walking; J1b-z walking
+
+=== Amendment 779898a (4), descriptive: each nobody-home recording's plain slow statistic per link against the lying recording (step 8)
+  step 2 (note: -): orange -0.029 (lying -0.017, AUC 0.25); white -0.057 (lying -0.061, AUC 0.75); yellow -0.033 (lying -0.042, AUC 0.75)
+  step 4 (note: -): orange -0.024 (lying -0.017, AUC 0.25); white -0.037 (lying -0.061, AUC 1.00); yellow -0.016 (lying -0.042, AUC 1.00)
+  step 7 (note: -): orange -0.036 (lying -0.017, AUC 0.25); white -0.044 (lying -0.061, AUC 0.75); yellow -0.035 (lying -0.042, AUC 0.75)
+  step 16 (note: -): orange -0.024 (lying -0.017, AUC 0.25); white -0.037 (lying -0.061, AUC 1.00); yellow -0.016 (lying -0.042, AUC 1.00)
+  step 23 (note: -): orange -0.036 (lying -0.017, AUC 0.25); white -0.044 (lying -0.061, AUC 0.75); yellow -0.035 (lying -0.042, AUC 0.75)
+
+=== HALLWAY OPTION: a walk is called Hallway if orange's fast statistic over 10-60 s is above 0.3
+  15a Hallway: orange fast +0.750 -> Hallway; 22a Hallway: orange fast +0.733 -> Hallway; 10 Room A: orange fast +0.166 -> not Hallway; 12 Room C: orange fast +0.142 -> not Hallway; 14 Room B: orange fast +0.029 -> not Hallway; 17 Room C: orange fast +0.242 -> not Hallway; 19 Room B: orange fast +0.169 -> not Hallway; 21 Room A: orange fast +0.043 -> not Hallway
+  Hallway walks called Hallway 2 of 2 (needs 2), room walks called Hallway 0 of 6 (at most 1): PASS
+  reported next to it, not computed here: the label-free rank rule H (2026-12-22_h_labelfree_room.py). The rule also fires near the receiver (the Entrance).
+
+=== BLOCK G, small circles round 2 (own board's fast statistic)
+  Room A: +0.576 / +0.534 / +0.080 at 0.5 / 1.75 / 3.7 m: ordered
+  Room B: +0.324 / +0.409 / +0.209 at 0.5 / 1.75 / 3.7 m: not ordered
+  Room C: +0.465 / +0.229 / +0.143 at 0.5 / 1.75 / 3.7 m: ordered
+  ordered in 2 of 3 rooms (needs 2); rank correlation with distance over the 9 circles -0.77 (needs -0.6 or lower): PASS
+
+=== BLOCK D: not recorded (optional)
+
+=== BLOCK D2: not recorded (optional)
+
+=== BLOCK H, a person one floor up (primary: yellow's plain slow statistic, 70 s windows from 60 s)
+  H1: -0.019, -0.033, -0.015
+  H2: -0.047, -0.041, -0.012
+  H3: -0.019, -0.033, -0.015
+  H2 against H1 (windows as units): AUC 0.333, exact p 0.800 (20 labellings, smallest 0.050): NOT TESTABLE
+     H's windows come from one recording per condition, so they are not independent draws: the test compares two single recordings and is read as a description; its chance to pass is under one half even if the effect seen in the old recordings is real.
+  H3 against H1 (windows as units): AUC 0.500, exact p 0.700 (20 labellings, smallest 0.050): NOT TESTABLE
+     H's windows come from one recording per condition, so they are not independent draws: the test compares two single recordings and is read as a description; its chance to pass is under one half even if the effect seen in the old recordings is real.
+  second descriptive measure (no pass mark): the projection's J1b-z per link on the same 70 s windows
+    H1: orange 0.6, -0.3, 0.5; white 0.9, -0.9, -0.7; yellow 2.1, 1.7, 2.5
+    H2: orange 1.2, 0.2, 1.7; white 4.9, 0.7, 2.9; yellow -0.6, 0.9, 1.6
+    H3: orange 0.6, -0.2, 0.6; white 1.0, -0.8, -0.7; yellow 1.9, 1.7, 2.2
+    H2 against H1, AUC (descriptive, no p value): yellow 0.000, best of 3 links 0.667
+    H3 against H1, AUC (descriptive, no p value): yellow 0.444, best of 3 links 0.444
+  secondary (descriptive): share of 20 s windows (every 10 s, from 60 s) above the lying recording's 95th percentile, and S/N = 10 log10(excess over the lying median / (1 - value)), per link
+    orange: H1 17 % (S/N -inf dB), H2 17 % (S/N -inf dB), H3 17 % (S/N -inf dB)
+    white: H1 13 % (S/N -inf dB), H2 9 % (S/N -inf dB), H3 13 % (S/N -inf dB)
+    yellow: H1 30 % (S/N -13.5 dB), H2 4 % (S/N -15.5 dB), H3 30 % (S/N -13.5 dB)
+  secondary (descriptive): slow plane share (s5c (b)) on 50 s windows from 60 s, and real minus shuffled (median over windows)
+    H1: orange real 0.02, real minus shuffled +0.08; white real -0.22, real minus shuffled -0.09; yellow real -0.08, real minus shuffled -0.02
+    H2: orange real 0.04, real minus shuffled +0.09; white real 0.16, real minus shuffled +0.12; yellow real 0.20, real minus shuffled +0.21
+    H3: orange real 0.02, real minus shuffled +0.08; white real -0.22, real minus shuffled -0.09; yellow real -0.08, real minus shuffled -0.02
+
+=== SECONDARY READING (descriptive, NO pass or fail): the same marks with every scored window or chunk left out in which any link lost more than 10 % of its packets over it. Only the primary reading above carries the verdicts.
+  block A: chunks kept 16 of 16; none removed; projection AUC 1.000 (descriptive, no p value); plain AUC 0.917 (descriptive, no p value)
+  block B: lying chunks kept 1 of 1, nobody-home chunks kept 12 of 12; projection AUC 0.417; plain AUC 0.583 (descriptive)
+  block C, V1: walks called walking 6 of 6; standing present 6 of 6; standing called still 6 of 6; Empty tests not present 2 of 2; room 6 of 6; none removed
+  block C, J1b-z: walks called walking 6 of 6; standing present 6 of 6; standing called still 6 of 6; Empty tests not present 2 of 2; room 6 of 6; none removed
+  Hallway option: Hallway walks called Hallway 2 of 2, room walks called Hallway 0 of 6 (descriptive)
+  block G: circles kept 9 of 9; rank correlation over the kept circles -0.77; none removed (descriptive)
+  block H, H2 against H1: windows kept 3 of 3 and 3 of 3; AUC 0.333 (descriptive, no p value)
+  block H, H3 against H1: windows kept 3 of 3 and 3 of 3; AUC 0.500 (descriptive, no p value)
+
+numbers written to /private/tmp/claude-501/s/441199467075/scratchpad/dry_run_scores.json
+
+DRY RUN ON OLD DATA. NOT A RESULT.

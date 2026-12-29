@@ -1,0 +1,1574 @@
+{
+  "description": "CSI session (docs/session.md). Raw stream: the .csi.txt of the same name.",
+  "started": "2026-12-20T22:23:40",
+  "updated": "2026-12-20T23:19:35",
+  "stopped": "2026-12-20T23:19:35",
+  "raw_file": "2026-12-20_222340_session.csi.txt",
+  "raw_lines": 962310,
+  "run_log": "session_2026-12-20_222340.log",
+  "git": {
+    "commit": "63bf2ef0ac98100afe62dc8393da700550116ae3",
+    "dirty": false
+  },
+  "doors": "closed",
+  "rooms": {
+    "1": "Room C",
+    "2": "Room B",
+    "3": "Room A"
+  },
+  "boards": {
+    "1": "orange",
+    "2": "white",
+    "3": "yellow"
+  },
+  "site": "home-downstairs",
+  "site_info": {
+    "id": "home-downstairs",
+    "name": "Home, Down Stairs",
+    "since": "2026-12-19",
+    "description": "The user's place downstairs at home (named by the user, 2026-12-20): the new site of D-022 with rooms A, B, C, hallway and entrance, where all Phase 1 recordings so far were made (2026-12-19 and 2026-12-20). Floor plan from the user's sketch, not to scale: docs/img/new_site_floor_plan_2026-12-19.png; details in docs/environment.md.",
+    "layout": {
+      "Room A": "about 5 x 5 m, bed",
+      "Room B": "about 4.70 x 5 m, bed",
+      "Room C": "about 4.70 x 5 m, bed",
+      "Hallway": "3.80 m wide, 4.70 m long; doors of rooms A, B and C open onto it",
+      "Entrance": "about the size of the hallway; the RX and the Mac are here",
+      "ceiling_m": 2.7
+    },
+    "walls": "15 cm concrete blocks",
+    "doors": "wooden; closed during recordings (D-024)",
+    "boards": {
+      "RX": "pink, entrance, on the Mac's USB, about 1 m up",
+      "TX1": "orange, hallway, at Room C's door, about 1 m up",
+      "TX2": "white, hallway, at Room B's door, about 1 m up",
+      "TX3": "yellow, hallway, at Room A's door, about 1 m up"
+    },
+    "distances_m": {
+      "TX1-RX": null,
+      "TX2-RX": null,
+      "TX3-RX": null,
+      "TX1-TX2": null,
+      "TX2-TX3": null,
+      "TX1-TX3": null
+    },
+    "notes": "Distances not measured yet: fill them in (D-035). Boards never inside a room (D-033).",
+    "aliases": [
+      "site-1"
+    ]
+  },
+  "person": "P1",
+  "board_banner": {
+    "fw": "csi_rx",
+    "ver": "0.4.0",
+    "idf": "v5.5.6",
+    "board_mac": "88:13:bf:00:26:28",
+    "n_tx": "3",
+    "tx_macs": "1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03",
+    "tx_rate_hz": "100",
+    "channel": "6",
+    "bw": "HT20",
+    "lltf": "1",
+    "htltf": "1",
+    "ltf_merge": "0",
+    "chan_filter": "0",
+    "payload": "CSI2",
+    "serial_format": "4",
+    "country": "01",
+    "country_channels": "1-11"
+  },
+  "baseline": {
+    "id": 1,
+    "segment": 1,
+    "time": "22:30:17",
+    "links": {
+      "1": {
+        "still_median": 0.047,
+        "p95": 0.0502,
+        "threshold": 0.1005,
+        "thresholds_by_window": {
+          "0.5": 0.1005,
+          "0.75": 0.1008,
+          "1.0": 0.1005
+        },
+        "rssi": -65.0,
+        "packets": 29895
+      },
+      "3": {
+        "still_median": 0.0398,
+        "p95": 0.0476,
+        "threshold": 0.0952,
+        "thresholds_by_window": {
+          "0.5": 0.0939,
+          "0.75": 0.0965,
+          "1.0": 0.0952
+        },
+        "rssi": -55.7,
+        "packets": 29794
+      },
+      "2": {
+        "still_median": 0.0256,
+        "p95": 0.042,
+        "threshold": 0.084,
+        "thresholds_by_window": {
+          "0.5": 0.0827,
+          "0.75": 0.0838,
+          "1.0": 0.084
+        },
+        "rssi": -56.0,
+        "packets": 29889
+      }
+    },
+    "acf_thresholds": {
+      "fast": 0.0985,
+      "balanced": 0.0706,
+      "steady": 0.048
+    }
+  },
+  "segments": [
+    {
+      "id": 1,
+      "kind": "baseline",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 300.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": null,
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": null,
+      "delay": 30.0,
+      "t_start": 1797794717.2200232,
+      "start_wall": "22:25:17",
+      "t_stop": 1797795017.251401,
+      "stop_wall": "22:30:17",
+      "stopped_by": "auto",
+      "duration": 300.0,
+      "links": {
+        "1": {
+          "packets": 29895,
+          "rate": 99.7,
+          "loss": 0.4
+        },
+        "2": {
+          "packets": 29889,
+          "rate": 99.6,
+          "loss": 0.4
+        },
+        "3": {
+          "packets": 29795,
+          "rate": 99.3,
+          "loss": 0.7
+        }
+      },
+      "trim_suggested": null,
+      "used": 300.0,
+      "acf_thresholds": {
+        "fast": 0.0985,
+        "balanced": 0.0706,
+        "steady": 0.048
+      },
+      "baseline": {
+        "1": {
+          "still_median": 0.047,
+          "p95": 0.0502,
+          "threshold": 0.1005,
+          "thresholds_by_window": {
+            "0.5": 0.1005,
+            "0.75": 0.1008,
+            "1.0": 0.1005
+          },
+          "rssi": -65.0,
+          "packets": 29895
+        },
+        "3": {
+          "still_median": 0.0398,
+          "p95": 0.0476,
+          "threshold": 0.0952,
+          "thresholds_by_window": {
+            "0.5": 0.0939,
+            "0.75": 0.0965,
+            "1.0": 0.0952
+          },
+          "rssi": -55.7,
+          "packets": 29794
+        },
+        "2": {
+          "still_median": 0.0256,
+          "p95": 0.042,
+          "threshold": 0.084,
+          "thresholds_by_window": {
+            "0.5": 0.0827,
+            "0.75": 0.0838,
+            "1.0": 0.084
+          },
+          "rssi": -56.0,
+          "packets": 29889
+        }
+      },
+      "quality": [],
+      "windows": 0
+    },
+    {
+      "id": 2,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room B",
+      "delay": 30.0,
+      "t_start": 1797795425.563068,
+      "start_wall": "22:37:05",
+      "t_stop": 1797795485.630071,
+      "stop_wall": "22:38:05",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 5987,
+          "rate": 99.6,
+          "loss": 0.3
+        },
+        "2": {
+          "packets": 5958,
+          "rate": 99.1,
+          "loss": 0.8
+        },
+        "3": {
+          "packets": 5999,
+          "rate": 99.8,
+          "loss": 0.1
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {
+        "Hallway": 2,
+        "Room B": 273
+      },
+      "predicted": "Room B",
+      "predicted_share": 0.99,
+      "quality": [],
+      "windows": 120
+    },
+    {
+      "id": 3,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        2.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Hallway",
+      "delay": 10.0,
+      "t_start": 1797795575.2385,
+      "start_wall": "22:39:35",
+      "t_stop": 1797795635.441217,
+      "stop_wall": "22:40:35",
+      "stopped_by": "auto",
+      "duration": 60.2,
+      "links": {
+        "1": {
+          "packets": 6013,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "2": {
+          "packets": 6021,
+          "rate": 100.0,
+          "loss": 0.0
+        },
+        "3": {
+          "packets": 6020,
+          "rate": 100.0,
+          "loss": 0.0
+        }
+      },
+      "trim_suggested": {
+        "start": 2,
+        "end": 0,
+        "why": "walking until 0 s after the start"
+      },
+      "used": 58.2,
+      "pred_counts": {
+        "Hallway": 278
+      },
+      "predicted": "Hallway",
+      "predicted_share": 1.0,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 4,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room C",
+      "delay": 30.0,
+      "t_start": 1797795728.189384,
+      "start_wall": "22:42:08",
+      "t_stop": 1797795788.252352,
+      "stop_wall": "22:43:08",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 5922,
+          "rate": 98.5,
+          "loss": 1.4
+        },
+        "2": {
+          "packets": 6003,
+          "rate": 99.9,
+          "loss": 0.0
+        },
+        "3": {
+          "packets": 6004,
+          "rate": 99.9,
+          "loss": 0.0
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {
+        "Hallway": 4,
+        "Room C": 253
+      },
+      "predicted": "Room C",
+      "predicted_share": 0.98,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 5,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room A",
+      "delay": 20.0,
+      "t_start": 1797795883.708509,
+      "start_wall": "22:44:43",
+      "t_stop": 1797795943.90851,
+      "stop_wall": "22:45:43",
+      "stopped_by": "auto",
+      "duration": 60.2,
+      "links": {
+        "1": {
+          "packets": 5902,
+          "rate": 98.0,
+          "loss": 2.0
+        },
+        "2": {
+          "packets": 6009,
+          "rate": 99.8,
+          "loss": 0.2
+        },
+        "3": {
+          "packets": 5965,
+          "rate": 99.1,
+          "loss": 0.9
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.2,
+      "pred_counts": {
+        "Hallway": 14,
+        "Room B": 47,
+        "Room A": 227
+      },
+      "predicted": "Room A",
+      "predicted_share": 0.79,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 6,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room C",
+      "delay": 30.0,
+      "t_start": 1797796037.9056509,
+      "start_wall": "22:47:17",
+      "t_stop": 1797796098.012761,
+      "stop_wall": "22:48:18",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 6005,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "2": {
+          "packets": 6010,
+          "rate": 100.0,
+          "loss": 0.0
+        },
+        "3": {
+          "packets": 5988,
+          "rate": 99.6,
+          "loss": 0.4
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {
+        "Hallway": 5,
+        "Room B": 12,
+        "Room C": 270
+      },
+      "predicted": "Room C",
+      "predicted_share": 0.94,
+      "quality": [],
+      "windows": 120
+    },
+    {
+      "id": 7,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room B",
+      "delay": 30.0,
+      "t_start": 1797796289.7688031,
+      "start_wall": "22:51:29",
+      "t_stop": 1797796349.969673,
+      "stop_wall": "22:52:29",
+      "stopped_by": "auto",
+      "duration": 60.2,
+      "links": {
+        "1": {
+          "packets": 5844,
+          "rate": 97.1,
+          "loss": 2.9
+        },
+        "2": {
+          "packets": 6014,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "3": {
+          "packets": 6013,
+          "rate": 99.9,
+          "loss": 0.1
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.2,
+      "pred_counts": {
+        "Room B": 259,
+        "Hallway": 10
+      },
+      "predicted": "Room B",
+      "predicted_share": 0.96,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 8,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Hallway",
+      "delay": 20.0,
+      "t_start": 1797796421.062474,
+      "start_wall": "22:53:41",
+      "t_stop": 1797796481.162587,
+      "stop_wall": "22:54:41",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 5501,
+          "rate": 91.5,
+          "loss": 8.5
+        },
+        "2": {
+          "packets": 5979,
+          "rate": 99.5,
+          "loss": 0.5
+        },
+        "3": {
+          "packets": 6007,
+          "rate": 100.0,
+          "loss": 0.0
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {
+        "Hallway": 287
+      },
+      "predicted": "Hallway",
+      "predicted_share": 1.0,
+      "quality": [
+        "TX1 lost 8 % of packets"
+      ],
+      "windows": 120
+    },
+    {
+      "id": 9,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        8.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Empty",
+      "delay": 30.0,
+      "t_start": 1797796567.80901,
+      "start_wall": "22:56:07",
+      "t_stop": 1797796627.9418461,
+      "stop_wall": "22:57:07",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 4608,
+          "rate": 76.7,
+          "loss": 23.4
+        },
+        "2": {
+          "packets": 5586,
+          "rate": 92.9,
+          "loss": 7.1
+        },
+        "3": {
+          "packets": 6003,
+          "rate": 99.9,
+          "loss": 0.1
+        }
+      },
+      "trim_suggested": {
+        "start": 0,
+        "end": 8,
+        "why": "walking in the last 6 s"
+      },
+      "used": 52.1,
+      "pred_counts": {
+        "Room C": 28
+      },
+      "predicted": "Room C",
+      "predicted_share": 1.0,
+      "quality": [
+        "TX1 77/s, expected 100",
+        "TX1 lost 23 % of packets",
+        "TX2 lost 7 % of packets"
+      ],
+      "windows": 121
+    },
+    {
+      "id": 10,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Empty",
+      "delay": 30.0,
+      "t_start": 1797796711.693944,
+      "start_wall": "22:58:31",
+      "t_stop": 1797796771.796681,
+      "stop_wall": "22:59:31",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 5140,
+          "rate": 85.5,
+          "loss": 14.5
+        },
+        "2": {
+          "packets": 4956,
+          "rate": 82.5,
+          "loss": 17.5
+        },
+        "3": {
+          "packets": 6008,
+          "rate": 100.0,
+          "loss": 0.0
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {
+        "Room B": 40
+      },
+      "predicted": "Room B",
+      "predicted_share": 1.0,
+      "quality": [
+        "TX1 lost 14 % of packets",
+        "TX2 lost 18 % of packets"
+      ],
+      "windows": 121
+    },
+    {
+      "id": 11,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room A",
+      "delay": 20.0,
+      "t_start": 1797796963.021893,
+      "start_wall": "23:02:43",
+      "t_stop": 1797797023.17871,
+      "stop_wall": "23:03:43",
+      "stopped_by": "auto",
+      "duration": 60.2,
+      "links": {
+        "1": {
+          "packets": 5905,
+          "rate": 98.1,
+          "loss": 1.8
+        },
+        "2": {
+          "packets": 5587,
+          "rate": 92.8,
+          "loss": 7.1
+        },
+        "3": {
+          "packets": 5861,
+          "rate": 97.4,
+          "loss": 2.6
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.2,
+      "pred_counts": {
+        "Hallway": 63,
+        "Room B": 37,
+        "Room A": 188
+      },
+      "predicted": "Room A",
+      "predicted_share": 0.65,
+      "quality": [
+        "TX2 lost 7 % of packets"
+      ],
+      "windows": 120
+    },
+    {
+      "id": 12,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room B",
+      "delay": 30.0,
+      "t_start": 1797797168.675115,
+      "start_wall": "23:06:08",
+      "t_stop": 1797797228.847033,
+      "stop_wall": "23:07:08",
+      "stopped_by": "auto",
+      "duration": 60.2,
+      "links": {
+        "1": {
+          "packets": 6013,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "2": {
+          "packets": 6013,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "3": {
+          "packets": 6014,
+          "rate": 99.9,
+          "loss": 0.0
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.2,
+      "pred_counts": {
+        "Room B": 287
+      },
+      "predicted": "Room B",
+      "predicted_share": 1.0,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 13,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room A",
+      "delay": 30.0,
+      "t_start": 1797797335.8466492,
+      "start_wall": "23:08:55",
+      "t_stop": 1797797395.866573,
+      "stop_wall": "23:09:55",
+      "stopped_by": "auto",
+      "duration": 60.0,
+      "links": {
+        "1": {
+          "packets": 5953,
+          "rate": 99.2,
+          "loss": 0.8
+        },
+        "2": {
+          "packets": 5831,
+          "rate": 97.2,
+          "loss": 2.9
+        },
+        "3": {
+          "packets": 5885,
+          "rate": 98.1,
+          "loss": 1.9
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.0,
+      "pred_counts": {
+        "Room B": 34,
+        "Room A": 217,
+        "Hallway": 36
+      },
+      "predicted": "Room A",
+      "predicted_share": 0.76,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 14,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        4.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Hallway",
+      "delay": 10.0,
+      "t_start": 1797797439.90529,
+      "start_wall": "23:10:39",
+      "t_stop": 1797797499.96863,
+      "stop_wall": "23:11:39",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 6002,
+          "rate": 99.9,
+          "loss": 0.1
+        },
+        "2": {
+          "packets": 5777,
+          "rate": 96.1,
+          "loss": 3.8
+        },
+        "3": {
+          "packets": 5994,
+          "rate": 99.7,
+          "loss": 0.2
+        }
+      },
+      "trim_suggested": {
+        "start": 4,
+        "end": 0,
+        "why": "walking until 0 s after the start"
+      },
+      "used": 56.1,
+      "pred_counts": {
+        "Hallway": 260,
+        "Room B": 7
+      },
+      "predicted": "Hallway",
+      "predicted_share": 0.97,
+      "quality": [],
+      "windows": 120
+    },
+    {
+      "id": 15,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Room C",
+      "delay": 30.0,
+      "t_start": 1797797582.3039958,
+      "start_wall": "23:13:02",
+      "t_stop": 1797797642.398931,
+      "stop_wall": "23:14:02",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 5992,
+          "rate": 99.7,
+          "loss": 0.3
+        },
+        "2": {
+          "packets": 5984,
+          "rate": 99.6,
+          "loss": 0.4
+        },
+        "3": {
+          "packets": 6005,
+          "rate": 99.9,
+          "loss": 0.1
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {
+        "Room C": 142
+      },
+      "predicted": "Room C",
+      "predicted_share": 1.0,
+      "quality": [],
+      "windows": 121
+    },
+    {
+      "id": 16,
+      "kind": "test",
+      "place": null,
+      "activity": "empty",
+      "people": "0",
+      "mark": "",
+      "note": "",
+      "doors": "closed",
+      "cues": "voice",
+      "record_for": 60.0,
+      "trim": [
+        0.0,
+        0.0
+      ],
+      "person": "P1",
+      "model_site": "home-downstairs",
+      "deleted": false,
+      "baseline_id": 1,
+      "truth": "Empty",
+      "delay": 30.0,
+      "t_start": 1797797725.603792,
+      "start_wall": "23:15:25",
+      "t_stop": 1797797785.661956,
+      "stop_wall": "23:16:25",
+      "stopped_by": "auto",
+      "duration": 60.1,
+      "links": {
+        "1": {
+          "packets": 5998,
+          "rate": 99.8,
+          "loss": 0.1
+        },
+        "2": {
+          "packets": 5944,
+          "rate": 98.9,
+          "loss": 1.0
+        },
+        "3": {
+          "packets": 5945,
+          "rate": 98.9,
+          "loss": 1.0
+        }
+      },
+      "trim_suggested": null,
+      "used": 60.1,
+      "pred_counts": {},
+      "predicted": null,
+      "predicted_share": 0,
+      "quality": [],
+      "windows": 120
+    }
+  ],
+  "model": {
+    "trained_at": "2026-12-20T20:40:32",
+    "baseline_id": 2,
+    "place_features": "slow3",
+    "segments": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "trims": {
+      "4": [
+        4.0,
+        0.0
+      ],
+      "5": [
+        8.0,
+        0.0
+      ],
+      "6": [
+        2.0,
+        0.0
+      ],
+      "7": [
+        8.0,
+        0.0
+      ],
+      "10": [
+        1.0,
+        0.0
+      ]
+    },
+    "reviewed": "2026-12-20_020702_session.json",
+    "place": {
+      "labels": {
+        "Room A": 714,
+        "Room B": 704,
+        "Room C": 698,
+        "Hallway": 694
+      },
+      "check": {
+        "method": "leave one segment out",
+        "accuracy": 0.875,
+        "windows": 2810,
+        "recall": {
+          "Hallway": 0.999,
+          "Room A": 0.627,
+          "Room B": 0.895,
+          "Room C": 0.984
+        },
+        "confusion": {
+          "Hallway": {
+            "Hallway": 693,
+            "Room B": 1
+          },
+          "Room A": {
+            "Room B": 266,
+            "Room A": 448
+          },
+          "Room B": {
+            "Room B": 630,
+            "Room A": 69,
+            "Hallway": 5
+          },
+          "Room C": {
+            "Room C": 687,
+            "Room B": 8,
+            "Room A": 3
+          }
+        },
+        "pairs_summary": {
+          "n": 2810,
+          "classes": [
+            "Hallway",
+            "Room A",
+            "Room B",
+            "Room C"
+          ],
+          "confusion": {
+            "Hallway": {
+              "Hallway": 693,
+              "Room B": 1
+            },
+            "Room A": {
+              "Room B": 266,
+              "Room A": 448
+            },
+            "Room B": {
+              "Room B": 630,
+              "Room A": 69,
+              "Hallway": 5
+            },
+            "Room C": {
+              "Room C": 687,
+              "Room B": 8,
+              "Room A": 3
+            }
+          },
+          "accuracy": 0.8747330960854093,
+          "balanced_accuracy": 0.8762842773793504,
+          "macro_f1": 0.8742341275662107,
+          "per_class": {
+            "Hallway": {
+              "precision": 0.9928366762177651,
+              "recall": 0.9985590778097982,
+              "f1": 0.9956896551724138,
+              "support": 694
+            },
+            "Room A": {
+              "precision": 0.8615384615384616,
+              "recall": 0.6274509803921569,
+              "f1": 0.7260940032414912,
+              "support": 714
+            },
+            "Room B": {
+              "precision": 0.6961325966850829,
+              "recall": 0.8948863636363636,
+              "f1": 0.7830950901180859,
+              "support": 704
+            },
+            "Room C": {
+              "precision": 1.0,
+              "recall": 0.9842406876790831,
+              "f1": 0.992057761732852,
+              "support": 698
+            }
+          },
+          "chance": 0.25
+        },
+        "segments_summary": {
+          "n": 8,
+          "classes": [
+            "Hallway",
+            "Room A",
+            "Room B",
+            "Room C"
+          ],
+          "confusion": {
+            "Hallway": {
+              "Hallway": 2
+            },
+            "Room A": {
+              "Room B": 1,
+              "Room A": 1
+            },
+            "Room B": {
+              "Room B": 2
+            },
+            "Room C": {
+              "Room C": 2
+            }
+          },
+          "accuracy": 0.875,
+          "balanced_accuracy": 0.875,
+          "macro_f1": 0.8666666666666667,
+          "per_class": {
+            "Hallway": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            "Room A": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666,
+              "support": 2
+            },
+            "Room B": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 2
+            },
+            "Room C": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            }
+          },
+          "chance": 0.25
+        },
+        "segments_right": [
+          7,
+          8
+        ]
+      }
+    },
+    "activity": {
+      "labels": {
+        "walking": 2842
+      },
+      "check": {
+        "method": "none",
+        "note": "need 2+ labels with 10+ windows each"
+      }
+    }
+  },
+  "events": [
+    {
+      "time": "23:16:52",
+      "kind": "test",
+      "text": "#16 blind test: truly in Empty; the page said None: wrong",
+      "segment": 16
+    },
+    {
+      "time": "23:16:25",
+      "kind": "segment",
+      "text": "#16 blind test finished after 60.1 s. no motion seen during the test",
+      "segment": 16
+    },
+    {
+      "time": "23:15:25",
+      "kind": "segment",
+      "text": "#16 blind test started, stops by itself after 1:00 min",
+      "segment": 16
+    },
+    {
+      "time": "23:14:32",
+      "kind": "test",
+      "text": "#15 blind test: truly in Room C; the page said Room C: RIGHT",
+      "segment": 15
+    },
+    {
+      "time": "23:14:02",
+      "kind": "segment",
+      "text": "#15 blind test finished after 60.1 s. the page said Room C (100 % of the time): now tell it where the person really was",
+      "segment": 15
+    },
+    {
+      "time": "23:13:02",
+      "kind": "segment",
+      "text": "#15 blind test started, stops by itself after 1:00 min",
+      "segment": 15
+    },
+    {
+      "time": "23:11:57",
+      "kind": "test",
+      "text": "#14 blind test: truly in Hallway; the page said Hallway: RIGHT",
+      "segment": 14
+    },
+    {
+      "time": "23:11:55",
+      "kind": "segment",
+      "text": "#14 blind test: ignoring the first 4 s and the last 0 s, 56.1 of 60.1 s used. the page said Hallway (97 % of the time): now tell it where the person really was",
+      "segment": 14
+    },
+    {
+      "time": "23:11:39",
+      "kind": "segment",
+      "text": "#14 blind test finished after 60.1 s. the page said Hallway (98 % of the time): now tell it where the person really was. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 4 s and the last 0 s (Segments table: use)",
+      "segment": 14
+    },
+    {
+      "time": "23:10:39",
+      "kind": "segment",
+      "text": "#14 blind test started, stops by itself after 1:00 min",
+      "segment": 14
+    },
+    {
+      "time": "23:10:10",
+      "kind": "test",
+      "text": "#13 blind test: truly in Room A; the page said Room A: RIGHT",
+      "segment": 13
+    },
+    {
+      "time": "23:09:55",
+      "kind": "segment",
+      "text": "#13 blind test finished after 60.0 s. the page said Room A (76 % of the time): now tell it where the person really was",
+      "segment": 13
+    },
+    {
+      "time": "23:08:55",
+      "kind": "segment",
+      "text": "#13 blind test started, stops by itself after 1:00 min",
+      "segment": 13
+    },
+    {
+      "time": "23:07:42",
+      "kind": "test",
+      "text": "#12 blind test: truly in Room B; the page said Room B: RIGHT",
+      "segment": 12
+    },
+    {
+      "time": "23:07:08",
+      "kind": "segment",
+      "text": "#12 blind test finished after 60.2 s. the page said Room B (100 % of the time): now tell it where the person really was",
+      "segment": 12
+    },
+    {
+      "time": "23:06:08",
+      "kind": "segment",
+      "text": "#12 blind test started, stops by itself after 1:00 min",
+      "segment": 12
+    },
+    {
+      "time": "23:04:04",
+      "kind": "test",
+      "text": "#11 blind test: truly in Room A; the page said Room A: RIGHT",
+      "segment": 11
+    },
+    {
+      "time": "23:03:43",
+      "kind": "segment",
+      "text": "#11 blind test finished after 60.2 s. the page said Room A (65 % of the time): now tell it where the person really was. Check: TX2 lost 7 % of packets",
+      "segment": 11
+    },
+    {
+      "time": "23:02:43",
+      "kind": "segment",
+      "text": "#11 blind test started, stops by itself after 1:00 min",
+      "segment": 11
+    },
+    {
+      "time": "23:00:19",
+      "kind": "segment",
+      "text": "#9 blind test: ignoring the first 0 s and the last 8 s, 52.1 of 60.1 s used. the page said Room C (100 % of the time): now tell it where the person really was. Check: TX1 77/s, expected 100; TX1 lost 23 % of packets; TX2 lost 7 % of packets",
+      "segment": 9
+    },
+    {
+      "time": "22:59:59",
+      "kind": "test",
+      "text": "#10 blind test: truly in Empty; the page said Room B: wrong",
+      "segment": 10
+    },
+    {
+      "time": "22:59:31",
+      "kind": "segment",
+      "text": "#10 blind test finished after 60.1 s. the page said Room B (100 % of the time): now tell it where the person really was. Check: TX1 lost 14 % of packets; TX2 lost 18 % of packets",
+      "segment": 10
+    },
+    {
+      "time": "22:58:31",
+      "kind": "segment",
+      "text": "#10 blind test started, stops by itself after 1:00 min",
+      "segment": 10
+    },
+    {
+      "time": "22:57:43",
+      "kind": "test",
+      "text": "#9 blind test: truly in Empty; the page said Room C: wrong",
+      "segment": 9
+    },
+    {
+      "time": "22:57:07",
+      "kind": "segment",
+      "text": "#9 blind test finished after 60.1 s. the page said Room C (87 % of the time): now tell it where the person really was. Check: TX1 77/s, expected 100; TX1 lost 23 % of packets; TX2 lost 7 % of packets. Someone seems to walk at the edges (walking in the last 6 s): suggested to ignore the first 0 s and the last 8 s (Segments table: use)",
+      "segment": 9
+    },
+    {
+      "time": "22:56:07",
+      "kind": "segment",
+      "text": "#9 blind test started, stops by itself after 1:00 min",
+      "segment": 9
+    },
+    {
+      "time": "22:55:12",
+      "kind": "test",
+      "text": "#8 blind test: truly in Hallway; the page said Hallway: RIGHT",
+      "segment": 8
+    },
+    {
+      "time": "22:54:41",
+      "kind": "segment",
+      "text": "#8 blind test finished after 60.1 s. the page said Hallway (100 % of the time): now tell it where the person really was. Check: TX1 lost 8 % of packets",
+      "segment": 8
+    },
+    {
+      "time": "22:53:41",
+      "kind": "segment",
+      "text": "#8 blind test started, stops by itself after 1:00 min",
+      "segment": 8
+    },
+    {
+      "time": "22:52:51",
+      "kind": "test",
+      "text": "#7 blind test: truly in Room B; the page said Room B: RIGHT",
+      "segment": 7
+    },
+    {
+      "time": "22:52:29",
+      "kind": "segment",
+      "text": "#7 blind test finished after 60.2 s. the page said Room B (96 % of the time): now tell it where the person really was",
+      "segment": 7
+    },
+    {
+      "time": "22:51:29",
+      "kind": "segment",
+      "text": "#7 blind test started, stops by itself after 1:00 min",
+      "segment": 7
+    },
+    {
+      "time": "22:48:41",
+      "kind": "test",
+      "text": "#6 blind test: truly in Room C; the page said Room C: RIGHT",
+      "segment": 6
+    },
+    {
+      "time": "22:48:18",
+      "kind": "segment",
+      "text": "#6 blind test finished after 60.1 s. the page said Room C (94 % of the time): now tell it where the person really was",
+      "segment": 6
+    },
+    {
+      "time": "22:47:17",
+      "kind": "segment",
+      "text": "#6 blind test started, stops by itself after 1:00 min",
+      "segment": 6
+    },
+    {
+      "time": "22:46:23",
+      "kind": "test",
+      "text": "#5 blind test: truly in Room A; the page said Room A: RIGHT",
+      "segment": 5
+    },
+    {
+      "time": "22:45:43",
+      "kind": "segment",
+      "text": "#5 blind test finished after 60.2 s. the page said Room A (79 % of the time): now tell it where the person really was",
+      "segment": 5
+    },
+    {
+      "time": "22:44:43",
+      "kind": "segment",
+      "text": "#5 blind test started, stops by itself after 1:00 min",
+      "segment": 5
+    },
+    {
+      "time": "22:43:51",
+      "kind": "test",
+      "text": "#4 blind test: truly in Room C; the page said Room C: RIGHT",
+      "segment": 4
+    },
+    {
+      "time": "22:43:08",
+      "kind": "segment",
+      "text": "#4 blind test finished after 60.1 s. the page said Room C (98 % of the time): now tell it where the person really was",
+      "segment": 4
+    },
+    {
+      "time": "22:42:08",
+      "kind": "segment",
+      "text": "#4 blind test started, stops by itself after 1:00 min",
+      "segment": 4
+    },
+    {
+      "time": "22:40:52",
+      "kind": "test",
+      "text": "#3 blind test: truly in Hallway; the page said Hallway: RIGHT",
+      "segment": 3
+    },
+    {
+      "time": "22:40:49",
+      "kind": "segment",
+      "text": "#3 blind test: ignoring the first 2 s and the last 0 s, 58.2 of 60.2 s used. the page said Hallway (100 % of the time): now tell it where the person really was",
+      "segment": 3
+    },
+    {
+      "time": "22:40:35",
+      "kind": "segment",
+      "text": "#3 blind test finished after 60.2 s. the page said Hallway (100 % of the time): now tell it where the person really was. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 2 s and the last 0 s (Segments table: use)",
+      "segment": 3
+    },
+    {
+      "time": "22:39:35",
+      "kind": "segment",
+      "text": "#3 blind test started, stops by itself after 1:00 min",
+      "segment": 3
+    },
+    {
+      "time": "22:38:43",
+      "kind": "test",
+      "text": "#2 blind test: truly in Room B; the page said Room B: RIGHT",
+      "segment": 2
+    },
+    {
+      "time": "22:38:05",
+      "kind": "segment",
+      "text": "#2 blind test finished after 60.1 s. the page said Room B (99 % of the time): now tell it where the person really was",
+      "segment": 2
+    },
+    {
+      "time": "22:37:05",
+      "kind": "segment",
+      "text": "#2 blind test started, stops by itself after 1:00 min",
+      "segment": 2
+    },
+    {
+      "time": "22:30:17",
+      "kind": "segment",
+      "text": "#1 baseline (house empty) finished after 300.0 s. baseline in use: TX1 threshold 0.1005; TX2 threshold 0.084; TX3 threshold 0.0952",
+      "segment": 1
+    },
+    {
+      "time": "22:25:17",
+      "kind": "segment",
+      "text": "#1 baseline (house empty) started, stops by itself after 5:00 min",
+      "segment": 1
+    },
+    {
+      "time": "22:23:40",
+      "kind": "model",
+      "text": "loaded the model trained 2026-12-20T20:40:32 on 2026-12-20_020702_session.json: its place part is used after a baseline; check it with blind tests"
+    }
+  ]
+}

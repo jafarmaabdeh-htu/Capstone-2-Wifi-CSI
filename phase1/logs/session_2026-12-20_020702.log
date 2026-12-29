@@ -1,0 +1,54 @@
+02:07:02  code version: commit 902515b1ecbf415774821064164ed3c3ceed07a5
+02:07:02  session page: doors closed; log session_2026-12-20_020702.log; recording 2026-12-20_020702_session.csi.txt
+02:07:02  open http://localhost:8792
+02:07:02  RX rebooted to log its boot banner; data starts in ~4 s
+02:07:02  serial: reading /dev/cu.usbserial-1240 at 1500000 baud
+02:07:02  RX boot banner: INFO,fw=csi_rx,ver=0.4.0,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=100,channel=6,bw=HT20,lltf=1,htltf=1,ltf_merge=0,chan_filter=0,payload=CSI2,serial_format=4,country=01,country_channels=1-11
+02:07:59  page: /start -> #1 baseline (house empty): starts in 30 s, records for 5:00 min and stops by itself
+02:08:29  SEGMENT: #1 baseline (house empty) started, stops by itself after 5:00 min
+02:13:29  SEGMENT: #1 baseline (house empty) finished after 300.1 s. baseline in use: TX1 threshold 0.0995; TX2 threshold 0.0877; TX3 threshold 0.0859
+02:24:32  SEGMENT: #1 baseline (house empty) deleted (kept in the raw file, ignored for training; restore brings it back)
+02:24:32  page: /delete -> deleted
+02:26:37  page: /start -> #2 baseline (house empty): starts in 20 s, records for 5:00 min and stops by itself
+02:26:57  SEGMENT: #2 baseline (house empty) started, stops by itself after 5:00 min
+02:31:57  SEGMENT: #2 baseline (house empty) finished after 300.2 s. baseline in use: TX1 threshold 0.1084; TX2 threshold 0.0974; TX3 threshold 0.0852
+02:38:32  page: /start -> #3 teach: Room A, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+02:38:52  SEGMENT: #3 teach: Room A, walking, 1 people started, stops by itself after 3:00 min
+02:41:52  SEGMENT: #3 teach: Room A, walking, 1 people finished after 180.1 s. 361 windows, motion seen 100 % of the time
+02:42:31  page: /start -> #4 teach: Room B, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+02:42:51  SEGMENT: #4 teach: Room B, walking, 1 people started, stops by itself after 3:00 min
+02:45:51  SEGMENT: #4 teach: Room B, walking, 1 people finished after 180.2 s. 361 windows, motion seen 100 % of the time. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 4 s and the last 0 s (Segments table: use)
+02:47:01  SEGMENT: #4 teach: Room B, walking, 1 people: ignoring the first 4 s and the last 0 s, 176.2 of 180.2 s used. 353 windows, motion seen 100 % of the time
+02:47:01  page: /use_trim -> 353 windows, motion seen 100 % of the time
+02:47:31  page: /start -> #5 teach: Room C, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+02:47:51  SEGMENT: #5 teach: Room C, walking, 1 people started, stops by itself after 3:00 min
+02:50:51  SEGMENT: #5 teach: Room C, walking, 1 people finished after 180.0 s. 360 windows, motion seen 56 % of the time. Someone seems to walk at the edges (walking until 2 s after the start): suggested to ignore the first 8 s and the last 0 s (Segments table: use)
+02:51:33  SEGMENT: #5 teach: Room C, walking, 1 people: ignoring the first 8 s and the last 0 s, 172 of 180 s used. 344 windows, motion seen 54 % of the time
+02:51:33  page: /use_trim -> 344 windows, motion seen 54 % of the time
+02:52:00  page: /start -> #6 teach: Hallway, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+02:52:21  SEGMENT: #6 teach: Hallway, walking, 1 people started, stops by itself after 3:00 min
+02:55:21  SEGMENT: #6 teach: Hallway, walking, 1 people finished after 180.1 s. 360 windows, motion seen 100 % of the time. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 2 s and the last 0 s (Segments table: use)
+02:55:31  SEGMENT: #6 teach: Hallway, walking, 1 people: ignoring the first 2 s and the last 0 s, 178.1 of 180.1 s used. 356 windows, motion seen 100 % of the time
+02:55:31  page: /use_trim -> 356 windows, motion seen 100 % of the time
+02:55:46  MODEL: trained. place: 100 % on held-out data (time split inside segments (optimistic: record 2+ segments per label for an honest check)) (saved to model.json)
+02:55:46  page: /train -> trained: place: 100 % on held-out data (time split inside segments (optimistic: record 2+ segments per label for an honest check))
+03:02:00  page: /start -> #7 teach: Hallway, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+03:02:20  SEGMENT: #7 teach: Hallway, walking, 1 people started, stops by itself after 3:00 min
+03:05:20  SEGMENT: #7 teach: Hallway, walking, 1 people finished after 180.0 s. 360 windows, motion seen 100 % of the time. Someone seems to walk at the edges (walking until 2 s after the start): suggested to ignore the first 8 s and the last 0 s (Segments table: use)
+03:05:32  SEGMENT: #7 teach: Hallway, walking, 1 people: ignoring the first 8 s and the last 0 s, 172 of 180 s used. 344 windows, motion seen 100 % of the time
+03:05:32  page: /use_trim -> 344 windows, motion seen 100 % of the time
+03:05:58  page: /start -> #8 teach: Room C, walking, 1 people: starts in 30 s, records for 3:00 min and stops by itself
+03:06:28  SEGMENT: #8 teach: Room C, walking, 1 people started, stops by itself after 3:00 min
+03:09:28  SEGMENT: #8 teach: Room C, walking, 1 people finished after 180.1 s. 361 windows, motion seen 18 % of the time. Check: TX1 lost 6 % of packets; motion seen only 18 % of the time: this place may be hard to see
+03:11:36  page: /start -> #9 teach: Room A, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+03:11:56  SEGMENT: #9 teach: Room A, walking, 1 people started, stops by itself after 3:00 min
+03:14:56  SEGMENT: #9 teach: Room A, walking, 1 people finished after 180.2 s. 361 windows, motion seen 100 % of the time. Check: TX1 lost 10 % of packets
+03:15:44  page: /start -> #10 teach: Room B, walking, 1 people: starts in 20 s, records for 3:00 min and stops by itself
+03:16:04  SEGMENT: #10 teach: Room B, walking, 1 people started, stops by itself after 3:00 min
+03:19:05  SEGMENT: #10 teach: Room B, walking, 1 people finished after 180.2 s. 360 windows, motion seen 100 % of the time. Check: TX1 lost 10 % of packets; TX2 lost 6 % of packets. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 1 s and the last 0 s (Segments table: use)
+03:19:28  SEGMENT: #10 teach: Room B, walking, 1 people: ignoring the first 1 s and the last 0 s, 179.2 of 180.2 s used. 358 windows, motion seen 100 % of the time. Check: TX1 lost 10 % of packets; TX2 lost 6 % of packets
+03:19:28  page: /use_trim -> 358 windows, motion seen 100 % of the time. Check: TX1 lost 10 % of packets; TX2 lost 6 % of packets
+03:19:41  MODEL: trained. place: 37 % on held-out data (leave one segment out) (saved to model.json)
+03:19:41  page: /train -> trained: place: 37 % on held-out data (leave one segment out)
+03:22:19  stopped
+03:22:19  saved: 2026-12-20_020702_session.csi.txt (1339296 lines) and 2026-12-20_020702_session.json in /Users/camel/Documents/University/CSIWifi/phase1/data

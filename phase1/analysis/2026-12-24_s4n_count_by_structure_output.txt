@@ -1,0 +1,43 @@
+WiMANS: 1725 samples
+WiCount done
+Brescia done
+house done
+COUNTING BY STRUCTURE (exploratory; plan 45242fb). Cuts chosen on WiMANS classroom 5; scored elsewhere.
+recordings (people present) per place: WiMANS classroom 2.4: 0:99, 1:85, 2:50, 3:50, 4:50, 5:50; WiMANS classroom 5: 0:50, 1:41, 2:25, 3:25, 4:25, 5:25; WiMANS empty_room 2.4: 0:99, 1:85, 2:50, 3:50, 4:50, 5:50; WiMANS empty_room 5: 0:50, 1:41, 2:25, 3:25, 4:25, 5:25; WiMANS meeting_room 2.4: 0:99, 1:85, 2:50, 3:50, 4:50, 5:50; WiMANS meeting_room 5: 0:50, 1:41, 2:25, 3:25, 4:25, 5:25; WiCount: 0:1, 1:7, 2:6, 3:1; Brescia 20MHz: 0:8, 1:3, 4:4; Brescia 40MHz: 0:3, 1:1, 2:2, 3:1, 4:2, 5:2; Brescia 80MHz: 0:1, 1:1, 2:2, 3:1, 4:1, 5:1; our house built scenes: 0:16, 1:39, 2:102
+Brescia: median packets per 3 s window 93; windows per capture 194
+
+Q5a, ONE AGAINST MORE THAN ONE: the cut with the best balanced accuracy on the training place, then elsewhere (AUC in brackets)
+  link_top1     higher = more people: WiMANS classroom 2.4 0.45 (0.42); WiMANS classroom 5 0.64 (0.65); WiMANS empty_room 2.4 0.43 (0.34); WiMANS empty_room 5 0.50 (0.53); WiMANS meeting_room 2.4 0.43 (0.37); WiMANS meeting_room 5 0.54 (0.52); WiCount 0.50 (0.00); Brescia 20MHz 0.50 (1.00); Brescia 40MHz 0.29 (0.29); Brescia 80MHz 0.50 (0.00); our house built scenes 0.67 (0.72)
+  link_erank    lower = more people: WiMANS classroom 2.4 0.40 (0.33); WiMANS classroom 5 0.76 (0.75); WiMANS empty_room 2.4 0.39 (0.30); WiMANS empty_room 5 0.54 (0.61); WiMANS meeting_room 2.4 0.38 (0.28); WiMANS meeting_room 5 0.63 (0.63); WiCount 0.50 (0.00); Brescia 20MHz 0.50 (1.00); Brescia 40MHz 0.50 (1.00); Brescia 80MHz 0.50 (0.00); our house built scenes 0.50 (0.75)
+  link_nabove   higher = more people: WiMANS classroom 2.4 0.50 (0.49); WiMANS classroom 5 0.70 (0.70); WiMANS empty_room 2.4 0.50 (0.49); WiMANS empty_room 5 0.78 (0.78); WiMANS meeting_room 2.4 0.50 (0.49); WiMANS meeting_room 5 0.66 (0.74); WiCount 1.00 (1.00); Brescia 20MHz 0.50 (1.00); Brescia 40MHz 0.50 (0.79); Brescia 80MHz 0.60 (1.00); our house built scenes 0.50 (0.72)
+  joint_top1    higher = more people: WiMANS classroom 2.4 0.33 (0.28); WiMANS classroom 5 0.62 (0.61); WiMANS empty_room 2.4 0.33 (0.24); WiMANS empty_room 5 0.49 (0.49); WiMANS meeting_room 2.4 0.32 (0.26); WiMANS meeting_room 5 0.48 (0.47); WiCount 0.50 (0.00); Brescia 20MHz 0.50 (1.00); Brescia 40MHz 0.29 (0.29); Brescia 80MHz 0.50 (0.00); our house built scenes 0.57 (0.70)
+  joint_erank   lower = more people: WiMANS classroom 2.4 0.29 (0.22); WiMANS classroom 5 0.68 (0.67); WiMANS empty_room 2.4 0.29 (0.20); WiMANS empty_room 5 0.53 (0.53); WiMANS meeting_room 2.4 0.34 (0.23); WiMANS meeting_room 5 0.52 (0.55); WiCount 0.50 (0.00); Brescia 20MHz 0.50 (1.00); Brescia 40MHz 0.50 (1.00); Brescia 80MHz 0.50 (0.00); our house built scenes 0.56 (0.72)
+  joint_nabove  higher = more people: WiMANS classroom 2.4 0.50 (0.48); WiMANS classroom 5 0.74 (0.74); WiMANS empty_room 2.4 0.50 (0.48); WiMANS empty_room 5 0.81 (0.79); WiMANS meeting_room 2.4 0.50 (0.48); WiMANS meeting_room 5 0.61 (0.78); WiCount 0.50 (1.00); Brescia 20MHz 0.50 (1.00); Brescia 40MHz 0.50 (0.79); Brescia 80MHz 0.50 (1.00); our house built scenes 0.50 (0.75)
+
+  best on the training place: link_erank. C3's level result, known before: WiMANS classroom 5 0.69-0.70; WiMANS classroom 2.4 0.57-0.60; Brescia 0.34-0.50; our house built scenes 0.69
+  WORTH PROPOSING (balanced >= 0.75 on every other WiMANS case): no (0.40, 0.39, 0.54, 0.38, 0.63)
+
+  by activity in WiMANS (balanced with the trained cut; AUC): all moving = several all walking against one walking; all still = several all still against one still
+    WiMANS classroom 2.4: all moving 0.33 (0.23; 25 vs 15); all still 0.60 (0.66; 25 vs 20)
+    WiMANS classroom 5: all moving 0.78 (0.74; 25 vs 8); all still 0.91 (0.89; 25 vs 10)
+    WiMANS empty_room 2.4: all moving 0.50 (0.28; 25 vs 15); all still 0.49 (0.47; 25 vs 20)
+    WiMANS empty_room 5: all moving 0.51 (0.51; 25 vs 8); all still 0.85 (0.91; 25 vs 10)
+    WiMANS meeting_room 2.4: all moving 0.49 (0.33; 25 vs 15); all still 0.48 (0.45; 25 vs 20)
+    WiMANS meeting_room 5: all moving 0.65 (0.65; 25 vs 8); all still 0.72 (0.66; 25 vs 10)
+
+Q5b, 1 / 2 / 3+ on link_erank: two cuts with the best mean recall on the training place
+  WiMANS classroom 2.4: recall 1 / 2 / 3+ = 0.40 / 0.04 / 0.28; mean 0.24
+  WiMANS classroom 5: recall 1 / 2 / 3+ = 0.59 / 0.08 / 0.91; mean 0.52
+  WiMANS empty_room 2.4: recall 1 / 2 / 3+ = 0.51 / 0.06 / 0.17; mean 0.24
+  WiMANS empty_room 5: recall 1 / 2 / 3+ = 0.44 / 0.00 / 0.65; mean 0.36
+  WiMANS meeting_room 2.4: recall 1 / 2 / 3+ = 0.34 / 0.02 / 0.25; mean 0.20
+  WiMANS meeting_room 5: recall 1 / 2 / 3+ = 0.41 / 0.00 / 0.80; mean 0.40
+  WiCount: recall 1 / 2 / 3+ = 0.00 / 0.00 / 1.00; mean 0.33
+  Brescia 20MHz: recall 1 / 2 / 3+ = 0.00 / – / 1.00; mean 0.50
+  Brescia 40MHz: recall 1 / 2 / 3+ = 0.00 / 0.00 / 1.00; mean 0.33
+  Brescia 80MHz: recall 1 / 2 / 3+ = 0.00 / 0.00 / 1.00; mean 0.33
+  our house built scenes: recall 1 / 2 / 3+ = 1.00 / 0.00 / –; mean 0.50
+
+OUR HOUSE, built scenes (per 50 s scene window, the median over its 3 s windows): AUC against the one-person control
+  two walkers, same room: link_erank AUC 0.75 (42 against 39); balanced with the trained cut 0.50
+  two walkers, two rooms: link_erank AUC 0.75 (60 against 39); balanced with the trained cut 0.50

@@ -1,0 +1,28 @@
+POST HOC: raw lag-1 scale r (not dB of m); the words 'dB' in the lines below read as 'r units'
+
+COMMON MODE ACROSS THE BOARDS (exploratory; plan 9779fe0). Windows: 18 nobody-home (70 s), sitting 6, standing 6, standing60 18; values in dB of m
+  nobody-home windows per session: 2026-12-20_013941 3, 2026-12-20_020702 3, 2026-12-20_222340 3, 2026-12-21_223210 9
+
+1. THE EMPTY SPREAD (robust spread over the nobody-home windows, dB; in brackets the highest window above the median)
+  plain Room C board (orange): raw 0.01 (+0.0); cm1 0.01 (+0.0); cm2 0.01 (+0.0)
+  plain Room B board (white): raw 0.02 (+0.0); cm1 0.03 (+0.0); cm2 0.02 (+0.0)
+  plain Room A board (yellow): raw 0.02 (+0.0); cm1 0.02 (+0.0); cm2 0.02 (+0.0)
+  proj  Room C board (orange): raw 0.03 (+0.0); cm1 0.03 (+0.0); cm2 0.02 (+0.0)
+  proj  Room B board (white): raw 0.07 (+0.1); cm1 0.06 (+0.2); cm2 0.04 (+0.1)
+  proj  Room A board (yellow): raw 0.04 (+0.1); cm1 0.06 (+0.2); cm2 0.03 (+0.0)
+
+2. THE SIX SITTINGS (own board; and the highest board) against the nobody-home windows
+  plain raw: AUC own board 0.93, highest board 0.83; own board above every 21 December nobody-home window 4 of 6; with the other sessions' highest nobody-home window as the cut: found 4 of 6, false alarms 1 of 18
+  plain cm1: AUC own board 0.90, highest board 0.84; own board above every 21 December nobody-home window 4 of 6; with the other sessions' highest nobody-home window as the cut: found 3 of 6, false alarms 1 of 18
+  plain cm2: AUC own board 0.91, highest board 0.80; own board above every 21 December nobody-home window 4 of 6; with the other sessions' highest nobody-home window as the cut: found 3 of 6, false alarms 1 of 18
+  proj  raw: AUC own board 0.87, highest board 0.93; own board above every 21 December nobody-home window 5 of 6; with the other sessions' highest nobody-home window as the cut: found 4 of 6, false alarms 2 of 18
+  proj  cm1: AUC own board 0.81, highest board 0.91; own board above every 21 December nobody-home window 5 of 6; with the other sessions' highest nobody-home window as the cut: found 2 of 6, false alarms 2 of 18
+  proj  cm2: AUC own board 0.86, highest board 0.97; own board above every 21 December nobody-home window 5 of 6; with the other sessions' highest nobody-home window as the cut: found 5 of 6, false alarms 1 of 18
+
+3. THE ROOM NAMED (the board with the highest value) against the true room
+  sitting    plain: raw 5 of 6 (A 2/2, B 1/2, C 2/2); cm1 4 of 6 (A 2/2, B 1/2, C 1/2); cm2 5 of 6 (A 1/2, B 2/2, C 2/2)
+  sitting    proj : raw 4 of 6 (A 1/2, B 1/2, C 2/2); cm1 4 of 6 (A 1/2, B 1/2, C 2/2); cm2 4 of 6 (A 1/2, B 1/2, C 2/2)
+  standing   plain: raw 4 of 6 (A 0/2, B 2/2, C 2/2); cm1 4 of 6 (A 0/2, B 2/2, C 2/2); cm2 5 of 6 (A 1/2, B 2/2, C 2/2)
+  standing   proj : raw 5 of 6 (A 1/2, B 2/2, C 2/2); cm1 3 of 6 (A 0/2, B 1/2, C 2/2); cm2 5 of 6 (A 1/2, B 2/2, C 2/2)
+  standing60 plain: raw 14 of 18 (A 3/6, B 5/6, C 6/6); cm1 12 of 18 (A 3/6, B 3/6, C 6/6); cm2 13 of 18 (A 4/6, B 3/6, C 6/6)
+  standing60 proj : raw 14 of 18 (A 3/6, B 5/6, C 6/6); cm1 6 of 18 (A 0/6, B 0/6, C 6/6); cm2 11 of 18 (A 3/6, B 2/6, C 6/6)

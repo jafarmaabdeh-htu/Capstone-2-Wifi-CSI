@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="460" fill="white"/>
+<text x="330.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Study 3: dynamic-to-static ratio on the room&#x27;s own board against distance</text>
+<line x1="139.7" y1="40" x2="139.7" y2="405" stroke="#eee"/><text x="139.7" y="422" text-anchor="middle" font-size="11">0.5</text>
+<line x1="275.3" y1="40" x2="275.3" y2="405" stroke="#eee"/><text x="275.3" y="422" text-anchor="middle" font-size="11">1</text>
+<line x1="410.8" y1="40" x2="410.8" y2="405" stroke="#eee"/><text x="410.8" y="422" text-anchor="middle" font-size="11">2</text>
+<line x1="590.0" y1="40" x2="590.0" y2="405" stroke="#eee"/><text x="590.0" y="422" text-anchor="middle" font-size="11">5</text>
+<line x1="70" y1="332.1" x2="590" y2="332.1" stroke="#eee"/><text x="64" y="336.1" text-anchor="end" font-size="11">-30</text>
+<line x1="70" y1="251.1" x2="590" y2="251.1" stroke="#eee"/><text x="64" y="255.1" text-anchor="end" font-size="11">-25</text>
+<line x1="70" y1="170.1" x2="590" y2="170.1" stroke="#eee"/><text x="64" y="174.1" text-anchor="end" font-size="11">-20</text>
+<line x1="70" y1="89.1" x2="590" y2="89.1" stroke="#eee"/><text x="64" y="93.1" text-anchor="end" font-size="11">-15</text>
+<rect x="70" y="40" width="520" height="365" fill="none" stroke="#999"/>
+<text x="330.0" y="446" text-anchor="middle" font-size="12">distance from the mark to the room&#x27;s board, r_T (m, log scale)</text>
+<text transform="translate(16,222.5) rotate(-90)" text-anchor="middle" font-size="12">ratio (dB)</text>
+<circle cx="139.7" cy="110.4" r="5" fill="#E6B800" opacity="0.85"/>
+<circle cx="384.7" cy="104.8" r="5" fill="#E6B800" opacity="0.85"/>
+<circle cx="531.1" cy="200.7" r="5" fill="#E6B800" opacity="0.85"/>
+<circle cx="139.7" cy="311.3" r="5" fill="white" stroke="#E6B800" stroke-width="2"/>
+<circle cx="531.1" cy="149.0" r="5" fill="white" stroke="#E6B800" stroke-width="2"/>
+<circle cx="384.7" cy="256.2" r="5" fill="white" stroke="#E6B800" stroke-width="2"/>
+<circle cx="139.7" cy="233.0" r="5" fill="white" stroke="#E6B800" stroke-width="2"/>
+<circle cx="531.1" cy="151.6" r="5" fill="white" stroke="#E6B800" stroke-width="2"/>
+<circle cx="384.7" cy="191.3" r="5" fill="white" stroke="#E6B800" stroke-width="2"/>
+<polyline points="96.1,-45.4 121.0,-27.5 145.9,-9.5 170.8,8.4 195.8,26.3 220.7,44.2 245.6,62.2 270.5,80.1 295.4,98.0 320.3,115.9 345.2,133.9 370.1,151.8 395.0,169.7 419.9,187.6 444.8,205.6 469.8,223.5 494.7,241.4 519.6,259.3 544.5,277.3 569.4,295.2" fill="none" stroke="#E6B800" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="531.1" cy="249.6" r="5" fill="#7F7F7F" opacity="0.85"/>
+<circle cx="139.7" cy="246.0" r="5" fill="#7F7F7F" opacity="0.85"/>
+<circle cx="384.7" cy="200.9" r="5" fill="#7F7F7F" opacity="0.85"/>
+<circle cx="384.7" cy="271.4" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/>
+<circle cx="139.7" cy="276.0" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/>
+<circle cx="531.1" cy="272.5" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/>
+<circle cx="384.7" cy="278.0" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/>
+<circle cx="139.7" cy="274.8" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/>
+<circle cx="531.1" cy="268.2" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/>
+<polyline points="96.1,48.1 121.0,66.0 145.9,84.0 170.8,101.9 195.8,119.8 220.7,137.7 245.6,155.7 270.5,173.6 295.4,191.5 320.3,209.4 345.2,227.4 370.1,245.3 395.0,263.2 419.9,281.1 444.8,299.1 469.8,317.0 494.7,334.9 519.6,352.8 544.5,370.8 569.4,388.7" fill="none" stroke="#7F7F7F" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="384.7" cy="292.2" r="5" fill="#D55E00" opacity="0.85"/>
+<circle cx="139.7" cy="222.8" r="5" fill="#D55E00" opacity="0.85"/>
+<circle cx="531.1" cy="302.0" r="5" fill="#D55E00" opacity="0.85"/>
+<circle cx="531.1" cy="320.5" r="5" fill="white" stroke="#D55E00" stroke-width="2"/>
+<circle cx="139.7" cy="329.2" r="5" fill="white" stroke="#D55E00" stroke-width="2"/>
+<circle cx="384.7" cy="340.2" r="5" fill="white" stroke="#D55E00" stroke-width="2"/>
+<circle cx="139.7" cy="309.3" r="5" fill="white" stroke="#D55E00" stroke-width="2"/>
+<circle cx="531.1" cy="319.6" r="5" fill="white" stroke="#D55E00" stroke-width="2"/>
+<circle cx="384.7" cy="245.8" r="5" fill="white" stroke="#D55E00" stroke-width="2"/>
+<polyline points="96.1,88.3 121.0,106.2 145.9,124.1 170.8,142.0 195.8,160.0 220.7,177.9 245.6,195.8 270.5,213.8 295.4,231.7 320.3,249.6 345.2,267.5 370.1,285.5 395.0,303.4 419.9,321.3 444.8,339.2 469.8,357.2 494.7,375.1 519.6,393.0 544.5,410.9 569.4,428.9" fill="none" stroke="#D55E00" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="96.1" y="388.8" font-size="10" fill="#333" text-anchor="start">dashed: theory, -20 dB per decade, through each room&#x27;s circles</text>
+<circle cx="613" cy="52" r="5" fill="#E6B800"/><text x="628" y="56" font-size="11">Room A, small circles</text>
+<circle cx="613" cy="72" r="5" fill="white" stroke="#E6B800" stroke-width="2"/><text x="628" y="76" font-size="11">Room A, standing</text>
+<circle cx="613" cy="92" r="5" fill="#7F7F7F"/><text x="628" y="96" font-size="11">Room B, small circles</text>
+<circle cx="613" cy="112" r="5" fill="white" stroke="#7F7F7F" stroke-width="2"/><text x="628" y="116" font-size="11">Room B, standing</text>
+<circle cx="613" cy="132" r="5" fill="#D55E00"/><text x="628" y="136" font-size="11">Room C, small circles</text>
+<circle cx="613" cy="152" r="5" fill="white" stroke="#D55E00" stroke-width="2"/><text x="628" y="156" font-size="11">Room C, standing</text>
+</svg>

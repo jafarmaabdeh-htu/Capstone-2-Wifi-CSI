@@ -1,0 +1,48 @@
+S26 (exploratory; plan docs/results/2026-12-22_s26_plan.md)
+
+(a) DOOR USES: visits with clean before and after stretches: 58 (of them Room A 20, Room B 18, Room C 20)
+  RSSI change, dB: own median 3.5 (largest 15), controls median 2.5; own larger in 29 of 58 (50 %), sign test p 0.55 -> not confirmed
+     Room A (own yellow, 20): own 5; orange 2.5; white 2
+     Room B (own white, 18): own 2; orange 2.5; yellow 1.5
+     Room C (own orange, 20): own 4; white 3.5; yellow 2
+  shape change, 1 - correlation: own median 0.167 (largest 1.77), controls median 0.19; own larger in 30 of 58 (52 %), sign test p 0.45 -> not confirmed
+     Room A (own yellow, 20): own 0.221; orange 0.0249; white 0.178
+     Room B (own white, 18): own 0.0682; orange 0.152; yellow 0.0505
+     Room C (own orange, 20): own 0.365; white 0.185; yellow 0.0453
+  tilt change, dB across the band: own median 3.6 (largest 16.5), controls median 3.54; own larger in 27 of 58 (47 %), sign test p 0.74 -> not confirmed
+     Room A (own yellow, 20): own 3.04; orange 2.37; white 4.16
+     Room B (own white, 18): own 3.27; orange 2.84; yellow 2.02
+     Room C (own orange, 20): own 4.3; white 4.63; yellow 3.17
+  white across Room B visits of 2026-12-21 (clock times of the step; RSSI before -> after):
+     #5 22:57-22:59: white +4.0 dB (shape 1.3591), orange -4.0, yellow -10.0
+     #7 23:03-23:05: white +3.0 dB (shape 0.0204), orange -4.0, yellow +0.0
+     #10 23:16-23:18: white -1.0 dB (shape 0.0441), orange -2.0, yellow -4.0
+     #16 23:38-23:40: white -6.0 dB (shape 0.0052), orange +3.0, yellow +1.0
+     #19 23:47-23:49: white +0.0 dB (shape 0.0385), orange +3.0, yellow -4.0
+     #24 00:10-00:12: white +1.0 dB (shape 0.5658), orange +3.0, yellow +0.0
+     #27 00:20-00:22: white +0.0 dB (shape 0.0125), orange -6.0, yellow -2.0
+     #30 00:31-00:33: white -1.0 dB (shape 1.1164), orange -1.0, yellow +0.0
+     #36 01:08-01:09: white -2.0 dB (shape 0.3209), orange +0.0, yellow -1.0
+     #41 01:16-01:17: white +2.0 dB (shape 1.7432), orange +2.0, yellow +1.0
+     #48 01:31-01:32: white +3.0 dB (shape 0.0812), orange +9.0, yellow +10.0
+     #51 01:37-01:38: white -2.0 dB (shape 0.0351), orange +3.0, yellow -1.0
+     #62 01:57-01:58: white +5.0 dB (shape 0.1498), orange -2.0, yellow +0.0
+
+(b) SETTLING
+  nobody-home windows x links (72): Spearman of plain slow with the time since the link's own door was last used -0.18
+  nobody-home windows x links (72): Spearman of projection with the time since the link's own door was last used -0.20
+     time since the own door's last use: median 3 min, shortest 1.0 min
+  2026-12-20 01:39 baseline (#1, 01:41-01:46), 30 s windows, plain slow / projection per link:
+     orange -0.04/+0.01  -0.00/-0.00  -0.05/+0.04  -0.06/-0.04  -0.02/-0.07  -0.03/+0.03  -0.07/-0.05  -0.04/+0.02  -0.02/-0.12  -0.03/+0.00
+     white  -0.05/+0.05  -0.10/-0.04  -0.03/+0.07  -0.03/-0.05  -0.01/-0.00  +0.01/+0.14  -0.05/-0.04  +0.00/+0.08  +0.01/+0.21  -0.03/+0.02
+     yellow +0.01/+0.09  -0.05/-0.02  +0.05/+0.12  -0.08/+0.01  +0.02/+0.13  -0.01/+0.14  -0.08/-0.05  -0.03/+0.13  -0.02/+0.07  +0.03/+0.14
+  yellow minus the other two (plain): nobody home (user above Room A) median +0.005 (24), lying (user downstairs) -0.000 (6); AUC 0.62
+  yellow minus the other two (proj): nobody home (user above Room A) median +0.015 (24), lying (user downstairs) +0.011 (6); AUC 0.44
+
+(c) COST TO A PERSON'S SIGNAL
+  (c1) own link's signal (dB) against its RSSI, room and activity means removed: Spearman +0.01 over 53 steps
+       standing: +0.28 over 24
+       sitting: -0.03 over 6
+       walking: -0.19 over 23
+  (c2) standing repeat pairs on 2026-12-21 (round 1 against round 2, same spot, own board): 12; |difference| median 2.5 dB, largest 13.6; uses of the own door between the two: 2 to 14 (every pair has some)
+       |difference| against the own link's RSSI change between the two steps: Spearman +0.00 over 12 pairs; AA1 8.5 dB (RSSI 1.0); AA2 3.9 dB (RSSI 1.0); AA3 4.1 dB (RSSI 0.0); A bed 7.1 dB (RSSI 1.0); BB1 2.7 dB (RSSI 1.0); BB2 2.4 dB (RSSI 2.0); BB3 1.3 dB (RSSI 0.0); B bed 2.3 dB (RSSI 5.0); CC1 0.4 dB (RSSI 1.0); CC2 13.6 dB (RSSI 3.0); CC3 0.2 dB (RSSI 1.0); C bed 0.0 dB (RSSI 0.0)

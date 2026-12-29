@@ -1,0 +1,72 @@
+========================================================================================================================
+PART D: THE LINE FROM THE PLACE'S OWN UNLABELLED STREAM
+========================================================================================================================
+  Our house                                    (slow): fit 69 windows, score 65 (empty 8, at rest 26)
+  3DO d1                                       (slow): fit 26 windows, score 23 (empty 10, at rest 9)
+  3DO d2                                       (slow): fit 27 windows, score 29 (empty 10, at rest 13)
+  3DO d3                                       (slow): fit 29 windows, score 33 (empty 10, at rest 11)
+  Intel                                        (slow): fit 8 windows, score 4 (empty 2, at rest 2)
+  Brescia 20 MHz                               (slow): fit 52 windows, score 50 (empty 18, at rest 32)
+  Brescia 40 MHz                               (slow): fit 52 windows, score 51 (empty 10, at rest 41)
+  Brescia 80 MHz                               (slow): fit 34 windows, score 24 (empty 3, at rest 21)
+  WiMANS classroom 5 GHz                       (fast): fit 24 windows, score 24 (empty 15, at rest 5)
+  WiMANS empty room 5 GHz                      (fast): fit 24 windows, score 24 (empty 15, at rest 5)
+  WiMANS meeting room 5 GHz                    (fast): fit 24 windows, score 24 (empty 15, at rest 5)
+  CSI-Bench breathing E09 LOS_FanOff EchoPlus  (slow): fit 20 windows, score 20 (empty 8, at rest 12)
+  CSI-Bench breathing E09 LOS_FanOff EchoDot_2gen (slow): fit 25 windows, score 24 (empty 8, at rest 16)
+  CSI-Bench breathing E09 LOS_FanOff GoogleNestHub (slow): fit 13 windows, score 13 (empty 7, at rest 6)
+  CSI-Bench breathing E09 LOS_FanOff EchoDot_3gen (slow): fit 23 windows, score 22 (empty 6, at rest 16)
+  CSI-Bench breathing E09 NLOS_FanOff EchoPlus (slow): fit 21 windows, score 20 (empty 7, at rest 13)
+  CSI-Bench breathing E09 NLOS_FanOff EchoDot_3gen (slow): fit 16 windows, score 16 (empty 7, at rest 9)
+  CSI-Bench breathing E09 NLOS_FanOff GoogleNestHub (slow): fit 23 windows, score 21 (empty 8, at rest 13)
+  CSI-Bench breathing E09 NLOS_FanOff EchoDot_2gen (slow): fit 21 windows, score 20 (empty 7, at rest 13)
+  CSI-Bench breathing E09 NLOS_FanOn EchoPlus  (slow): fit 25 windows, score 24 (empty 8, at rest 16)
+  CSI-Bench breathing E09 NLOS_FanOn GoogleNestHub (slow): fit 20 windows, score 19 (empty 7, at rest 12)
+  CSI-Bench breathing E09 NLOS_FanOn EchoDot_2gen (slow): fit 18 windows, score 17 (empty 9, at rest 8)
+  CSI-Bench breathing E09 NLOS_FanOn EchoDot_3gen (slow): fit 18 windows, score 18 (empty 5, at rest 13)
+
+  cut chosen leaving each data set out: 3DO: G 0.02, O 0.5; Brescia 14651521: G 0.02, O 0.5; CSI-Bench: G 0.2, O 0.5; Intel 20122379: G 0.02, O 0.5; Our house: G 0.02, O 0.5; WiMANS: G 0.02, O 0.5
+
+  per place: found / false alarms / balanced, on the score half
+  place                                                 no-setup    V1 (5 spreads) | unlabelled G at p = 0, 0.25, 0.5, 1 | O at p = 0, 0.25, 0.5, 1 | G, 0.5 with walking
+  Our house                                    0.50/0.00/0.75  0.50/0.00/0.75 |  -    -   0.48/0.00/0.74 0.50/0.00/0.75 |  -    -   0.51/0.00/0.76 0.50/0.00/0.75 | 0.50/0.00/0.75
+      our house, standing found with G at p 0.5: 0.86 (V1: 0.93; 14 windows)
+      our house, standing found with O at p 0.5: 0.93 (V1: 0.93; 14 windows)
+      our house, sitting  found with G at p 0.5: 0.05 (V1: 0.00; 6 windows)
+      our house, sitting  found with O at p 0.5: 0.05 (V1: 0.00; 6 windows)
+      our house, lying    found with G at p 0.5: 0.00 (V1: 0.00; 6 windows)
+      our house, lying    found with O at p 0.5: 0.00 (V1: 0.00; 6 windows)
+  3DO d1                                       1.00/0.40/0.80  1.00/0.00/1.00 |  -    -    -    -   |  -    -    -    -   |  -
+  3DO d2                                       1.00/0.00/1.00  1.00/0.00/1.00 |  -    -    -    -   |  -    -    -    -   |  -
+  3DO d3                                       1.00/0.10/0.95  1.00/0.00/1.00 |  -    -    -    -   |  -    -    -    -   |  -
+  Intel                                        0.00/0.00/0.50  0.00/0.50/0.25 |  -    -    -    -   |  -    -    -    -   |  -
+  Brescia 20 MHz                               1.00/0.00/1.00  1.00/0.00/1.00 | 1.00/0.00/1.00 0.99/0.00/1.00 1.00/0.00/1.00 0.66/0.00/0.83 | 1.00/0.00/1.00 1.00/0.00/1.00 1.00/0.00/1.00 0.66/0.00/0.83 | 1.00/0.00/1.00
+  Brescia 40 MHz                               1.00/0.00/1.00  0.00/0.00/0.50 |  -   0.60/0.00/0.80 0.59/0.00/0.79 0.68/0.00/0.84 |  -   0.65/0.00/0.82 0.15/0.00/0.57 0.73/0.00/0.87 | 0.59/0.00/0.79
+  Brescia 80 MHz                               1.00/0.00/1.00  1.00/0.00/1.00 |  -    -    -   0.86/0.00/0.93 |  -    -    -   0.95/0.00/0.98 |  -
+  WiMANS classroom 5 GHz                       0.60/0.07/0.77  0.20/0.00/0.60 | 0.20/0.00/0.60 0.20/0.00/0.60  -    -   | 0.20/0.00/0.60 0.20/0.00/0.60  -    -   |  -
+  WiMANS empty room 5 GHz                      1.00/0.00/1.00  1.00/0.00/1.00 | 1.00/0.00/1.00 1.00/0.00/1.00  -    -   | 1.00/0.00/1.00 1.00/0.00/1.00  -    -   |  -
+  WiMANS meeting room 5 GHz                    0.80/0.00/0.90  0.80/0.00/0.90 | 0.80/0.00/0.90 0.80/0.00/0.90  -    -   | 0.80/0.00/0.90 0.80/0.00/0.90  -    -   |  -
+  CSI-Bench breathing E09 LOS_FanOff EchoPlus  0.33/0.00/0.67  0.17/0.00/0.58 |  -   0.17/0.00/0.59 0.17/0.00/0.58 0.17/0.00/0.58 |  -   0.27/0.00/0.64 0.19/0.00/0.59 0.17/0.00/0.58 | 0.17/0.00/0.58
+  CSI-Bench breathing E09 LOS_FanOff EchoDot_2gen 0.94/0.00/0.97  0.25/0.00/0.62 |  -   0.27/0.00/0.64 0.31/0.00/0.65 0.25/0.00/0.62 |  -   0.74/0.04/0.85 0.98/0.10/0.94 0.56/0.00/0.78 | 0.31/0.00/0.65
+  CSI-Bench breathing E09 LOS_FanOff GoogleNestHub 0.33/0.00/0.67  0.00/0.00/0.50 |  -    -   0.00/0.00/0.50  -   |  -    -   0.00/0.00/0.50  -   | 0.00/0.00/0.50
+  CSI-Bench breathing E09 LOS_FanOff EchoDot_3gen 0.44/0.00/0.72  0.56/0.00/0.78 |  -    -   0.56/0.00/0.78 0.56/0.00/0.78 |  -    -   0.60/0.03/0.79 0.56/0.00/0.78 | 0.56/0.00/0.78
+  CSI-Bench breathing E09 NLOS_FanOff EchoPlus 0.77/0.43/0.67  1.00/0.14/0.93 |  -    -   0.83/0.13/0.85 1.00/0.43/0.79 |  -    -   1.00/0.57/0.71 1.00/0.14/0.93 | 0.83/0.13/0.85
+  CSI-Bench breathing E09 NLOS_FanOff EchoDot_3gen 1.00/0.57/0.71  0.11/0.00/0.56 |  -    -   0.22/0.00/0.61  -   |  -    -   0.15/0.01/0.57  -   | 0.22/0.00/0.61
+  CSI-Bench breathing E09 NLOS_FanOff GoogleNestHub 0.38/0.00/0.69  0.38/0.00/0.69 |  -   0.48/0.03/0.73 0.38/0.00/0.69 0.38/0.00/0.69 |  -   0.62/0.06/0.78 0.43/0.01/0.71 0.15/0.00/0.58 | 0.38/0.00/0.69
+  CSI-Bench breathing E09 NLOS_FanOff EchoDot_2gen 0.85/0.14/0.85  0.23/0.00/0.62 |  -    -   0.23/0.00/0.62 0.23/0.00/0.62 |  -    -   0.42/0.04/0.69 0.46/0.00/0.73 | 0.23/0.00/0.62
+  CSI-Bench breathing E09 NLOS_FanOn EchoPlus  0.94/0.62/0.66  0.94/0.00/0.97 |  -   0.82/0.00/0.91 0.89/0.00/0.94 0.94/0.00/0.97 |  -   0.97/0.21/0.88 0.99/0.33/0.83 0.94/0.00/0.97 | 0.89/0.00/0.94
+  CSI-Bench breathing E09 NLOS_FanOn GoogleNestHub 0.83/0.00/0.92  0.33/0.00/0.67 |  -    -   0.55/0.00/0.78 0.33/0.00/0.67 |  -    -   0.96/0.14/0.91 0.33/0.00/0.67 | 0.55/0.00/0.78
+  CSI-Bench breathing E09 NLOS_FanOn EchoDot_2gen 0.88/0.00/0.94  0.75/0.00/0.88 |  -   0.74/0.00/0.87 0.75/0.00/0.88  -   |  -   0.99/0.00/0.99 1.00/0.00/1.00  -   | 0.75/0.00/0.88
+  CSI-Bench breathing E09 NLOS_FanOn EchoDot_3gen 1.00/0.80/0.60  0.77/0.20/0.78 |  -    -   0.77/0.20/0.78 0.77/0.20/0.78 |  -    -   0.77/0.20/0.78 0.62/0.00/0.81 | 0.77/0.20/0.78
+
+  PASS CHECKS
+  G: safety (all-empty streams keep a line no lower than V1's): 4 of 4 places; gain where V1 < 0.90 (mixed streams): mean +0.044 over 29 cases; false alarms up by more than 0.05: CSI-Bench breathing E09 NLOS_FanOn EchoDot_3gen p 0.75
+  O: safety (all-empty streams keep a line no lower than V1's): 4 of 4 places; gain where V1 < 0.90 (mixed streams): mean +0.093 over 29 cases; false alarms up by more than 0.05: CSI-Bench breathing E09 LOS_FanOff EchoDot_2gen p 0.5, CSI-Bench breathing E09 LOS_FanOff EchoDot_2gen p 0.75, CSI-Bench breathing E09 NLOS_FanOff EchoPlus p 0.5, CSI-Bench breathing E09 NLOS_FanOff EchoPlus p 0.75, CSI-Bench breathing E09 NLOS_FanOff EchoDot_3gen p 0.75, CSI-Bench breathing E09 NLOS_FanOff GoogleNestHub p 0.25, CSI-Bench breathing E09 NLOS_FanOff EchoDot_2gen p 0.75, CSI-Bench breathing E09 NLOS_FanOn EchoPlus p 0.25, CSI-Bench breathing E09 NLOS_FanOn EchoPlus p 0.5, CSI-Bench breathing E09 NLOS_FanOn EchoPlus p 0.75, CSI-Bench breathing E09 NLOS_FanOn GoogleNestHub p 0.5, CSI-Bench breathing E09 NLOS_FanOn GoogleNestHub p 0.75, CSI-Bench breathing E09 NLOS_FanOn EchoDot_3gen p 0.75
+
+  D4: share of places where the unlabelled line is at least as good as V1 (balanced within 0.01), by stream size n and occupied share p
+    G, p 0.1: n 10: 0.75 (8); n 20: 0.00 (1); n 50: -; n 100: -
+    G, p 0.25: n 10: 0.80 (10); n 20: 1.00 (1); n 50: -; n 100: -
+    G, p 0.5: n 10: 0.73 (15); n 20: 1.00 (1); n 50: -; n 100: -
+    O, p 0.1: n 10: 1.00 (8); n 20: 1.00 (1); n 50: -; n 100: -
+    O, p 0.25: n 10: 0.90 (10); n 20: 1.00 (1); n 50: -; n 100: -
+    O, p 0.5: n 10: 0.87 (15); n 20: 1.00 (1); n 50: -; n 100: -

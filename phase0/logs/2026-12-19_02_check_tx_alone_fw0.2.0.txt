@@ -1,0 +1,15 @@
+# tools/check_stream.py --port /dev/cu.usbserial-1240   (2026-12-19, default 10 s capture)
+# Orange TX on the USB cable, right after flashing firmware 0.2.0; console at 1.5 Mbaud (D-009), checksummed lines (serial_format=2, D-016).
+# tx_power_qdbm=78 means 19.5 dBm, the ESP32's highest step below the 20 dBm requested (D-012).
+
+== Board ==
+  fw=csi_tx, ver=0.2.0, idf=v5.5.6, board_mac=40:22:d8:08:9f:90, tx_mac=1a:00:00:00:00:01, channel=11, bw=HT20, phy=HT20_MCS0_LGI, rate_hz=100, tx_power_qdbm=78, payload=CSI1, serial_format=2, country=01, country_channels=1-11
+
+== TX send statistics ==
+  send attempts: 100.0/s over 10 s, errors: 0 of 1000
+
+== Checks ==
+  PASS  TX send rate 100.0/s >= 90/s
+  PASS  TX send errors 0 <= 1 %
+
+RESULT: PASS

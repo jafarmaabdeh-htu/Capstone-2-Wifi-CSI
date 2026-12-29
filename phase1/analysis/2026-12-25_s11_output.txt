@@ -1,0 +1,34 @@
+S11. FAR AGAINST NEAR (exploratory, POST HOC; plan f340495). Far = mark 3 (3.70 m); near = marks 1-2; cut = midpoint of the training mark-2 and mark-3 mean levels; far if below
+
+(0) From plan T's DM (b) output (phase1/data/2026-12-24_205425_result_T.txt): far named far 10, far named near 0, near named far 1, near named near 19 -> 29/30 at the 2.5 m border
+
+(a) Across rooms: cut from the other two rooms, scored on the third
+  Room A (cut 0.256): 10/12 (far recall 4/4, near recall 6/8, balanced 0.88)
+  Room B (cut 0.215): 6/6 (far recall 2/2, near recall 4/4, balanced 1.00)
+  Room C (cut 0.183): 12/12 (far recall 4/4, near recall 8/8, balanced 1.00)
+  all: 28/30 (far recall 10/10, near recall 18/20, balanced 0.95)
+
+(b) Across nights, both ways
+  per room: 21 Dec's circles -> tonight 23/30 (far recall 10/10, near recall 13/20, balanced 0.82); tonight -> 21 Dec's circles 8/9 (far recall 3/3, near recall 5/6, balanced 0.92)
+  one house-wide cut: 21 Dec (0.267) -> tonight 25/30 (far recall 10/10, near recall 15/20, balanced 0.88); tonight (0.218) -> 21 Dec 9/9 (far recall 3/3, near recall 6/6, balanced 1.00)
+
+(c) One house-wide cut, leaving one round out
+  house-wide: 29/30 (far recall 10/10, near recall 19/20, balanced 0.97); per room, leaving one round out: 28/30 (far recall 10/10, near recall 18/20, balanced 0.95)
+
+(d) Without labels at the place
+  Room A's set-up walk (37.5th percentile 0.154) -> Room A: 12/12 (far recall 4/4, near recall 8/8, balanced 1.00)
+  Room C's set-up walk (37.5th percentile 0.266) -> Room C: 11/12 (far recall 4/4, near recall 7/8, balanced 0.94)
+  Room A's set-up walk (37.5th percentile 0.154) -> Room C: 10/12 (far recall 2/4, near recall 8/8, balanced 0.75)
+  Room C's set-up walk (37.5th percentile 0.266) -> Room A: 10/12 (far recall 4/4, near recall 6/8, balanced 0.88)
+  each night's own percentiles: tonight (lowest third of each room's steps) 30/30 (far recall 10/10, near recall 20/20, balanced 1.00); 21 Dec (lowest circle per room) 9/9 (far recall 3/3, near recall 6/6, balanced 1.00)
+
+(e) Window length (per-room cut from the other rounds' step levels)
+  5 s windows: 245/270 (far recall 84/90, near recall 161/180, balanced 0.91)
+  10 s windows: 110/120 (far recall 38/40, near recall 72/80, balanced 0.93)
+  20 s windows: 56/60 (far recall 19/20, near recall 37/40, balanced 0.94)
+  45 s windows: 28/30 (far recall 10/10, near recall 18/20, balanced 0.95)
+
+(f) CSI-Bench's distance homes (R1's walking samples; far = 3.5 m, near = 0.5-2.5 m)
+  803 samples, 7 homes, 10 devices
+  homes held out (cut from the other homes): 506/803 (far recall 122/206, near recall 384/597, balanced 0.62); per home: E01 88/118; E02 44/89; E03 73/119; E04 82/119; E05 72/119; E06 88/120; E27 59/119
+  per home and device, no labels (lowest quarter far): 611/796 (far recall 111/201, near recall 500/595, balanced 0.70)

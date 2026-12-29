@@ -1,0 +1,27 @@
+S8d. NATURAL MOVEMENTS ON CUE (exploratory; plan 1bf7236). Line: plan T's, the 99th percentile of 8 s windows tiled over PM_E and main step 2 from 60 s
+  lines (fast / slow / projection; the projection's line is the same 99th percentile, added here): orange 0.0137 / 0.0532 / 0.1476; white 0.0167 / 0.0681 / 0.1235; yellow 0.0120 / 0.0895 / 0.1938
+  empty 8 s windows: 97
+
+  SITTING (Room B): 1. size above the line, dB of m, median over the 3 repetitions (fast | slow), per link orange / white / yellow
+    hand to head         -21.4 |  +9.3   -22.3 | +10.1   -20.8 |  +1.7
+    look at the watch    -10.7 |  +9.6   -22.3 |  +8.0   -20.8 |  -0.2
+    shift weight          +2.1 |  +7.6    +1.1 |  +6.8   -20.8 |  -0.5
+    cross legs            -0.0 | +11.6    -0.4 |  +6.9   -20.8 |  +3.1
+    reach to the side     -4.4 | +10.5    -1.6 |  +4.5   -20.8 |  +2.0
+    scratch face          -0.6 | +14.8   -22.3 |  +6.9   -20.8 |  +5.5
+  SITTING: 2-3. AUC against the empty 8 s windows, and share above the line (control windows +10..+18 s; cue windows -2..+6 s)
+    orange fast: control AUC 0.61, above 0.00; cue AUC 0.93 | slow: control AUC 0.76, above 0.33; cue AUC 1.00 | proj: control AUC 0.93, above 0.56; cue AUC 1.00
+    white  fast: control AUC 0.51, above 0.00; cue AUC 0.75 | slow: control AUC 0.68, above 0.39; cue AUC 1.00 | proj: control AUC 0.87, above 0.67; cue AUC 1.00
+    yellow fast: control AUC 0.49, above 0.00; cue AUC 0.58 | slow: control AUC 0.63, above 0.22; cue AUC 0.96 | proj: control AUC 0.79, above 0.44; cue AUC 1.00
+
+  LYING (Room B): 1. size above the line, dB of m, median over the 3 repetitions (fast | slow), per link orange / white / yellow
+    turn head            -21.4 |  +6.6   -22.3 |  -2.1   -20.8 | -29.9
+    hand to chest        -21.4 |  +8.5   -22.3 |  -3.9   -20.8 | -29.9
+    bend a knee          -12.5 | +10.1   -22.3 |  +6.5   -20.8 | -29.9
+    shift shoulders       +3.2 | +11.2   -22.3 |  +6.0   -20.8 |  +0.8
+    half turn            -13.4 | +12.1   -22.3 |  +4.5   -20.8 |  -1.7
+    scratch face         -21.4 |  +5.1   -22.3 |  +0.7   -20.8 | -29.9
+  LYING: 2-3. AUC against the empty 8 s windows, and share above the line (control windows +10..+18 s; cue windows -2..+6 s)
+    orange fast: control AUC 0.75, above 0.11; cue AUC 0.85 | slow: control AUC 0.81, above 0.33; cue AUC 1.00 | proj: control AUC 0.93, above 0.56; cue AUC 1.00
+    white  fast: control AUC 0.38, above 0.00; cue AUC 0.46 | slow: control AUC 0.54, above 0.22; cue AUC 0.92 | proj: control AUC 0.70, above 0.50; cue AUC 1.00
+    yellow fast: control AUC 0.49, above 0.06; cue AUC 0.61 | slow: control AUC 0.60, above 0.06; cue AUC 0.67 | proj: control AUC 0.64, above 0.22; cue AUC 0.96

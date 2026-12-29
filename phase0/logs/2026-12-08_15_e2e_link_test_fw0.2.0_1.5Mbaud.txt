@@ -1,0 +1,50 @@
+== Board ==
+  fw=csi_rx, ver=0.2.0, idf=v5.5.6, board_mac=88:13:bf:00:26:28, tx_mac=1a:00:00:00:00:01, channel=11, bw=HT20, lltf=1, htltf=1, ltf_merge=0, chan_filter=0, payload=CSI1, serial_format=2, country=01, country_channels=1-11
+  survey_aps_found=26
+  status=streaming
+
+== Channel survey: Wi-Fi access points heard at boot ==
+  ch  APs  strongest  HT40
+   1    7    -45 dBm     3
+   2    1    -83 dBm     0
+   3    1    -89 dBm     1
+   4    0          -     0
+   5    2    -49 dBm     0
+   6    1    -58 dBm     0
+   7    0          -     0
+   8    6    -57 dBm     4
+   9    2    -59 dBm     1
+  10    1    -60 dBm     0
+  11    5    -38 dBm     0   <- link channel
+  12    0          -     0
+  13    0          -     0
+
+== RX device counters (last STAT line) ==
+  CSI records from our TX: 2876, lost over the air: 125 (4.2 %), queue drops: 0, missing seq: 0, queue high-water: 0/64
+  frames from other devices on the link channel: 9/s
+
+== CSI stream (30.0 s) ==
+  packets: 2876  ->  95.9/s (expected 100)
+  packet loss from seq gaps: 4.17 %  (2876 of 3001)   TX reboots seen: 0
+  RSSI: mean -44.4 dBm, std 1.6, range -52..-41; noise floor -96 dBm
+  HT 20 MHz frames: 100.0 %   CSI length 256 bytes: 100.0 %   MCS values: [0]
+  first_word_invalid: 100.0 %   rx_state != 0: 0.0 %
+  time between packets (RX clock): mean 10.43 ms, std 8.21 ms, max 99.7 ms
+  serial link: 0 of 2922 lines failed the checksum (0.00 %), malformed CSI after checksum: 0
+
+  Mean LLTF amplitude per subcarrier (k = -26 ... -1 | 1 ... 26; '·' = invalid):
+    -26 ▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▄▄▄▄▄▅▅▆ | ·▅▆▅▆▆▆▆▆▆▇▆▇▇▇█▇██▇█▇▇█▇▇ +26
+  temporal variation (median over subcarriers, per-packet normalised): 0.077   <- compare: everyone still vs. someone walking between the boards
+
+== Checks ==
+  PASS  RX print queue dropped nothing (0 drops)
+  PASS  packet rate 95.9/s >= 90/s
+  PASS  sequence number present in 100.0 % of packets
+  PASS  packet loss 4.17 % < 5 %
+  PASS  TX did not reboot during the capture (0 reboots)
+  PASS  HT 20 MHz frames 100.0 % >= 99 %
+  PASS  CSI length 256 bytes (LLTF + HT-LTF) in 100.0 % >= 99 %
+  PASS  malformed CSI lines: 0
+  PASS  serial corruption 0.00 % <= 0.5 % of lines
+
+RESULT: PASS

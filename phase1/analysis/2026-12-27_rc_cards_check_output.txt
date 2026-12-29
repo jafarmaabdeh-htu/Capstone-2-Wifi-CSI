@@ -1,0 +1,61 @@
+1. The step list is the sheet's own (guide_plan.py builds the same list now; the sheet's sha256 is the one stored)
+  PASS: built now from the sheet == the saved step list
+2. The order of the cards
+  PASS: set-up, main 2, SW_A, BT_01-14, break, BT_15-21, stop, BT_22-28, stop, EB_1-EB_4, main 3, stop
+  PASS: blocks: start, SW, BT1 (1-14), BT3 (15-21), BT4 (22-28), EB
+  PASS: each stop point sits in the block it ends (BT1, BT3, BT4, EB)
+  PASS: the stop after trial 21 says three rounds are done and round 4 is optional
+3. Every blind card says what the stored list says
+  PASS: 28 of 28 cards match the list's situation and mark
+  PASS: the nobody-home cards are exactly trials 2, 12, 21 and 27, with 'Truth: Empty' and a 90 s delay
+  PASS: every card's number in its words is its own ('Blind trial n of 28')
+4. Field by field against 27 December's tested card of the same kind
+  PASS: all 28 blind cards: every field equal to 27 December's card of the same kind, apart from number, code, position, block, part and running total; the words equal, the lying cards with '; breathe as usual, no counting' added
+  PASS: set-up: every field equal to 27 December's
+  PASS: main 2: every field equal to 27 December's
+  PASS: SW_A: every field equal to 27 December's
+  PASS: EB_1: a person trial card like 27 December's (page 'Blind test', 2 min, 30 s delay, no truth, no cues), note 'end block'
+  PASS: EB_2: a person trial card like 27 December's (page 'Blind test', 2 min, 30 s delay, no truth, no cues), note 'end block'
+  PASS: EB_3: a person trial card like 27 December's (page 'Blind test', 2 min, 30 s delay, no truth, no cues), note 'end block'
+  PASS: EB_4: a person trial card like 27 December's (page 'Blind test', 2 min, 30 s delay, no truth, no cues), note 'end block'
+  PASS: EB_1 and EB_2 say: stand still beside the bed, at the middle of its long side
+  PASS: EB_3 and EB_4 say: lie as before, count the breaths from the start sound to the stop sound, type the number into Notes
+  PASS: main 3: main 2's card (Baseline, 10 min, 90 s delay, out of the building)
+5. What changed in the sheet's lists and the blocks' texts (shown, not judged)
+  setup ticks: unchanged
+  setup rules: 5 of 11 lines new or reworded
+     + Door shut: Room A's door is shut to its floor mark and held there by a wedge or tape. Yellow's antenna stays on the door, as on 24 and 27 December.
+     + During every nobody-home recording (the empty-house recordings and the nobody-home trials): be out of the building, leaving during the 90 s start dela...
+     + Packet-loss redo (fixed rule), yellow only: · After every step, read its line on the guide card (or in the page's Notes and events). · "TX3 lost N %" ...
+     + No truth for a numbered trial: Never enter where you were on the page for a numbered trial (no truth click, no room button): the only truth click is t...
+     + The "Note" field: the guide fills in the note shown in the table (SW, the blind trials' note, "end block"). It is how the scorer finds those steps. Ke...
+  setup battery: unchanged
+  setup page: 1 of 5 lines new or reworded
+     + Start with tools/session.sh --guide 2026-12-27_sheet_steps_rc. Its start check says that TX1 and TX2 are NOT HEARD and that not every transmitter is O...
+  setup measure: unchanged
+  block start (Before you start): same lines as 27 December
+  block SW (Set-up walk in Room A): same lines as 27 December
+  block BT1 (Blind test, rounds 1 and 2 (trials 1-14)): 3 lines new or reworded against 27 December
+     + A nobody-home trial (the card says "out of the building"; trials 2 and 12): leave the building during the 90 s start delay; come back after the end so...
+     + Natural lying: lie on your back on the bed as you naturally would. No phone. No effort to move or to keep still. Breathe as usual and do not count you...
+     + No truth for a numbered trial: Never enter where you were on the page for a numbered trial (no truth click, no room button): the only truth click is t...
+  block BT3 (Blind test, round 3 (trials 15-21)): 4 lines new or reworded against 27 December
+     + The same as rounds 1 and 2: the card says what to do. After it, three rounds are done as planned.
+     + A nobody-home trial (the card says "out of the building"; trial 21): leave the building during the 90 s start delay; come back after the end sound. Th...
+     + Natural lying: lie on your back on the bed as you naturally would. No phone. No effort to move or to keep still. Breathe as usual and do not count you...
+     + No truth for a numbered trial: Never enter where you were on the page for a numbered trial (no truth click, no room button): the only truth click is t...
+  block BT4 (Blind test, round 4 (trials 22-28, optional)): 4 lines new or reworded against 27 December
+     + The same again. Start it only if you can finish all seven trials: a round counts only when all seven of its trials are recorded.
+     + A nobody-home trial (the card says "out of the building"; trial 27): leave the building during the 90 s start delay; come back after the end sound. Th...
+     + Natural lying: lie on your back on the bed as you naturally would. No phone. No effort to move or to keep still. Breathe as usual and do not count you...
+     + No truth for a numbered trial: Never enter where you were on the page for a numbered trial (no truth click, no room button): the only truth click is t...
+  block EB (End block (optional, outside the blind test)): new, 6 lines
+6. The page
+  PASS: after trial 21 the page offers 'Skip the next part (round 4)' and it lands on EB_1
+  PASS: after trial 28 the page offers to skip the end block
+  PASS: tools/session.sh --guide alone loads this plan (the newest name in phase1/plans)
+  PASS: the plan names this sheet and its sha256
+7. The codes the exports read
+  PASS: BT_01..BT_28, main 2 and SW_A for the blind export; EB_1..EB_4 and main 3 for the end block's
+
+RC CARDS: 24/24 checks passed

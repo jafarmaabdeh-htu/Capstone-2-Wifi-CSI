@@ -1,0 +1,29 @@
+S21: 2026-12-20 and 2026-12-21, per field; walks 23 (rooms A 9, B 7, C 7), standing 24, natural sitting 6 (21 December), nobody-home windows 30
+
+| Boards | walks found | walking called walking | standing found | sitting found, plain / projection | false alarms | walker's room, rooms with a board | walks in a room without its board: given to | noticed within 6 s / 10 s: standing |
+|---|---|---|---|---|---|---|---|---|
+| orange+white+yellow | 23/23 | 20/23 | 23/24 | 0/6 / 3/6 | 0/30 | 21/23 | - | 69/72 / 70/72 |
+| orange+white | 23/23 | 18/23 | 23/24 | 0/6 / 2/6 | 0/30 | 13/14 | Room B 5, Room C 4 (of 9) | 69/72 / 70/72 |
+| orange+yellow | 23/23 | 20/23 | 23/24 | 0/6 / 3/6 | 0/30 | 15/16 | Room A 5, Room C 2 (of 7) | 67/72 / 70/72 |
+| white+yellow | 19/23 | 16/23 | 17/24 | 0/6 / 2/6 | 0/30 | 15/16 | Room A 1, Room B 6 (of 7) | 52/72 / 53/72 |
+| orange | 23/23 | 12/23 | 22/24 | 0/6 / 2/6 | 0/30 | 7/7 | Room C 16 (of 16) | 63/72 / 65/72 |
+| white | 17/23 | 13/23 | 17/24 | 0/6 / 1/6 | 0/30 | 7/7 | Room B 16 (of 16) | 53/72 / 52/72 |
+| yellow | 18/23 | 16/23 | 15/24 | 0/6 / 1/6 | 0/30 | 9/9 | Room A 14 (of 14) | 43/72 / 51/72 |
+
+walks in a room whose board is missing: is 'none of the remaining boards is strong' a description of them? (the best fast statistic among the remaining boards; walks in rooms that keep their board for comparison)
+  orange+white (no board for Room A): Room A walks' best fast median +0.118 [+0.007, +0.173] against +0.215 [-0.010, +0.739] in the covered rooms; AUC (covered above missing) 0.67
+  orange+yellow (no board for Room B): Room B walks' best fast median +0.167 [+0.060, +0.383] against +0.233 [-0.010, +0.490] in the covered rooms; AUC (covered above missing) 0.60
+  white+yellow (no board for Room C): Room C walks' best fast median -0.007 [-0.012, +0.001] against +0.366 [+0.086, +0.739] in the covered rooms; AUC (covered above missing) 1.00
+
+coverage: how often a single board alone fires (J1b-z; sitting by the projection's z), with the median size (walking: fast; standing: plain slow; sitting: projection)
+| Person | Room | orange (Room C's door) | white (Room B's door) | yellow (Room A's door) |
+|---|---|---|---|---|
+| walking | Room A | 9/9 (+0.04) | 9/9 (+0.08) | 9/9 (+0.36) |
+| walking | Room B | 7/7 (+0.07) | 7/7 (+0.37) | 7/7 (+0.14) |
+| walking | Room C | 7/7 (+0.09) | 1/7 (-0.01) | 2/7 (-0.03) |
+| standing | Room A | 7/8 (+0.44) | 8/8 (+0.46) | 8/8 (+0.58) |
+| standing | Room B | 8/8 (+0.37) | 8/8 (+0.61) | 7/8 (+0.41) |
+| standing | Room C | 7/8 (+0.48) | 1/8 (-0.01) | 0/8 (-0.02) |
+| sitting | Room A | 0/2 (+0.01) | 0/2 (+0.06) | 1/2 (+0.08) |
+| sitting | Room B | 1/2 (+0.22) | 1/2 (+0.20) | 0/2 (+0.04) |
+| sitting | Room C | 1/2 (+0.22) | 0/2 (+0.00) | 0/2 (+0.01) |

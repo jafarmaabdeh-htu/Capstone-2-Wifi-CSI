@@ -1,0 +1,26 @@
+S28 (exploratory; plan docs/results/2026-12-22_s28_plan.md): windows standing 24, sitting 6, nobody home 24
+
+1. OTHER-DOOR BOARDS (the person's room's own board left out)
+  standing (24), plain slow: AUC per room:board A:orange 0.95, A:white 1.00, B:orange 1.00, B:yellow 1.00, C:white 0.87, C:yellow 0.53; pooled (better of the two) 0.94
+  standing (24), projection: AUC per room:board A:orange 0.93, A:white 1.00, B:orange 1.00, B:yellow 1.00, C:white 0.93, C:yellow 0.72; pooled (better of the two) 0.98
+     counts without the own board: J1b-z 17 of 24, plain slow z>5 17, projection z>5 22, V1 19
+  sitting (6), plain slow: AUC per room:board A:orange 0.35, A:white 0.33, B:orange 0.60, B:yellow 0.44, C:white 0.60, C:yellow 0.10; pooled (better of the two) 0.44
+  sitting (6), projection: AUC per room:board A:orange 0.62, A:white 0.73, B:orange 0.96, B:yellow 0.67, C:white 0.52, C:yellow 0.42; pooled (better of the two) 0.63
+     counts without the own board: J1b-z 0 of 6, plain slow z>5 0, projection z>5 1, V1 0
+  nobody-home windows, the same board pairs (J1b-z / V1 firing): pair for Room A: 0 / 0 of 24; pair for Room B: 0 / 0 of 24; pair for Room C: 0 / 0 of 24
+
+2. SIMULTANEOUS EVENTS (energy of the high-passed 4 Hz series; best correlation within +-1 s against every circular shift of at least 5 s)
+  plain: standing 23 of 48 pairs (48 %, Fisher p 0.000); sitting 1 of 12 pairs (8 %, Fisher p 0.436); nobody home 6 of 144 (4 %)
+  projection: standing 26 of 48 pairs (54 %, Fisher p 0.000); sitting 3 of 12 pairs (25 %, Fisher p 0.165); nobody home 16 of 144 (11 %)
+
+3. SIGNATURE (share of the high-passed 4 Hz dB series' variance in 6 directions)
+  door vectors per board and the share of their own variance their 6 main directions carry: orange 20 vectors, 100 %; white 18 vectors, 99 %; yellow 20 vectors, 100 %
+  standing (24 window-boards): own door directions 0.794, smooth projection 0.743, random smooth 0.380 (95th percentile 0.490), other boards' door directions 0.779; own door above the random 95th percentile in 24 of 24
+  sitting (6 window-boards): own door directions 0.197, smooth projection 0.158, random smooth 0.102 (95th percentile 0.124), other boards' door directions 0.183; own door above the random 95th percentile in 6 of 6
+
+4. A DOOR SWAYING BY ITSELF (nobody home, each board with its own door directions)
+  empty (72 window-boards): own door directions 0.104, smooth projection 0.088, random smooth 0.063 (95th percentile 0.077), other boards' door directions 0.099; own door above the random 95th percentile in 60 of 72
+
+VERDICT (plan): person if the other-door boards see it (pooled AUC >= 0.80, or J1b-z/V1 without the own board find half) or coincidences exceed nobody home (p < 0.05), and the own board does not lie in its door directions above random; door if none of the first two and it does
+  standing: other-door boards AUC 0.98, found without the own board 79 %; coincidence p (plain, projection) 0.000, 0.000; door signature in most windows: yes -> CANNOT TELL
+  sitting: other-door boards AUC 0.63, found without the own board 0 %; coincidence p (plain, projection) 0.436, 0.165; door signature in most windows: yes -> THE DOOR

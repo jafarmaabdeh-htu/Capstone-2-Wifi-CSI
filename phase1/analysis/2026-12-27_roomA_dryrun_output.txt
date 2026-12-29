@@ -1,0 +1,16 @@
+ROOM A BLIND SCORER, ACCEPTANCE TEST: the one-board functions on old recordings (yellow alone)
+
+A1 line -12.16 dB from 78 windows (record -12.16 from 78, the registered line's value); 21 Dec Room A sitting 1/2 (1), lying 0/2 (0), nulls 0/3 (0): REPRODUCED
+  STAND_CUT from 21 December round 1: standing #4 0.7447, #29 0.6713, #30 0.8780; sitting #3 0.1933, #7 0.3601, #11 0.3448 -> cut 0.5157
+A2 21 Dec Room A on 30-100 s: walking 2/2 (2), standing 3/4 (3), sitting 1/2 (1), lying called empty 2/2 (2): REPRODUCED
+   walking: #6 present walking; #23 present walking
+   standing: #9 present standing; #17 present walking; #29 present standing; #31 present standing
+   sitting: #3 present sitting; #26 empty
+   lying: #12 empty; #21 empty
+  HOUSE_CUT from 24 December's 30 DM steps (own board, 10-55 s): 0.2178
+A4 HOUSE_CUT 0.2178 (record 0.218, the frozen constant): REPRODUCED
+A3 Room A set-up walk cuts 0.324 / 0.154 (99 moving sub-windows; record 0.324 / 0.154, 99); Room A DM steps far against near 12/12 (12/12); three classes rounds 1-3 9/9, round 4 3/3 (on record from this run): REPRODUCED
+A5 (descriptive) walking seen by yellow alone, 24 Dec DM steps, 10-55 s: A1 4/4; A2 4/4; A3 2/4; B1 2/2; B2 2/2; B3 1/2; C1 0/4; C2 0/4; C3 0/4
+
+ACCEPTANCE: A1 ✓, A2 ✓, A3 ✓, A4 ✓ -> ALL REPRODUCED
+Constants from old recordings: STAND_CUT 0.5157; HOUSE_CUT 0.2178; 24 December's part of the line -12.16 dB (the session's baseline is pooled in at scoring time).

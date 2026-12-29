@@ -1,0 +1,5 @@
+  CSI-Bench rooms E08 5G: one person 178 (107 scored), two people 177
+      fast statistic: none here (30 a second), so the registered rule cannot be scored
+      (i) strongest link by the slow statistic [not the registered rule; a slow-statistic reading fixed on 23 December before scoring]: one person's room 0.70; both rooms of two 0.52 (assignment (2, 1, 0))
+      (ii) ranks (H) by the slow statistic [not the registered rule; a slow-statistic reading fixed on 23 December before scoring]: one person's room 0.73; both rooms of two 0.71 (assignment (2, 1, 0))
+      (iii) ceiling, trained in the home on slow and projection [not the registered rule; a slow-statistic reading fixed on 23 December before scoring]: 0.84

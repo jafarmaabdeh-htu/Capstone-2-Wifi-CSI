@@ -1,0 +1,13 @@
+# tools/check_stream.py --port /dev/cu.usbserial-1240   (2026-12-19). Orange on USB right after flashing csi_tx 0.4.0 as TX1, 100 Hz; cell out.
+
+== Board ==
+  fw=csi_tx, ver=0.4.0, idf=v5.5.6, tx_id=1, board_mac=40:22:d8:08:9f:90, tx_mac=1a:00:00:00:00:01, channel=6, bw=HT20, phy=HT20_MCS0_LGI, rate_hz=100, tx_power_qdbm=78, payload=CSI2, serial_format=4, country=01, country_channels=1-11
+
+== TX1 send statistics ==
+  send attempts: 100.0/s over 10 s, errors: 0 of 1000
+
+== Checks ==
+  PASS  TX send rate 100.0/s >= 90/s
+  PASS  TX send errors 0 <= 1 %
+
+RESULT: PASS

@@ -1,0 +1,29 @@
+# macOS Finder metadata
+.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc
+
+# ESP-IDF build output and generated config: tools/fw.sh builds in a mirror
+# and regenerates sdkconfig from sdkconfig.defaults (D-010)
+build/
+sdkconfig
+sdkconfig.old
+
+# Python virtual environments (the project's own is ~/.venvs/csi-wifi, D-013)
+.venv/
+
+# Raw CSI recordings: ~65 KB/s while a demo or capture runs, so they stay out of
+# git (D-019). Their small JSON sidecars are tracked. Back the .csi.txt files up
+# separately.
+phase1/data/*.csi.txt
+phase1/export/
+
+# Public datasets downloaded for checks against data we did not record (2026-12-22; source, licence and md5 in each folder's README)
+data/external/
+# A separate Python environment for figures and model comparisons (2026-12-22): the page and the frozen analysis keep ~/.venvs/csi-wifi
+.venv-ml/
+
+# Rehearsals of the step guide (tools/session.sh --guide --trial, 2026-12-24): short recordings that are never data
+phase1/trial/

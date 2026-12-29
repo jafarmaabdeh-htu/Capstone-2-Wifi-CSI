@@ -1,0 +1,22 @@
+ML-6 A: ML-2's home table with scikit-learn's families (exploratory; plan 71bfa18)
+features: 22 movement features (as ML-2)
+
+  20 s windows: training 91 ({'nothing seen': 41, 'sitting': 15, 'standing': 15, 'walking': 20}), scored 140 ({'nothing seen': 28, 'sitting': 15, 'standing': 59, 'walking': 38})
+  | model | balanced accuracy | walking | standing | sitting | nothing seen |
+  | logistic | 0.79 | 1.00 | 0.78 | 0.40 | 1.00 |
+  | random forest | 0.84 | 1.00 | 0.85 | 0.60 | 0.93 |
+  | extra trees | 0.81 | 1.00 | 0.85 | 0.40 | 1.00 |
+  | gradient boosting | 0.81 | 1.00 | 0.78 | 0.53 | 0.93 |
+  | SVM (RBF) | 0.72 | 1.00 | 0.75 | 0.13 | 1.00 |
+  | network (32) | 0.73 | 1.00 | 0.54 | 0.40 | 0.96 |
+  | rule (S1 four-way) | 0.81 | 1.00 | 0.76 | 0.60 | 0.89 |
+
+  50 s windows: training 36 ({'nothing seen': 16, 'sitting': 6, 'standing': 6, 'walking': 8}), scored 31 ({'nothing seen': 11, 'sitting': 6, 'standing': 6, 'walking': 8})
+  | model | balanced accuracy | walking | standing | sitting | nothing seen |
+  | logistic | 0.79 | 1.00 | 1.00 | 0.17 | 1.00 |
+  | random forest | 0.88 | 1.00 | 1.00 | 0.50 | 1.00 |
+  | extra trees | 0.83 | 1.00 | 1.00 | 0.33 | 1.00 |
+  | gradient boosting | 0.25 | 0.00 | 0.00 | 0.00 | 1.00 |
+  | SVM (RBF) | 0.79 | 1.00 | 1.00 | 0.17 | 1.00 |
+  | network (32) | 0.79 | 1.00 | 1.00 | 0.17 | 1.00 |
+  | rule (S1 four-way) | 0.98 | 1.00 | 1.00 | 1.00 | 0.91 |

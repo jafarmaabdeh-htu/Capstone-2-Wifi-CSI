@@ -1,0 +1,28 @@
+S31 (exploratory; plan docs/results/2026-12-22_s31_plan.md)
+
+REFERENCE: Phase 0, 2.0 x 2.0 m room, opposite corners (2.8 m), line of sight: median -45.5 dBm -> level at 1 m P0 = -36.4 dBm (+-4 dB)
+
+20 AND 21 DECEMBER: each link's level per session (median of its nobody-home recordings), the model's line, the implied loss
+  orange: 5.9 m, crosses 1 wall(s) and 0 door(s); per session 2026-12-20_01394 -61, 2026-12-20_02070 -60, 2026-12-20_22234 -66, 2026-12-21_22321 -61 dBm; overall -61 dBm; predicted with 10/3 dB -62 dBm; implied loss 9.2 dB (+-4)
+  white : 3.5 m, crosses 1 wall(s) and 0 door(s); per session 2026-12-20_01394 -58, 2026-12-20_02070 -67, 2026-12-20_22234 -60, 2026-12-21_22321 -55 dBm; overall -58 dBm; predicted with 10/3 dB -57 dBm; implied loss 10.8 dB (+-4)
+  yellow: 1.9 m, crosses 0 wall(s) and 1 door(s); per session 2026-12-20_01394 -55, 2026-12-20_02070 -53, 2026-12-20_22234 -56, 2026-12-21_22321 -50 dBm; overall -55 dBm; predicted with 10/3 dB -45 dBm; implied loss 13.1 dB (+-4)
+
+(a) links crossing exactly one wall: implied 9.2, 10.8 dB; links crossing only a door: 13.1
+    wall estimate 10.0 dB, range 5.2 to 14.8 dB (the reference's +-4 dB and the links' spread)
+
+(b) S30 point 6: the own room's extra loss of a mount against 'in the door's plane' (plan view, line to the room's middle)
+  Room A: crossings door plane {'wall': 0, 'door': 1}, frame edge {'wall': 1, 'door': 0}, wall beside {'wall': 1, 'door': 0}
+  Room B: crossings door plane {'wall': 0, 'door': 1}, frame edge {'wall': 1, 'door': 0}, wall beside {'wall': 1, 'door': 0}
+  Room C: crossings door plane {'wall': 0, 'door': 1}, frame edge {'wall': 0, 'door': 1}, wall beside {'wall': 2, 'door': 0}
+  extra loss (dB) per room A / B / C, frame edge | wall beside:
+   wall  5: door 2: +3/+3/+0 | +3/+3/+8;  door 3: +2/+2/+0 | +2/+2/+7;  door 5: +0/+0/+0 | +0/+0/+5
+   wall  8: door 2: +6/+6/+0 | +6/+6/+14;  door 3: +5/+5/+0 | +5/+5/+13;  door 5: +3/+3/+0 | +3/+3/+11
+   wall 10: door 2: +8/+8/+0 | +8/+8/+18;  door 3: +7/+7/+0 | +7/+7/+17;  door 5: +5/+5/+0 | +5/+5/+15
+   wall 15: door 2: +13/+13/+0 | +13/+13/+28;  door 3: +12/+12/+0 | +12/+12/+27;  door 5: +10/+10/+0 | +10/+10/+25
+  where the advice flips or becomes small: wall 5/door 2: frame edge within 3 dB, wall 5/door 3: frame edge within 3 dB, wall 5/door 5: frame edge within 3 dB, wall 8/door 5: frame edge within 3 dB
+
+(c) yellow's and orange's levels at block D's spot and 3 m straight back (from their measured 20-21 December levels)
+  block D  yellow (crossings now {'wall': 0, 'door': 1}, there {'wall': 2, 'door': 0}): w5/d2 -73*; w5/d3 -72*; w5/d5 -70*; w8/d2 -79*; w8/d3 -78*; w8/d5 -76*; w10/d2 -83*; w10/d3 -82*; w10/d5 -80*; w15/d2 -93*; w15/d3 -92*; w15/d5 -90*  (* below -69 dBm)
+  block D  orange (crossings now {'wall': 1, 'door': 0}, there {'wall': 2, 'door': 1}): w5/d2 -66; w5/d3 -67; w5/d5 -69*; w8/d2 -69*; w8/d3 -70*; w8/d5 -72*; w10/d2 -71*; w10/d3 -72*; w10/d5 -74*; w15/d2 -76*; w15/d3 -77*; w15/d5 -79*  (* below -69 dBm)
+  3 m back yellow (crossings now {'wall': 0, 'door': 1}, there {'wall': 0, 'door': 1}): w5/d2 -64; w5/d3 -64; w5/d5 -64; w8/d2 -64; w8/d3 -64; w8/d5 -64; w10/d2 -64; w10/d3 -64; w10/d5 -64; w15/d2 -64; w15/d3 -64; w15/d5 -64  (* below -69 dBm)
+  3 m back orange (crossings now {'wall': 1, 'door': 0}, there {'wall': 1, 'door': 0}): w5/d2 -63; w5/d3 -63; w5/d5 -63; w8/d2 -63; w8/d3 -63; w8/d5 -63; w10/d2 -63; w10/d3 -63; w10/d5 -63; w15/d2 -63; w15/d3 -63; w15/d5 -63  (* below -69 dBm)

@@ -1,0 +1,126 @@
+
+W0. EACH LINK'S RSSI (median, dBm): the baseline (main step 2, from 60 s) against DM's Empty tests
+  DM_E1: TX1 -78 (-15.0 dB), TX2 -59 (+0.0 dB), TX3 -51 (+1.0 dB) | white within 3 dB: True
+  DM_E2: TX1 -75 (-12.0 dB), TX2 -59 (+0.0 dB), TX3 -51 (+1.0 dB) | white within 3 dB: True
+  baseline: TX1 -63, TX2 -59, TX3 -52
+
+DM. DISTANCE WHILE MOVING: own board's fast level over 10-55 s (10 s chunk median and F_p beside)
+  DM1_A1   A1 (0.50 m): fast +0.377, 10 s chunk median +0.475, F_p +0.436
+  DM1_A3   A3 (3.70 m): fast +0.040, 10 s chunk median +0.067, F_p -0.067
+  DM1_C3   C3 (3.70 m): fast +0.071, 10 s chunk median +0.097, F_p +0.029
+  DM1_C1   C1 (0.50 m): fast +0.380, 10 s chunk median +0.517, F_p +0.461
+  DM1_A2   A2 (1.75 m): fast +0.271, 10 s chunk median +0.365, F_p +0.249
+  DM1_C2   C2 (1.75 m): fast +0.188, 10 s chunk median +0.265, F_p +0.176
+  DM1_B2   B2 (1.75 m): fast +0.250, 10 s chunk median +0.313, F_p +0.174
+  DM1_B3   B3 (3.70 m): fast +0.144, 10 s chunk median +0.271, F_p +0.078
+  DM1_B1   B1 (0.50 m): fast +0.379, 10 s chunk median +0.479, F_p +0.375
+  DM2_A3   A3 (3.70 m): fast +0.078, 10 s chunk median +0.151, F_p +0.052
+  DM2_C1   C1 (0.50 m): fast +0.589, 10 s chunk median +0.661, F_p +0.627
+  DM2_A2   A2 (1.75 m): fast +0.279, 10 s chunk median +0.366, F_p +0.203
+  DM2_C3   C3 (3.70 m): fast +0.161, 10 s chunk median +0.278, F_p +0.212
+  DM2_A1   A1 (0.50 m): fast +0.344, 10 s chunk median +0.468, F_p +0.350
+  DM2_C2   C2 (1.75 m): fast +0.507, 10 s chunk median +0.612, F_p +0.476
+  DM2_B2   B2 (1.75 m): fast +0.319, 10 s chunk median +0.411, F_p +0.339
+  DM2_B1   B1 (0.50 m): fast +0.251, 10 s chunk median +0.364, F_p +0.177
+  DM2_B3   B3 (3.70 m): fast +0.196, 10 s chunk median +0.351, F_p +0.268
+  DM3_C3   C3 (3.70 m): fast +0.169, 10 s chunk median +0.269, F_p +0.191
+  DM3_A3   A3 (3.70 m): fast +0.068, 10 s chunk median +0.097, F_p +0.019
+  DM3_C1   C1 (0.50 m): fast +0.381, 10 s chunk median +0.523, F_p +0.380
+  DM3_A1   A1 (0.50 m): fast +0.367, 10 s chunk median +0.453, F_p +0.365
+  DM3_C2   C2 (1.75 m): fast +0.596, 10 s chunk median +0.676, F_p +0.617
+  DM3_A2   A2 (1.75 m): fast +0.248, 10 s chunk median +0.307, F_p +0.126
+  DM4_C1   C1 (0.50 m): fast +0.545, 10 s chunk median +0.671, F_p +0.524
+  DM4_A2   A2 (1.75 m): fast +0.251, 10 s chunk median +0.346, F_p +0.132
+  DM4_C3   C3 (3.70 m): fast +0.096, 10 s chunk median +0.172, F_p +0.076
+  DM4_C2   C2 (1.75 m): fast +0.379, 10 s chunk median +0.504, F_p +0.394
+  DM4_A1   A1 (0.50 m): fast +0.380, 10 s chunk median +0.492, F_p +0.395
+  DM4_A3   A3 (3.70 m): fast +0.046, 10 s chunk median +0.073, F_p -0.102
+  every DM step is side steps (amendment); steps with a note, possible exceptions: none
+
+  readings on the fast level:
+    (a) Room A: Spearman -0.95, permutation p 0.0002 (12 steps, 4 rounds)
+    (a) Room C: Spearman -0.77, permutation p 0.0044 (12 steps, 4 rounds)
+    (a) Room B: Spearman -0.84, permutation p 0.0338 (6 steps, 2 rounds)
+    (b) three classes, leave one round out: 21 of 30 right (0.70; binomial p 0.0000; chance 0.33)
+        true mark -> named mark: A1->1: 4, A2->2: 4, A3->3: 4, B1->2: 2, B2->1: 2, B3->3: 2, C1->1: 2, C1->2: 2, C2->1: 2, C2->2: 1, C2->3: 1, C3->3: 4
+    (c) DESCRIPTIVE (amendments: 21 December's circles as the calibration; tonight's steps are side steps without turning): 14 of 30 right (0.47; binomial p 0.0898)
+
+  readings on the F_p:
+    (a) Room A: Spearman -0.95, permutation p 0.0001 (12 steps, 4 rounds)
+    (a) Room C: Spearman -0.71, permutation p 0.0067 (12 steps, 4 rounds)
+    (a) Room B: Spearman -0.48, permutation p 0.1967 (6 steps, 2 rounds)
+    (b) three classes, leave one round out: 19 of 30 right (0.63; binomial p 0.0007; chance 0.33)
+        true mark -> named mark: A1->1: 4, A2->2: 4, A3->3: 4, B1->2: 2, B2->1: 2, B3->1: 1, B3->2: 1, C1->1: 2, C1->2: 2, C2->1: 2, C2->2: 1, C2->3: 1, C3->3: 4
+    (c) DESCRIPTIVE (amendments: 21 December's circles as the calibration; tonight's steps are side steps without turning): 13 of 30 right (0.43; binomial p 0.1660)
+
+  (d) F_p against the fast level over all DM steps: Spearman +0.95 (30 steps)
+
+  DM's pass mark, (a) on the fast level with p < 0.05 in both Room A and Room C: PASSES
+
+DH. MOVE, THEN STOP (round 4: side steps without turning 0-60 s; still on the mark 60-120 s)
+  DM4_C1   C1: moving fast +0.545 | still: present J1b-z True, V1 True, own slow +0.760 -> class 1 (true 1) | F_p moving +0.524, still -0.044
+  DM4_A2   A2: moving fast +0.251 | still: present J1b-z True, V1 True, own slow +0.500 -> class 1 (true 2) | F_p moving +0.132, still -0.142
+  DM4_C3   C3: moving fast +0.096 | still: present J1b-z True, V1 True, own slow +0.211 -> class 2 (true 3) | F_p moving +0.076, still -0.084
+  DM4_C2   C2: moving fast +0.379 | still: present J1b-z True, V1 True, own slow +0.574 -> class 3 (true 2) | F_p moving +0.394, still -0.012
+  DM4_A1   A1: moving fast +0.380 | still: present J1b-z True, V1 True, own slow +0.575 -> class 1 (true 1) | F_p moving +0.395, still -0.066
+  DM4_A3   A3: moving fast +0.046 | still: present J1b-z True, V1 True, own slow +0.180 -> class 3 (true 3) | F_p moving -0.102, still -0.190
+  still part present: J1b-z 6 of 6, V1 6 of 6; still part's own class right 3 of 6 (chance 1/3)
+
+DW. MARK-TO-MARK WALKS (descriptive): duration, half-decay lag, walked distance, direction
+  DW_A_long  out : duration nan s, half-decay nan ms, F_s -0.0291, fast trend -0.0586
+  DW_A_long  back: duration nan s, half-decay nan ms, F_s +0.1241, fast trend +0.0417
+  DW_A_long  out : duration nan s, half-decay nan ms, F_s +0.0488, fast trend +0.0335
+  DW_A_long  back: duration 0.8 s, half-decay nan ms, F_s +0.1023, fast trend +0.0422
+  DW_A_long  out : duration nan s, half-decay nan ms, F_s +0.0068, fast trend -0.0600
+  DW_A_long  back: duration nan s, half-decay nan ms, F_s +0.0604, fast trend +0.2266
+  DW_A_short out : duration 4.2 s, half-decay 78 ms, F_s +0.0175, fast trend +0.0059
+  DW_A_short back: duration 2.9 s, half-decay 62 ms, F_s +0.0362, fast trend +0.0331
+  DW_A_short out : duration 3.2 s, half-decay 68 ms, F_s +0.1554, fast trend +0.0627
+  DW_A_short back: duration 3.1 s, half-decay 40 ms, F_s +0.1333, fast trend +0.0446
+  DW_A_short out : duration 2.9 s, half-decay 119 ms, F_s +0.0858, fast trend +0.0728
+  DW_A_short back: duration 4.1 s, half-decay 56 ms, F_s +0.0600, fast trend -0.0162
+  DW_C_long  out : duration 5.9 s, half-decay 196 ms, F_s -0.0179, fast trend +0.0445
+  DW_C_long  back: duration nan s, half-decay nan ms, F_s +0.0723, fast trend +nan
+  DW_C_long  out : duration 5.4 s, half-decay 35 ms, F_s +0.0205, fast trend +0.0225
+  DW_C_long  back: duration 7.2 s, half-decay nan ms, F_s +0.0407, fast trend +0.0964
+  DW_C_long  out : duration 4.0 s, half-decay 25 ms, F_s -0.0245, fast trend +0.0451
+  DW_C_long  back: duration 7.6 s, half-decay 58 ms, F_s +0.0465, fast trend +0.0980
+  DW_C_short out : duration 5.6 s, half-decay 45 ms, F_s +0.1359, fast trend +0.1332
+  DW_C_short back: duration 4.5 s, half-decay 69 ms, F_s +0.1087, fast trend +0.1052
+  DW_C_short out : duration 3.9 s, half-decay 34 ms, F_s +0.0269, fast trend +0.0657
+  DW_C_short back: duration 5.9 s, half-decay 140 ms, F_s +0.1381, fast trend +0.0976
+  DW_C_short out : duration 3.9 s, half-decay 36 ms, F_s -0.0058, fast trend +0.1021
+  DW_C_short back: duration 5.6 s, half-decay 172 ms, F_s +0.1209, fast trend +0.1125
+  long against short by duration alone: AUC 0.70
+  constant fitted on Room A: 2.490 (m x packets / s)
+  constant fitted on Room C: 2.014 (m x packets / s)
+  walked distance, constant from the other room: median error 0.40 m (26 %), 16 walks; long against short by it: AUC 0.77
+  direction from the own board's fast-level trend: 12 of 23 right (binomial p 0.5000)
+  direction from the F_s: 16 of 24 right (binomial p 0.0758)
+  tracker (descriptive): class right at 7 of 16 stops
+
+PM. NATURAL MOVEMENTS ON CUE (cue window -2..+6 s; control +10..+18 s; threshold: 99th percentile of 8 s empty windows)
+  empty 8 s windows above the threshold on any link: 0.052 (23.2 alarms per hour)
+  sitting (Room B; own board TX2): 18 cues
+    hand to head         shown on TX1/TX2/TX3: 3/3/3 of 3
+    look at the watch    shown on TX1/TX2/TX3: 3/3/0 of 3
+    shift weight         shown on TX1/TX2/TX3: 3/3/1 of 3
+    cross legs           shown on TX1/TX2/TX3: 3/3/3 of 3
+    reach to the side    shown on TX1/TX2/TX3: 3/3/2 of 3
+    scratch face         shown on TX1/TX2/TX3: 3/3/3 of 3
+    pooled, own board: cues shown 18 of 18 (1.00) against controls 7 of 18 (0.39); Fisher p 0.0001; watch time for 95 % at one movement per 20 s: 20 s
+    pooled, any link: cues shown 18 of 18 (1.00) against controls 7 of 18 (0.39); Fisher p 0.0001; watch time for 95 % at one movement per 20 s: 20 s
+  lying (Room B; own board TX2): 18 cues
+    turn head            shown on TX1/TX2/TX3: 2/0/0 of 3
+    hand to chest        shown on TX1/TX2/TX3: 3/1/0 of 3
+    bend a knee          shown on TX1/TX2/TX3: 3/2/1 of 3
+    shift shoulders      shown on TX1/TX2/TX3: 3/3/2 of 3
+    half turn            shown on TX1/TX2/TX3: 3/2/1 of 3
+    scratch face         shown on TX1/TX2/TX3: 3/2/0 of 3
+    pooled, own board: cues shown 10 of 18 (0.56) against controls 4 of 18 (0.22); Fisher p 0.0429; watch time for 95 % at one movement per 20 s: 80 s
+    pooled, any link: cues shown 17 of 18 (0.94) against controls 7 of 18 (0.39); Fisher p 0.0005; watch time for 95 % at one movement per 20 s: 40 s
+
+P3. PINK ABOUT 3.3 m BACK (own board's projection and slow statistic, 2-minute chunks 60-180 and 180-300 s)
+  not recorded (or no Empty tests)
+
+Rates per step (median packets per 10 s / 10): DM1_A1 99/100/99; DM1_A3 99/99/99; DM1_C3 99/100/100; DM1_C1 98/100/100; DM1_A2 99/99/99; DM1_C2 99/100/100 ...

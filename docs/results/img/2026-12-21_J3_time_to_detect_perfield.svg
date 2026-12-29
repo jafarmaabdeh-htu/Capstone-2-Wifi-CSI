@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="430" fill="white"/>
+<text x="330.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">J3. Detection with t seconds of observation (false alarm about 1-2 % per decision)</text>
+<line x1="70.0" y1="40" x2="70.0" y2="375" stroke="#eee"/><text x="70.0" y="392" text-anchor="middle" font-size="11">0</text>
+<line x1="237.7" y1="40" x2="237.7" y2="375" stroke="#eee"/><text x="237.7" y="392" text-anchor="middle" font-size="11">20</text>
+<line x1="405.5" y1="40" x2="405.5" y2="375" stroke="#eee"/><text x="405.5" y="392" text-anchor="middle" font-size="11">40</text>
+<line x1="573.2" y1="40" x2="573.2" y2="375" stroke="#eee"/><text x="573.2" y="392" text-anchor="middle" font-size="11">60</text>
+<line x1="70" y1="375.0" x2="590" y2="375.0" stroke="#eee"/><text x="64" y="379.0" text-anchor="end" font-size="11">0</text>
+<line x1="70" y1="292.9" x2="590" y2="292.9" stroke="#eee"/><text x="64" y="296.9" text-anchor="end" font-size="11">0.25</text>
+<line x1="70" y1="210.8" x2="590" y2="210.8" stroke="#eee"/><text x="64" y="214.8" text-anchor="end" font-size="11">0.5</text>
+<line x1="70" y1="128.7" x2="590" y2="128.7" stroke="#eee"/><text x="64" y="132.7" text-anchor="end" font-size="11">0.75</text>
+<line x1="70" y1="46.6" x2="590" y2="46.6" stroke="#eee"/><text x="64" y="50.6" text-anchor="end" font-size="11">1</text>
+<rect x="70" y="40" width="520" height="335" fill="none" stroke="#999"/>
+<text x="330.0" y="416" text-anchor="middle" font-size="12">seconds of observation</text>
+<text transform="translate(16,207.5) rotate(-90)" text-anchor="middle" font-size="12">share of windows detected</text>
+<polyline points="86.8,46.6 103.5,46.6 120.3,46.6 153.9,46.6 195.8,46.6 237.7,46.6 321.6,46.6 405.5,46.6 573.2,46.6" fill="none" stroke="#882255" stroke-width="2"/>
+<circle cx="86.8" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="103.5" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="120.3" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="153.9" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="195.8" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="237.7" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="321.6" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="405.5" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<circle cx="573.2" cy="46.6" r="3" fill="#882255" opacity="0.85"/>
+<polyline points="86.8,269.4 103.5,238.2 120.3,58.3 153.9,54.4 195.8,57.2 237.7,51.9 321.6,51.9 405.5,46.6 573.2,46.6" fill="none" stroke="#009E73" stroke-width="2"/>
+<circle cx="86.8" cy="269.4" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="103.5" cy="238.2" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="120.3" cy="58.3" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="153.9" cy="54.4" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="195.8" cy="57.2" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="237.7" cy="51.9" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="321.6" cy="51.9" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="405.5" cy="46.6" r="3" fill="#009E73" opacity="0.85"/>
+<circle cx="573.2" cy="46.6" r="3" fill="#009E73" opacity="0.85"/>
+<polyline points="86.8,192.5 103.5,119.6 120.3,46.6 153.9,46.6 195.8,46.6 237.7,46.6 321.6,46.6 405.5,46.6 573.2,46.6" fill="none" stroke="#CC79A7" stroke-width="2"/>
+<circle cx="86.8" cy="192.5" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="103.5" cy="119.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="120.3" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="153.9" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="195.8" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="237.7" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="321.6" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="405.5" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<circle cx="573.2" cy="46.6" r="3" fill="#CC79A7" opacity="0.85"/>
+<polyline points="86.8,375.0 103.5,375.0 120.3,356.8 153.9,338.5 195.8,338.5 237.7,302.0 321.6,265.5 405.5,229.0 573.2,137.8" fill="none" stroke="#56B4E9" stroke-width="2"/>
+<circle cx="86.8" cy="375.0" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="103.5" cy="375.0" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="120.3" cy="356.8" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="153.9" cy="338.5" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="195.8" cy="338.5" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="237.7" cy="302.0" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="321.6" cy="265.5" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="405.5" cy="229.0" r="3" fill="#56B4E9" opacity="0.85"/>
+<circle cx="573.2" cy="137.8" r="3" fill="#56B4E9" opacity="0.85"/>
+<polyline points="86.8,375.0 103.5,375.0 120.3,338.5 153.9,375.0 195.8,375.0 237.7,356.8 321.6,356.8 405.5,375.0 573.2,375.0" fill="none" stroke="#0072B2" stroke-width="2"/>
+<circle cx="86.8" cy="375.0" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="103.5" cy="375.0" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="120.3" cy="338.5" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="153.9" cy="375.0" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="195.8" cy="375.0" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="237.7" cy="356.8" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="321.6" cy="356.8" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="405.5" cy="375.0" r="3" fill="#0072B2" opacity="0.85"/>
+<circle cx="573.2" cy="375.0" r="3" fill="#0072B2" opacity="0.85"/>
+<polyline points="86.8,371.4 103.5,371.3 120.3,367.6 153.9,367.5 195.8,367.3 237.7,367.2 321.6,367.0 405.5,369.2 573.2,367.8" fill="none" stroke="#999999" stroke-width="1.5" stroke-dasharray="4,3"/>
+<line x1="604" y1="52" x2="622" y2="52" stroke="#882255" stroke-width="3"/><text x="628" y="56" font-size="11">walking</text>
+<line x1="604" y1="72" x2="622" y2="72" stroke="#009E73" stroke-width="3"/><text x="628" y="76" font-size="11">standing</text>
+<line x1="604" y1="92" x2="622" y2="92" stroke="#CC79A7" stroke-width="3"/><text x="628" y="96" font-size="11">standing, redone originals</text>
+<line x1="604" y1="112" x2="622" y2="112" stroke="#56B4E9" stroke-width="3"/><text x="628" y="116" font-size="11">sitting (frozen)</text>
+<line x1="604" y1="132" x2="622" y2="132" stroke="#0072B2" stroke-width="3"/><text x="628" y="136" font-size="11">lying (frozen)</text>
+<line x1="604" y1="152" x2="622" y2="152" stroke="#999999" stroke-width="3"/><text x="628" y="156" font-size="11">nobody home (false alarm)</text>
+</svg>

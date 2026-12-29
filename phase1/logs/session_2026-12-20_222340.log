@@ -1,0 +1,96 @@
+22:23:40  MODEL: loaded the model trained 2026-12-20T20:40:32 on 2026-12-20_020702_session.json: its place part is used after a baseline; check it with blind tests
+22:23:40  code version: commit 63bf2ef0ac98100afe62dc8393da700550116ae3
+22:23:40  site home-downstairs (Home, Down Stairs), person P1
+22:23:40  session page: doors closed; log session_2026-12-20_222340.log; recording 2026-12-20_222340_session.csi.txt
+22:23:40  open http://localhost:8792
+22:23:40  RX rebooted to log its boot banner; data starts in ~4 s
+22:23:40  serial: reading /dev/cu.usbserial-1240 at 1500000 baud
+22:23:41  RX boot banner: INFO,fw=csi_rx,ver=0.4.0,idf=v5.5.6,board_mac=88:13:bf:00:26:28,n_tx=3,tx_macs=1a:00:00:00:00:01/1a:00:00:00:00:02/1a:00:00:00:00:03,tx_rate_hz=100,channel=6,bw=HT20,lltf=1,htltf=1,ltf_merge=0,chan_filter=0,payload=CSI2,serial_format=4,country=01,country_channels=1-11
+22:24:47  page: /start -> #1 baseline (house empty): starts in 30 s, records for 5:00 min and stops by itself
+22:25:17  SEGMENT: #1 baseline (house empty) started, stops by itself after 5:00 min
+22:30:17  SEGMENT: #1 baseline (house empty) finished after 300.0 s. baseline in use: TX1 threshold 0.1005; TX2 threshold 0.084; TX3 threshold 0.0952
+22:36:35  page: /start -> #2 blind test: starts in 30 s, records for 1:00 min and stops by itself
+22:37:05  SEGMENT: #2 blind test started, stops by itself after 1:00 min
+22:38:05  SEGMENT: #2 blind test finished after 60.1 s. the page said Room B (99 % of the time): now tell it where the person really was
+22:38:43  TEST: #2 blind test: truly in Room B; the page said Room B: RIGHT
+22:38:43  page: /truth -> saved
+22:39:25  page: /start -> #3 blind test: starts in 10 s, records for 1:00 min and stops by itself
+22:39:35  SEGMENT: #3 blind test started, stops by itself after 1:00 min
+22:40:35  SEGMENT: #3 blind test finished after 60.2 s. the page said Hallway (100 % of the time): now tell it where the person really was. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 2 s and the last 0 s (Segments table: use)
+22:40:49  SEGMENT: #3 blind test: ignoring the first 2 s and the last 0 s, 58.2 of 60.2 s used. the page said Hallway (100 % of the time): now tell it where the person really was
+22:40:49  page: /use_trim -> the page said Hallway (100 % of the time): now tell it where the person really was
+22:40:52  TEST: #3 blind test: truly in Hallway; the page said Hallway: RIGHT
+22:40:52  page: /truth -> saved
+22:41:38  page: /start -> #4 blind test: starts in 30 s, records for 1:00 min and stops by itself
+22:42:08  SEGMENT: #4 blind test started, stops by itself after 1:00 min
+22:43:08  SEGMENT: #4 blind test finished after 60.1 s. the page said Room C (98 % of the time): now tell it where the person really was
+22:43:51  TEST: #4 blind test: truly in Room C; the page said Room C: RIGHT
+22:43:51  page: /truth -> saved
+22:44:23  page: /start -> #5 blind test: starts in 20 s, records for 1:00 min and stops by itself
+22:44:43  SEGMENT: #5 blind test started, stops by itself after 1:00 min
+22:45:43  SEGMENT: #5 blind test finished after 60.2 s. the page said Room A (79 % of the time): now tell it where the person really was
+22:46:23  TEST: #5 blind test: truly in Room A; the page said Room A: RIGHT
+22:46:23  page: /truth -> saved
+22:46:47  page: /start -> #6 blind test: starts in 30 s, records for 1:00 min and stops by itself
+22:47:17  SEGMENT: #6 blind test started, stops by itself after 1:00 min
+22:48:18  SEGMENT: #6 blind test finished after 60.1 s. the page said Room C (94 % of the time): now tell it where the person really was
+22:48:41  TEST: #6 blind test: truly in Room C; the page said Room C: RIGHT
+22:48:41  page: /truth -> saved
+22:50:59  page: /start -> #7 blind test: starts in 30 s, records for 1:00 min and stops by itself
+22:51:29  SEGMENT: #7 blind test started, stops by itself after 1:00 min
+22:52:29  SEGMENT: #7 blind test finished after 60.2 s. the page said Room B (96 % of the time): now tell it where the person really was
+22:52:51  TEST: #7 blind test: truly in Room B; the page said Room B: RIGHT
+22:52:51  page: /truth -> saved
+22:53:20  page: /start -> #8 blind test: starts in 20 s, records for 1:00 min and stops by itself
+22:53:41  SEGMENT: #8 blind test started, stops by itself after 1:00 min
+22:54:41  SEGMENT: #8 blind test finished after 60.1 s. the page said Hallway (100 % of the time): now tell it where the person really was. Check: TX1 lost 8 % of packets
+22:55:12  TEST: #8 blind test: truly in Hallway; the page said Hallway: RIGHT
+22:55:12  page: /truth -> saved
+22:55:37  page: /start -> #9 blind test: starts in 30 s, records for 1:00 min and stops by itself
+22:56:07  SEGMENT: #9 blind test started, stops by itself after 1:00 min
+22:57:07  SEGMENT: #9 blind test finished after 60.1 s. the page said Room C (87 % of the time): now tell it where the person really was. Check: TX1 77/s, expected 100; TX1 lost 23 % of packets; TX2 lost 7 % of packets. Someone seems to walk at the edges (walking in the last 6 s): suggested to ignore the first 0 s and the last 8 s (Segments table: use)
+22:57:43  TEST: #9 blind test: truly in Empty; the page said Room C: wrong
+22:57:43  page: /truth -> saved
+22:58:01  page: /start -> #10 blind test: starts in 30 s, records for 1:00 min and stops by itself
+22:58:31  SEGMENT: #10 blind test started, stops by itself after 1:00 min
+22:59:31  SEGMENT: #10 blind test finished after 60.1 s. the page said Room B (100 % of the time): now tell it where the person really was. Check: TX1 lost 14 % of packets; TX2 lost 18 % of packets
+22:59:59  TEST: #10 blind test: truly in Empty; the page said Room B: wrong
+22:59:59  page: /truth -> saved
+23:00:19  SEGMENT: #9 blind test: ignoring the first 0 s and the last 8 s, 52.1 of 60.1 s used. the page said Room C (100 % of the time): now tell it where the person really was. Check: TX1 77/s, expected 100; TX1 lost 23 % of packets; TX2 lost 7 % of packets
+23:00:19  page: /use_trim -> the page said Room C (100 % of the time): now tell it where the person really was. Check: TX1 77/s, expected 100; TX1 lost 23 % of packets; TX2 lost 7 % of packets
+23:02:23  page: /start -> #11 blind test: starts in 20 s, records for 1:00 min and stops by itself
+23:02:43  SEGMENT: #11 blind test started, stops by itself after 1:00 min
+23:03:43  SEGMENT: #11 blind test finished after 60.2 s. the page said Room A (65 % of the time): now tell it where the person really was. Check: TX2 lost 7 % of packets
+23:04:04  TEST: #11 blind test: truly in Room A; the page said Room A: RIGHT
+23:04:04  page: /truth -> saved
+23:05:38  page: /start -> #12 blind test: starts in 30 s, records for 1:00 min and stops by itself
+23:06:08  SEGMENT: #12 blind test started, stops by itself after 1:00 min
+23:07:08  SEGMENT: #12 blind test finished after 60.2 s. the page said Room B (100 % of the time): now tell it where the person really was
+23:07:42  TEST: #12 blind test: truly in Room B; the page said Room B: RIGHT
+23:07:42  page: /truth -> saved
+23:08:25  page: /start -> #13 blind test: starts in 30 s, records for 1:00 min and stops by itself
+23:08:55  SEGMENT: #13 blind test started, stops by itself after 1:00 min
+23:09:55  SEGMENT: #13 blind test finished after 60.0 s. the page said Room A (76 % of the time): now tell it where the person really was
+23:10:10  TEST: #13 blind test: truly in Room A; the page said Room A: RIGHT
+23:10:10  page: /truth -> saved
+23:10:29  page: /start -> #14 blind test: starts in 10 s, records for 1:00 min and stops by itself
+23:10:39  SEGMENT: #14 blind test started, stops by itself after 1:00 min
+23:11:39  SEGMENT: #14 blind test finished after 60.1 s. the page said Hallway (98 % of the time): now tell it where the person really was. Someone seems to walk at the edges (walking until 0 s after the start): suggested to ignore the first 4 s and the last 0 s (Segments table: use)
+23:11:55  SEGMENT: #14 blind test: ignoring the first 4 s and the last 0 s, 56.1 of 60.1 s used. the page said Hallway (97 % of the time): now tell it where the person really was
+23:11:55  page: /use_trim -> the page said Hallway (97 % of the time): now tell it where the person really was
+23:11:57  TEST: #14 blind test: truly in Hallway; the page said Hallway: RIGHT
+23:11:57  page: /truth -> saved
+23:12:32  page: /start -> #15 blind test: starts in 30 s, records for 1:00 min and stops by itself
+23:13:02  SEGMENT: #15 blind test started, stops by itself after 1:00 min
+23:14:02  SEGMENT: #15 blind test finished after 60.1 s. the page said Room C (100 % of the time): now tell it where the person really was
+23:14:32  TEST: #15 blind test: truly in Room C; the page said Room C: RIGHT
+23:14:32  page: /truth -> saved
+23:14:55  page: /start -> #16 blind test: starts in 30 s, records for 1:00 min and stops by itself
+23:15:25  SEGMENT: #16 blind test started, stops by itself after 1:00 min
+23:16:25  SEGMENT: #16 blind test finished after 60.1 s. no motion seen during the test
+23:16:52  TEST: #16 blind test: truly in Empty; the page said None: wrong
+23:16:52  page: /truth -> saved
+23:17:31  serial: read failed: [Errno 6] Device not configured; retrying in 2 s
+23:17:33  waiting for the RX (pink) to be plugged in
+23:19:35  stopped
+23:19:35  saved: 2026-12-20_222340_session.csi.txt (962310 lines) and 2026-12-20_222340_session.json in /Users/camel/Documents/University/CSIWifi/phase1/data

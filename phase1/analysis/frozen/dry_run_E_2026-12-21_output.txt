@@ -1,0 +1,81 @@
+==============================================================================================================
+DRY RUN ON OLD DATA. NOT A RESULT. It only shows that the frozen code runs end to end.
+Frozen analysis of block E: 2026-12-21_223210_session.json
+==============================================================================================================
+packets a second per step and link, orange / white / yellow (median of 10 s counts; a stop above 150): E1 99/99/100; E2 99/99/99; E3 100/100/99; E4 99/99/99; E5 99/99/99; E6 99/100/98; E7 99/99/99
+packet loss per step, orange / white / yellow (reported; the primary reading excludes nothing): E1 1%/1%/1%; E2 1%/1%/1%; E3 1%/0%/1%; E4 1%/1%/1%; E5 1%/2%/2%; E6 2%/1%/2%; E7 1%/1%/1%
+
+=== BLOCK E, people count: the share of quiet seconds (per second, the 0.08-10 Hz motion power summed over the links, under twice the noise)
+  the empty house's band-to-floor ratio per link (orange / white / yellow), median of 8 windows of E4 and E7: 0.870 / 1.053 / 0.923
+  E1 (#6, Room A walking, People 1): quiet-second share per window 0.40
+  E2 (#23, Room A walking, People 1): quiet-second share per window 0.76
+  E3 (#50, Room A walking, People 1): quiet-second share per window 0.02
+  E4 (#2, Empty): quiet-second share per window 1.00, 1.00, 1.00, 1.00
+  E5 (#3, Room A sitting, People 1): quiet-second share per window 1.00
+  E6 (#26, Room A sitting, People 1): quiet-second share per window 1.00
+  E7 (#33, Empty): quiet-second share per window 1.00, 1.00, 0.98, 1.00
+  REGISTERED: two walkers in Room A (E2, 1 windows) against one (E1, 1 windows), fewer quiet seconds = two: AUC 0.000 (pass needs 0.7): FAIL
+     the windows come from one recording per condition, so the AUC compares two single recordings and is read as a description of them (E3)
+  secondary reading (windows with a link above 10 % loss left out; descriptive, no verdict): kept 1 of 1 and 1 of 1; AUC 0.000
+  descriptive: one walker in Room A and one in Room B (E3) against one (E1): AUC 1.000 (no pass mark)
+
+  DESCRIPTIVE, NO RULE: per link, the registered statistics on each scene's 50 s windows (median [lowest, highest]), next to the nobody-home scenes E4 and E7,
+  and how many windows are above the registered cuts: fast above 0.05; J1b-z of block C (z above 5 on the fast or the plain slow statistic); the projection's J1b-z (block A).
+  No pass mark and no count. The plane share is a share of the slow movement's lag-1 covariance: where a scene has no slow movement (nobody home) it is noise and can be negative.
+    orange (TX1, at Room C's door)
+      scene who                              win  fast                    plain slow              projection              plane share              fast>0.05  J1b-z  proj z
+      E1    you walking alone in Room A        1  +0.179 [+0.179, +0.179] +0.546 [+0.546, +0.546] +0.627 [+0.627, +0.627] +0.992 [+0.992, +0.992]      1/1     1/1     1/1
+      E2    both walking in Room A             1  +0.026 [+0.026, +0.026] +0.124 [+0.124, +0.124] +0.384 [+0.384, +0.384] +0.920 [+0.920, +0.920]      0/1     1/1     1/1
+      E3    one walking in A, one in B         1  +0.096 [+0.096, +0.096] +0.353 [+0.353, +0.353] +0.566 [+0.566, +0.566] +0.987 [+0.987, +0.987]      1/1     1/1     1/1
+      E5    both sitting in Room A             1  -0.011 [-0.011, -0.011] -0.079 [-0.079, -0.079] -0.022 [-0.022, -0.022] -0.053 [-0.053, -0.053]      0/1     0/1     0/1
+      E6    one sitting in A, one in B         1  -0.018 [-0.018, -0.018] -0.013 [-0.013, -0.013] +0.079 [+0.079, +0.079] +0.222 [+0.222, +0.222]      0/1     0/1     0/1
+      E4    both out (nobody home)             4  -0.012 [-0.016, -0.007] -0.024 [-0.033, -0.008] -0.038 [-0.052, -0.000] +0.016 [-0.022, +0.176]      0/4     0/4     0/4
+      E7    both out (nobody home)             4  -0.017 [-0.021, -0.012] -0.036 [-0.050, +0.007] -0.017 [-0.065, +0.029] +0.038 [-0.045, +0.238]      0/4     0/4     0/4
+    white (TX2, at Room B's door)
+      scene who                              win  fast                    plain slow              projection              plane share              fast>0.05  J1b-z  proj z
+      E1    you walking alone in Room A        1  +0.070 [+0.070, +0.070] +0.258 [+0.258, +0.258] +0.472 [+0.472, +0.472] +0.974 [+0.974, +0.974]      1/1     1/1     1/1
+      E2    both walking in Room A             1  +0.103 [+0.103, +0.103] +0.420 [+0.420, +0.420] +0.593 [+0.593, +0.593] +0.986 [+0.986, +0.986]      1/1     1/1     1/1
+      E3    one walking in A, one in B         1  +0.268 [+0.268, +0.268] +0.366 [+0.366, +0.366] +0.463 [+0.463, +0.463] +0.989 [+0.989, +0.989]      1/1     1/1     1/1
+      E5    both sitting in Room A             1  -0.010 [-0.010, -0.010] -0.029 [-0.029, -0.029] -0.019 [-0.019, -0.019] -0.577 [-0.577, -0.577]      0/1     0/1     0/1
+      E6    one sitting in A, one in B         1  -0.005 [-0.005, -0.005] -0.018 [-0.018, -0.018] +0.125 [+0.125, +0.125] +0.254 [+0.254, +0.254]      0/1     0/1     0/1
+      E4    both out (nobody home)             4  -0.012 [-0.019, -0.001] -0.037 [-0.051, -0.022] -0.035 [-0.107, -0.009] -0.224 [-0.636, +0.185]      0/4     0/4     0/4
+      E7    both out (nobody home)             4  -0.017 [-0.022, +0.000] -0.044 [-0.069, -0.025] +0.044 [-0.005, +0.098] +0.163 [+0.020, +0.259]      0/4     0/4     0/4
+    yellow (TX3, at Room A's door)
+      scene who                              win  fast                    plain slow              projection              plane share              fast>0.05  J1b-z  proj z
+      E1    you walking alone in Room A        1  +0.372 [+0.372, +0.372] +0.619 [+0.619, +0.619] +0.644 [+0.644, +0.644] +0.996 [+0.996, +0.996]      1/1     1/1     1/1
+      E2    both walking in Room A             1  +0.327 [+0.327, +0.327] +0.460 [+0.460, +0.460] +0.530 [+0.530, +0.530] +0.994 [+0.994, +0.994]      1/1     1/1     1/1
+      E3    one walking in A, one in B         1  +0.534 [+0.534, +0.534] +0.383 [+0.383, +0.383] +0.497 [+0.497, +0.497] +0.993 [+0.993, +0.993]      1/1     1/1     1/1
+      E5    both sitting in Room A             1  -0.026 [-0.026, -0.026] -0.007 [-0.007, -0.007] +0.100 [+0.100, +0.100] +0.486 [+0.486, +0.486]      0/1     0/1     0/1
+      E6    one sitting in A, one in B         1  -0.025 [-0.025, -0.025] -0.027 [-0.027, -0.027] -0.026 [-0.026, -0.026] -0.599 [-0.599, -0.599]      0/1     0/1     0/1
+      E4    both out (nobody home)             4  -0.019 [-0.041, -0.016] -0.016 [-0.019, +0.002] +0.017 [+0.003, +0.037] -0.076 [-0.263, +0.312]      0/4     0/4     0/4
+      E7    both out (nobody home)             4  -0.027 [-0.037, -0.017] -0.035 [-0.045, -0.024] -0.005 [-0.070, +0.037] +0.198 [-0.550, +0.425]      0/4     0/4     0/4
+    per window, the boards above the fast cut | the boards present by J1b-z (block C):
+      E1 (you walking alone in Room A): 60-110 s orange, white, yellow | orange, white, yellow
+      E2 (both walking in Room A): 60-110 s white, yellow | orange, white, yellow
+      E3 (one walking in A, one in B): 10-60 s orange, white, yellow | orange, white, yellow
+      E5 (both sitting in Room A): 60-110 s none | none
+      E6 (one sitting in A, one in B): 60-110 s none | none
+      E4 (both out (nobody home)): 60-110 s none | none; 110-160 s none | none; 160-210 s none | none; 210-260 s none | none
+      E7 (both out (nobody home)): 60-110 s none | none; 110-160 s none | none; 160-210 s none | none; 210-260 s none | none
+
+  SECONDARY (amendment of about 22:35): the slow plane share, two walkers in Room A (E2) against one (E1), a lower share meaning two people; on yellow (Room A's own board), pass needs AUC 0.7; the other boards descriptive
+    yellow: E1 1 windows, median 0.996; E2 1 windows, median 0.994; AUC 1.000 (pass needs 0.7): PASS
+    size: E1's median minus E2's +0.002 = +0.4 x one walker's between-recording spread on yellow (0.005); under about 4 x, two single one-walker recordings differ as much (with no drop they pass about 41 % of the time)
+    the windows come from one recording per condition, so the AUC compares two single recordings and is read as a description of them (E3)
+    descriptive, orange: E1 median 0.992, E2 median 0.920, AUC 1.000
+    descriptive, white: E1 median 0.974, E2 median 0.986, AUC 0.000
+    descriptive, one walker in Room A and one in Room B (E3) against one (E1), yellow: E3 median 0.993, AUC 1.000
+  descriptive: E5 (2 people sitting) silent share P0 1.00; N undefined (P0(1) = 1.00: ln P0(1) is zero); P0(1) 1.00 from 2026-12-21_223210_session.json #3 (1 windows; the same night)
+  descriptive: E6 (2 people sitting) silent share P0 1.00; N undefined (P0(1) = 1.00: ln P0(1) is zero); P0(1) 1.00 from 2026-12-21_223210_session.json #3 (1 windows; the same night)
+
+=== LOSS REDOS (the rule of about 09:20): every original recorded again for loss, next to its redo; the redo is the one scored
+  none
+note: step E1 (#6) lasted 120 s, registered 360 s (dry run)
+note: step E2 (#23) lasted 120 s, registered 360 s (dry run)
+note: step E3 (#50) lasted 60 s, registered 360 s (dry run)
+note: step E5 (#3) lasted 120 s, registered 600 s (dry run)
+note: step E6 (#26) lasted 120 s, registered 600 s (dry run)
+note: E3 (#50): too short for a window from 60 s; read from 10 to 60 s (dry run)
+
+DRY RUN ON OLD DATA. NOT A RESULT.
+exit 0

@@ -1,0 +1,28 @@
+S9.1. ORANGE AND ROOM C (exploratory; plan 558549a)
+
+(a) Does the own board's level follow its RSSI within each mark (across the rounds)?
+  Room A (yellow): pooled within marks, Spearman(deviation, RSSI) +nan over 12 steps; RSSI range -51 to -51 dBm
+     mark 1: levels 0.377, 0.344, 0.367, 0.380 at RSSI -51, -51, -51, -51 (Spearman +nan)
+     mark 2: levels 0.271, 0.279, 0.248, 0.251 at RSSI -51, -51, -51, -51 (Spearman +nan)
+     mark 3: levels 0.040, 0.078, 0.068, 0.046 at RSSI -51, -51, -51, -51 (Spearman +nan)
+  Room B (white): pooled within marks, Spearman(deviation, RSSI) -0.10 over 6 steps; RSSI range -59 to -58 dBm
+     mark 1: levels 0.379, 0.251 at RSSI -59, -58 (Spearman -1.00)
+     mark 2: levels 0.250, 0.319 at RSSI -59, -58 (Spearman +1.00)
+     mark 3: levels 0.144, 0.196 at RSSI -59, -58 (Spearman +1.00)
+  Room C (orange): pooled within marks, Spearman(deviation, RSSI) -0.69 over 12 steps; RSSI range -78 to -68 dBm
+     mark 1: levels 0.380, 0.589, 0.381, 0.545 at RSSI -68, -71, -70, -72 (Spearman -0.80)
+     mark 2: levels 0.188, 0.507, 0.596, 0.379 at RSSI -69, -77, -78, -77 (Spearman -0.95)
+     mark 3: levels 0.071, 0.161, 0.169, 0.096 at RSSI -70, -75, -76, -77 (Spearman -0.40)
+
+(b) Corrections with no number fitted on tonight (P0 = -69 dBm from 21 December). Form A (planned): dB(r) + 10 log10(1 + 10^((P0 - P)/10)). Form B (POST HOC, chosen after S8g's sign): dB(r) + P + 10 log10(1 + 10^((P0 - P)/10))
+  uncorrected, dB of m: DM (a) A rho -0.95 (p 0.0001); B rho -0.84 (p 0.0329); C rho -0.77 (p 0.0035) | DM (b) leave one round out 20/30 (0.67): A 12/12, B 1/6, C 7/12
+  form A (noise floor): DM (a) A rho -0.95 (p 0.0001); B rho -0.72 (p 0.0899); C rho -0.44 (p 0.0795) | DM (b) leave one round out 20/30 (0.67): A 12/12, B 1/6, C 7/12
+  form B (direct path only; POST HOC): DM (a) A rho -0.95 (p 0.0001); B rho -0.84 (p 0.0329); C rho -0.86 (p 0.0008) | DM (b) leave one round out 21/30 (0.70): A 12/12, B 1/6, C 8/12
+
+(c) Door uses: one visit = a run of consecutive recorded steps in one room. Shift = own board's RSSI over the first later step elsewhere minus over the last earlier step elsewhere
+  orange (Room C): 11 visits; |shift| median 5.0 dB, largest 19.0 dB; visits with |shift| > 3 dB: 6/11; SD of its per-minute RSSI in 5 visit-free stretches of 3+ minutes (113 minutes): 2.07 dB
+     shifts: DM1_C3+DM1_C1 -6; DM1_C2 +1; DM2_C1 -5; DM2_C3 -3; DM2_C2 -2; DM3_C3 +16; DM3_C1 -19; DM3_C2 +9; DM4_C1 +2; DM4_C3+DM4_C2 -6; DW_C_long+DW_C_short +3
+  white (Room B): 3 visits; |shift| median 0.0 dB, largest 0.0 dB; visits with |shift| > 3 dB: 0/3; SD of its per-minute RSSI in 4 visit-free stretches of 3+ minutes (133 minutes): 0.29 dB
+     shifts: DM1_B2+DM1_B3+DM1_B1 +0; DM2_B2+DM2_B1+DM2_B3 +0; PM_sit+PM_lie +0
+  yellow (Room A): 11 visits; |shift| median 0.0 dB, largest 1.0 dB; visits with |shift| > 3 dB: 0/11; SD of its per-minute RSSI in 6 visit-free stretches of 3+ minutes (75 minutes): 2.64 dB
+     shifts: DM1_A1+DM1_A3 +1; DM1_A2 +0; DM2_A3 +0; DM2_A2 +0; DM2_A1 +0; DM3_A3 +0; DM3_A1 +0; DM3_A2 +0; DM4_A2 +0; DM4_A1+DM4_A3 +0; DW_A_long+DW_A_short +0

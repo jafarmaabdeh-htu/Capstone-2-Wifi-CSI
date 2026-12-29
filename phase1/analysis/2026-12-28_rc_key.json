@@ -1,0 +1,104 @@
+{
+ "description": "The blind export's key: serial -> recording. The scorer never opens this file; it is committed with the truth join.",
+ "sessions": [
+  "phase1/data/2026-12-28_053714_session.json"
+ ],
+ "trials": {
+  "3": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 3,
+   "plan_step": "BT_01",
+   "takes": 1
+  },
+  "2": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 4,
+   "plan_step": "BT_02",
+   "takes": 1
+  },
+  "14": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 6,
+   "plan_step": "BT_03",
+   "takes": 1
+  },
+  "1": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 8,
+   "plan_step": "BT_04",
+   "takes": 1
+  },
+  "7": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 9,
+   "plan_step": "BT_05",
+   "takes": 1
+  },
+  "11": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 11,
+   "plan_step": "BT_06",
+   "takes": 1
+  },
+  "9": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 12,
+   "plan_step": "BT_07",
+   "takes": 1
+  },
+  "10": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 13,
+   "plan_step": "BT_08",
+   "takes": 1
+  },
+  "8": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 14,
+   "plan_step": "BT_09",
+   "takes": 1
+  },
+  "4": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 16,
+   "plan_step": "BT_10",
+   "takes": 1
+  },
+  "6": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 17,
+   "plan_step": "BT_11",
+   "takes": 1
+  },
+  "5": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 18,
+   "plan_step": "BT_12",
+   "takes": 1
+  },
+  "13": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 19,
+   "plan_step": "BT_13",
+   "takes": 1
+  },
+  "12": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 20,
+   "plan_step": "BT_14",
+   "takes": 1
+  }
+ },
+ "given": {
+  "main 2": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 1,
+   "takes": 1
+  },
+  "SW_A": {
+   "session": "phase1/data/2026-12-28_053714_session.json",
+   "segment": 2,
+   "takes": 1
+  }
+ }
+}

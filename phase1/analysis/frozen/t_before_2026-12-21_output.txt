@@ -1,0 +1,15 @@
+21 DECEMBER, RE-READ WITH TONIGHT'S FROZEN CODE (the 'before' of DM and DH)
+  Room A circles (0.5 / 1.75 / 3.70 m): fast +0.578 / +0.535 / +0.069 | 10 s chunk median +0.674 / +0.581 / +0.135 | F_p +0.544 / +0.510 / +0.046
+  Room A standing, own slow (two rounds): +0.306,+0.769 / +0.829,+0.631 / +0.574,+0.324
+    fast: Spearman with distance -1.00; ordered True
+    fp: Spearman with distance -1.00; ordered True
+  Room B circles (0.5 / 1.75 / 3.70 m): fast +0.319 / +0.409 / +0.205 | 10 s chunk median +0.398 / +0.473 / +0.274 | F_p +0.242 / +0.362 / +0.126
+  Room B standing, own slow (two rounds): +0.713,+0.581 / +0.782,+0.677 / +0.438,+0.504
+    fast: Spearman with distance -0.50; ordered False
+    fp: Spearman with distance -0.50; ordered False
+  Room C circles (0.5 / 1.75 / 3.70 m): fast +0.471 / +0.238 / +0.144 | 10 s chunk median +0.532 / +0.276 / +0.210 | F_p +0.460 / +0.236 / +0.170
+  Room C standing, own slow (two rounds): +0.687,+0.673 / +0.029,+0.427 / +0.549,+0.527
+    fast: Spearman with distance -1.00; ordered True
+    fp: Spearman with distance -1.00; ordered True
+  F_p against the fast level over the 9 circles: Spearman +0.98
+  written: phase1/analysis/frozen/t_before_2026-12-21.json
