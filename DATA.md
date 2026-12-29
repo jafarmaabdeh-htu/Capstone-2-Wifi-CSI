@@ -50,16 +50,27 @@ cd phase1/data && shasum -a 256 -c SHA256SUMS
 The last command checks every file against the original. Without the tool, download the files from the release page in a
 browser. On Windows, 7-Zip opens `.bz2` files.
 
-## Exports made from the recordings
+## Ready for models
 
-Both are in the same release. Unpack them from the folder of this repository with `tar -xf <file>`; they go to
-`phase1/export/`.
+[`model_data/`](model_data/README.md) has every labelled step of every session in one form: a table of the corrected
+labels, a table of the values the models use, a loader, and an example that runs the project's models. It works without
+any download.
 
-- **`phase1_export_npz.tar`**: the four sessions of 20 December as NumPy files, one per step. `docs/data_format.md`
-  describes them. `tools/export_session.py` makes the same files from any recording.
-- **`phase1_export_blind.tar.bz2`**: the blind trials of 27 and 28 December exactly as the scorers read them, without
-  their truth, and the two keys that were joined afterwards. They were made by
-  `phase1/analysis/2026-12-26_blind_export.py` and `phase1/analysis/2026-12-27_roomA_export.py`.
+The packets of the steps are NumPy files in the same release, one file per step. `python model_data/download.py` gets
+them. They go to `phase1/export/`, and `docs/data_format.md` describes them.
+
+| File in the release | What it holds |
+|---|---|
+| `phase1_export_npz.tar` | The four sessions of 20 December |
+| `phase1_export_npz_2026-12-21.tar` | Session 3 |
+| `phase1_export_npz_2026-12-24.tar` | Session 4 |
+| `phase1_export_npz_2026-12-27.tar` | Session 5, the first registered blind test |
+| `phase1_export_npz_2026-12-28.tar` | Session 6, the second registered blind test |
+| `phase1_export_npz_unlabelled.tar` | The three recordings without labelled steps, each as one file |
+| `phase1_export_blind.tar.bz2` | The blind trials of 27 and 28 December exactly as the scorers read them, without their truth, and the two keys that were joined afterwards |
+
+`tools/export_session.py` makes the NumPy files from any raw recording. The blind files were made by
+`phase1/analysis/2026-12-26_blind_export.py` and `phase1/analysis/2026-12-27_roomA_export.py`.
 
 ## Public datasets by other authors
 

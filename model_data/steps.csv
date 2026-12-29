@@ -1,0 +1,193 @@
+session,session_no,step,plan_step,state,room,people,movement,mark,distance_m,distance_class,use,trial,round,from_s,to_s,links,note,file
+2026-12-20_003531_session,,1,,empty,none,0,,,,,excluded,,,0,312.1,1 2 3,deleted together with the walks of this session,2026-12-20_003531_session/seg001_baseline.npz
+2026-12-20_003531_session,,2,,walking,Room A,1,walking around the room,,,,excluded,,,0,108.6,1 2 3,deleted after recording: the walk back to the computer is inside,2026-12-20_003531_session/seg002_teach.npz
+2026-12-20_003531_session,,3,,walking,Room A,1,walking around the room,,,,excluded,,,0,94.7,1 2 3,deleted after recording: the walk back to the computer is inside,2026-12-20_003531_session/seg003_teach.npz
+2026-12-20_003531_session,,4,,empty,none,0,,,,,excluded,,,0,355.0,1 2 3,deleted together with the walks of this session,2026-12-20_003531_session/seg004_baseline.npz
+2026-12-20_003531_session,,5,,walking,Room A,1,walking around the room,,,,excluded,,,0,187.4,1 2 3,deleted after recording: the walk back to the computer is inside,2026-12-20_003531_session/seg005_teach.npz
+2026-12-20_003531_session,,6,,walking,Room A,1,walking around the room,,,,excluded,,,0,150.7,1 2 3,deleted after recording: the walk back to the computer is inside,2026-12-20_003531_session/seg006_teach.npz
+2026-12-20_003531_session,,7,,walking,Room B,1,walking around the room,,,,excluded,,,0,139.1,1 2 3,deleted after recording: the walk back to the computer is inside,2026-12-20_003531_session/seg007_teach.npz
+2026-12-20_013941_session,1,1,,empty,none,0,,,,,open,,,0.0,300.2,1 2 3,person one floor up,2026-12-20_013941_session/seg001_baseline.npz
+2026-12-20_013941_session,1,2,,walking,Room A,1,walking around the room,,,,open,,,0.0,180.2,1 2 3,,2026-12-20_013941_session/seg002_teach.npz
+2026-12-20_013941_session,1,3,,walking,Room A,1,walking around the room,,,,excluded,,,0.0,120.0,1 2 3,one-off test with the yellow board moved into Room A,2026-12-20_013941_session/seg003_teach.npz
+2026-12-20_020702_session,1,1,,empty,none,0,,,,,excluded,,,0.0,300.1,1 2 3,recorded again as step 2,2026-12-20_020702_session/seg001_baseline.npz
+2026-12-20_020702_session,1,2,,empty,none,0,,,,,open,,,0.0,300.2,1 2 3,person one floor up,2026-12-20_020702_session/seg002_baseline.npz
+2026-12-20_020702_session,1,3,,walking,Room A,1,walking around the room,,,,open,,,0.0,180.1,1 2 3,,2026-12-20_020702_session/seg003_teach.npz
+2026-12-20_020702_session,1,4,,walking,Room B,1,walking around the room,,,,open,,,4.0,180.2,1 2 3,,2026-12-20_020702_session/seg004_teach.npz
+2026-12-20_020702_session,1,5,,walking,Room C,1,walking around the room,,,,open,,,8.0,180.0,1 2 3,,2026-12-20_020702_session/seg005_teach.npz
+2026-12-20_020702_session,1,6,,walking,Hallway,1,walking along the hallway,,,,open,,,2.0,180.1,1 2 3,,2026-12-20_020702_session/seg006_teach.npz
+2026-12-20_020702_session,1,7,,walking,Hallway,1,walking along the hallway,,,,open,,,8.0,180.0,1 2 3,,2026-12-20_020702_session/seg007_teach.npz
+2026-12-20_020702_session,1,8,,walking,Room C,1,walking around the room,,,,open,,,0.0,180.1,1 2 3,,2026-12-20_020702_session/seg008_teach.npz
+2026-12-20_020702_session,1,9,,walking,Room A,1,walking around the room,,,,open,,,0.0,180.2,1 2 3,,2026-12-20_020702_session/seg009_teach.npz
+2026-12-20_020702_session,1,10,,walking,Room B,1,walking around the room,,,,open,,,1.0,180.2,1 2 3,,2026-12-20_020702_session/seg010_teach.npz
+2026-12-20_222340_session,2,1,,empty,none,0,,,,,open,,,0.0,300.0,1 2 3,person one floor up,2026-12-20_222340_session/seg001_baseline.npz
+2026-12-20_222340_session,2,2,,walking,Room B,1,walking around the room,,,,blind,1,,0.0,60.1,1 2 3,,2026-12-20_222340_session/seg002_test.npz
+2026-12-20_222340_session,2,3,,walking,Hallway,1,walking along the hallway,,,,blind,2,,2.0,60.2,1 2 3,,2026-12-20_222340_session/seg003_test.npz
+2026-12-20_222340_session,2,4,,walking,Room C,1,walking around the room,,,,blind,3,,0.0,60.1,1 2 3,,2026-12-20_222340_session/seg004_test.npz
+2026-12-20_222340_session,2,5,,walking,Room A,1,walking around the room,,,,blind,4,,0.0,60.2,1 2 3,,2026-12-20_222340_session/seg005_test.npz
+2026-12-20_222340_session,2,6,,walking,Room C,1,walking around the room,,,,blind,5,,0.0,60.1,1 2 3,,2026-12-20_222340_session/seg006_test.npz
+2026-12-20_222340_session,2,7,,walking,Room B,1,walking around the room,,,,blind,6,,0.0,60.2,1 2 3,,2026-12-20_222340_session/seg007_test.npz
+2026-12-20_222340_session,2,8,,walking,Hallway,1,walking along the hallway,,,,blind,7,,0.0,60.1,1 2 3,,2026-12-20_222340_session/seg008_test.npz
+2026-12-20_222340_session,2,9,,empty,none,0,,,,,blind,8,,0.0,52.1,1 2 3,"person one floor up; radio interference, TX1 and TX2 lost 7 to 23 % of their packets",2026-12-20_222340_session/seg009_test.npz
+2026-12-20_222340_session,2,10,,empty,none,0,,,,,blind,9,,0.0,60.1,1 2 3,"person one floor up; radio interference, TX1 and TX2 lost 7 to 23 % of their packets",2026-12-20_222340_session/seg010_test.npz
+2026-12-20_222340_session,2,11,,walking,Room A,1,walking around the room,,,,blind,10,,0.0,60.2,1 2 3,,2026-12-20_222340_session/seg011_test.npz
+2026-12-20_222340_session,2,12,,walking,Room B,1,walking around the room,,,,blind,11,,0.0,60.2,1 2 3,,2026-12-20_222340_session/seg012_test.npz
+2026-12-20_222340_session,2,13,,walking,Room A,1,walking around the room,,,,blind,12,,0.0,60.0,1 2 3,,2026-12-20_222340_session/seg013_test.npz
+2026-12-20_222340_session,2,14,,walking,Hallway,1,walking along the hallway,,,,blind,13,,4.0,60.1,1 2 3,,2026-12-20_222340_session/seg014_test.npz
+2026-12-20_222340_session,2,15,,walking,Room C,1,walking around the room,,,,blind,14,,0.0,60.1,1 2 3,,2026-12-20_222340_session/seg015_test.npz
+2026-12-20_222340_session,2,16,,empty,none,0,,,,,blind,15,,0.0,60.1,1 2 3,person one floor up,2026-12-20_222340_session/seg016_test.npz
+2026-12-21_223210_session,3,1,,empty,none,0,,,,,open,,,0.0,300.1,1 2 3,person one floor up,2026-12-21_223210_session/seg001_baseline.npz
+2026-12-21_223210_session,3,2,,empty,none,0,,,,,open,,,0.0,300.0,1 2 3,person one floor up,2026-12-21_223210_session/seg002_test.npz
+2026-12-21_223210_session,3,3,,sitting,Room A,1,sitting on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg003_teach.npz
+2026-12-21_223210_session,3,4,,standing,Room C,1,standing still,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg004_teach.npz
+2026-12-21_223210_session,3,5,,lying,Room B,1,lying on the bed,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg005_teach.npz
+2026-12-21_223210_session,3,6,,walking,Room A,1,walking around the room,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg006_teach.npz
+2026-12-21_223210_session,3,7,,sitting,Room B,1,sitting on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg007_teach.npz
+2026-12-21_223210_session,3,8,,lying,Room C,1,lying on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg008_teach.npz
+2026-12-21_223210_session,3,9,,standing,Room A,1,standing still,,,,excluded,,,0.0,120.1,1 2 3,"recorded again as step 29: strong movement during the step, cause not known",2026-12-21_223210_session/seg009_teach.npz
+2026-12-21_223210_session,3,10,,walking,Room B,1,walking around the room,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg010_teach.npz
+2026-12-21_223210_session,3,11,,sitting,Room C,1,sitting on the bed,,,,open,,,3.0,120.2,1 2 3,,2026-12-21_223210_session/seg011_teach.npz
+2026-12-21_223210_session,3,12,,lying,Room A,1,lying on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg012_teach.npz
+2026-12-21_223210_session,3,13,,standing,Room B,1,standing still,,,,excluded,,,0.0,120.0,1 2 3,"recorded again as step 30: strong movement during the step, cause not known",2026-12-21_223210_session/seg013_teach.npz
+2026-12-21_223210_session,3,14,,walking,Room C,1,walking around the room,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg014_teach.npz
+2026-12-21_223210_session,3,15,,walking,Hallway,1,walking along the hallway,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg015_teach.npz
+2026-12-21_223210_session,3,16,,lying,Room B,1,lying on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg016_teach.npz
+2026-12-21_223210_session,3,17,,standing,Room A,1,standing still,,,,excluded,,,0.0,120.0,1 2 3,"recorded again as step 31: strong movement during the step, cause not known",2026-12-21_223210_session/seg017_teach.npz
+2026-12-21_223210_session,3,18,,walking,Room C,1,walking around the room,,,,excluded,,,0.0,120.0,1 2 3,recorded again as step 32: packet loss,2026-12-21_223210_session/seg018_teach.npz
+2026-12-21_223210_session,3,19,,sitting,Room B,1,sitting on the bed,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg019_teach.npz
+2026-12-21_223210_session,3,20,,standing,Room C,1,standing still,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg020_teach.npz
+2026-12-21_223210_session,3,21,,lying,Room A,1,lying on the bed,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg021_teach.npz
+2026-12-21_223210_session,3,22,,sitting,Room C,1,sitting on the bed,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg022_teach.npz
+2026-12-21_223210_session,3,23,,walking,Room A,1,walking around the room,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg023_teach.npz
+2026-12-21_223210_session,3,24,,standing,Room B,1,standing still,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg024_teach.npz
+2026-12-21_223210_session,3,25,,lying,Room C,1,lying on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg025_teach.npz
+2026-12-21_223210_session,3,26,,sitting,Room A,1,sitting on the bed,,,,open,,,0.0,120.1,1 2 3,,2026-12-21_223210_session/seg026_teach.npz
+2026-12-21_223210_session,3,27,,walking,Room B,1,walking around the room,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg027_teach.npz
+2026-12-21_223210_session,3,28,,walking,Hallway,1,walking along the hallway,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg028_teach.npz
+2026-12-21_223210_session,3,29,,standing,Room A,1,standing still,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg029_teach.npz
+2026-12-21_223210_session,3,30,,standing,Room B,1,standing still,,,,open,,,0.0,120.2,1 2 3,,2026-12-21_223210_session/seg030_teach.npz
+2026-12-21_223210_session,3,31,,standing,Room A,1,standing still,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg031_teach.npz
+2026-12-21_223210_session,3,32,,walking,Room C,1,walking around the room,,,,open,,,0.0,120.0,1 2 3,,2026-12-21_223210_session/seg032_teach.npz
+2026-12-21_223210_session,3,33,,empty,none,0,,,,,open,,,0.0,300.0,1 2 3,person one floor up,2026-12-21_223210_session/seg033_test.npz
+2026-12-21_223210_session,3,34,,standing,Room A,1,standing still on the mark,A1,0.5,very close,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg034_teach.npz
+2026-12-21_223210_session,3,35,,standing,Room C,1,standing still on the mark,C3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-21_223210_session/seg035_teach.npz
+2026-12-21_223210_session,3,36,,standing,Room B,1,standing still on the mark,B2,1.75,close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg036_teach.npz
+2026-12-21_223210_session,3,38,,standing,Entrance,1,standing still on the mark,E1,0.5,very close,open,,,0.0,60.0,1 2 3,,2026-12-21_223210_session/seg038_teach.npz
+2026-12-21_223210_session,3,39,,standing,Room C,1,standing still on the mark,C1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg039_teach.npz
+2026-12-21_223210_session,3,40,,standing,Room A,1,standing still on the mark,A3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg040_teach.npz
+2026-12-21_223210_session,3,41,,standing,Room B,1,standing still on the mark,B1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg041_teach.npz
+2026-12-21_223210_session,3,42,,standing,Room C,1,standing still on the mark,C2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-21_223210_session/seg042_teach.npz
+2026-12-21_223210_session,3,43,,standing,Entrance,1,standing still on the mark,E2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-21_223210_session/seg043_teach.npz
+2026-12-21_223210_session,3,44,,standing,Room A,1,standing still on the mark,A2,1.75,close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg044_teach.npz
+2026-12-21_223210_session,3,45,,standing,Room B,1,standing still on the mark,B3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg045_teach.npz
+2026-12-21_223210_session,3,46,,walking,Room C,1,small circle on the mark,C2,1.75,close,open,,,0.0,60.1,1 2 3,"recorded as standing, corrected",2026-12-21_223210_session/seg046_teach.npz
+2026-12-21_223210_session,3,47,,walking,Room A,1,small circle on the mark,A1,0.5,very close,open,,,0.0,60.1,1 2 3,"recorded as standing, corrected",2026-12-21_223210_session/seg047_teach.npz
+2026-12-21_223210_session,3,48,,walking,Room B,1,small circle on the mark,B3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg048_teach.npz
+2026-12-21_223210_session,3,49,,walking,Room C,1,small circle on the mark,C1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg049_teach.npz
+2026-12-21_223210_session,3,50,,walking,Room A,1,small circle on the mark,A2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg050_teach.npz
+2026-12-21_223210_session,3,51,,walking,Room B,1,small circle on the mark,B1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg051_teach.npz
+2026-12-21_223210_session,3,52,,walking,Room C,1,small circle on the mark,C3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg052_teach.npz
+2026-12-21_223210_session,3,53,,walking,Room A,1,small circle on the mark,A3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg053_teach.npz
+2026-12-21_223210_session,3,54,,walking,Room B,1,small circle on the mark,B2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg054_teach.npz
+2026-12-21_223210_session,3,55,,standing,Room B,1,standing still on the mark,B2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg055_teach.npz
+2026-12-21_223210_session,3,56,,standing,Room C,1,standing still on the mark,C1,0.5,very close,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg056_teach.npz
+2026-12-21_223210_session,3,57,,standing,Room A,1,standing still on the mark,A1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg057_teach.npz
+2026-12-21_223210_session,3,58,,standing,Entrance,1,standing still on the mark,E1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg058_teach.npz
+2026-12-21_223210_session,3,59,,standing,Room C,1,standing still on the mark,C3,3.7,far,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg059_teach.npz
+2026-12-21_223210_session,3,60,,standing,Room A,1,standing still on the mark,A3,3.7,far,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg060_teach.npz
+2026-12-21_223210_session,3,61,,standing,Room C,1,standing still on the mark,C2,1.75,close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg061_teach.npz
+2026-12-21_223210_session,3,62,,standing,Room B,1,standing still on the mark,B1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg062_teach.npz
+2026-12-21_223210_session,3,63,,standing,Room A,1,standing still on the mark,A2,1.75,close,open,,,0.0,60.2,1 2 3,,2026-12-21_223210_session/seg063_teach.npz
+2026-12-21_223210_session,3,64,,standing,Entrance,1,standing still on the mark,E2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-21_223210_session/seg064_teach.npz
+2026-12-21_223210_session,3,65,,standing,Room B,1,standing still on the mark,B3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-21_223210_session/seg065_teach.npz
+2026-12-24_205425_session,4,1,main 2,empty,none,0,,,,,open,,,0.0,600.0,1 2 3,person out of the building,2026-12-24_205425_session/seg001_baseline.npz
+2026-12-24_205425_session,4,2,DM1_A1,walking,Room A,1,side steps on the mark,A1,0.5,very close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg002_teach.npz
+2026-12-24_205425_session,4,3,DM1_A3,walking,Room A,1,side steps on the mark,A3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg003_teach.npz
+2026-12-24_205425_session,4,4,DM1_C3,walking,Room C,1,side steps on the mark,C3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg004_teach.npz
+2026-12-24_205425_session,4,5,DM1_C1,walking,Room C,1,side steps on the mark,C1,0.5,very close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg005_teach.npz
+2026-12-24_205425_session,4,6,DM1_A2,walking,Room A,1,side steps on the mark,A2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg006_teach.npz
+2026-12-24_205425_session,4,7,DM1_C2,walking,Room C,1,side steps on the mark,C2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg007_teach.npz
+2026-12-24_205425_session,4,8,DM1_B2,walking,Room B,1,side steps on the mark,B2,1.75,close,open,,,0.0,60.2,1 2 3,,2026-12-24_205425_session/seg008_teach.npz
+2026-12-24_205425_session,4,9,DM1_B3,walking,Room B,1,side steps on the mark,B3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg009_teach.npz
+2026-12-24_205425_session,4,10,DM1_B1,walking,Room B,1,side steps on the mark,B1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-24_205425_session/seg010_teach.npz
+2026-12-24_205425_session,4,11,DM2_A3,walking,Room A,1,side steps on the mark,A3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg011_teach.npz
+2026-12-24_205425_session,4,12,DM2_C1,walking,Room C,1,side steps on the mark,C1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-24_205425_session/seg012_teach.npz
+2026-12-24_205425_session,4,13,DM2_A2,walking,Room A,1,side steps on the mark,A2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg013_teach.npz
+2026-12-24_205425_session,4,14,DM2_C3,walking,Room C,1,side steps on the mark,C3,3.7,far,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg014_teach.npz
+2026-12-24_205425_session,4,15,DM2_A1,walking,Room A,1,side steps on the mark,A1,0.5,very close,open,,,0.0,60.2,1 2 3,,2026-12-24_205425_session/seg015_teach.npz
+2026-12-24_205425_session,4,16,DM2_C2,walking,Room C,1,side steps on the mark,C2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg016_teach.npz
+2026-12-24_205425_session,4,17,DM2_B2,walking,Room B,1,side steps on the mark,B2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg017_teach.npz
+2026-12-24_205425_session,4,18,DM2_B1,walking,Room B,1,side steps on the mark,B1,0.5,very close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg018_teach.npz
+2026-12-24_205425_session,4,19,DM2_B3,walking,Room B,1,side steps on the mark,B3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg019_teach.npz
+2026-12-24_205425_session,4,20,DM_E1,empty,none,0,,,,,open,,,0.0,120.2,1 2 3,person out of the building,2026-12-24_205425_session/seg020_test.npz
+2026-12-24_205425_session,4,21,DM3_C3,walking,Room C,1,side steps on the mark,C3,3.7,far,open,,,0.0,60.2,1 2 3,,2026-12-24_205425_session/seg021_teach.npz
+2026-12-24_205425_session,4,22,DM3_A3,walking,Room A,1,side steps on the mark,A3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg022_teach.npz
+2026-12-24_205425_session,4,23,DM3_C1,walking,Room C,1,side steps on the mark,C1,0.5,very close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg023_teach.npz
+2026-12-24_205425_session,4,24,DM3_A1,walking,Room A,1,side steps on the mark,A1,0.5,very close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg024_teach.npz
+2026-12-24_205425_session,4,25,DM3_C2,walking,Room C,1,side steps on the mark,C2,1.75,close,open,,,0.0,60.2,1 2 3,,2026-12-24_205425_session/seg025_teach.npz
+2026-12-24_205425_session,4,26,DM3_A2,walking,Room A,1,side steps on the mark,A2,1.75,close,open,,,0.0,60.1,1 2 3,,2026-12-24_205425_session/seg026_teach.npz
+2026-12-24_205425_session,4,27,DM4_C1,walking,Room C,1,side steps on the mark,C1,0.5,very close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg027_teach.npz
+2026-12-24_205425_session,4,27,DM4_C1,standing,Room C,1,standing still on the mark,C1,0.5,very close,open,,,60.0,120.2,1 2 3,,2026-12-24_205425_session/seg027_teach.npz
+2026-12-24_205425_session,4,28,DM4_A2,walking,Room A,1,side steps on the mark,A2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg028_teach.npz
+2026-12-24_205425_session,4,28,DM4_A2,standing,Room A,1,standing still on the mark,A2,1.75,close,open,,,60.0,120.2,1 2 3,,2026-12-24_205425_session/seg028_teach.npz
+2026-12-24_205425_session,4,29,DM4_C3,walking,Room C,1,side steps on the mark,C3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg029_teach.npz
+2026-12-24_205425_session,4,29,DM4_C3,standing,Room C,1,standing still on the mark,C3,3.7,far,open,,,60.0,120.0,1 2 3,,2026-12-24_205425_session/seg029_teach.npz
+2026-12-24_205425_session,4,30,DM4_C2,walking,Room C,1,side steps on the mark,C2,1.75,close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg030_teach.npz
+2026-12-24_205425_session,4,30,DM4_C2,standing,Room C,1,standing still on the mark,C2,1.75,close,open,,,60.0,120.0,1 2 3,,2026-12-24_205425_session/seg030_teach.npz
+2026-12-24_205425_session,4,31,DM4_A1,walking,Room A,1,side steps on the mark,A1,0.5,very close,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg031_teach.npz
+2026-12-24_205425_session,4,31,DM4_A1,standing,Room A,1,standing still on the mark,A1,0.5,very close,open,,,60.0,120.2,1 2 3,,2026-12-24_205425_session/seg031_teach.npz
+2026-12-24_205425_session,4,32,DM4_A3,walking,Room A,1,side steps on the mark,A3,3.7,far,open,,,0.0,60.0,1 2 3,,2026-12-24_205425_session/seg032_teach.npz
+2026-12-24_205425_session,4,32,DM4_A3,standing,Room A,1,standing still on the mark,A3,3.7,far,open,,,60.0,120.0,1 2 3,,2026-12-24_205425_session/seg032_teach.npz
+2026-12-24_205425_session,4,33,DM_E2,empty,none,0,,,,,open,,,0.0,120.1,1 2 3,person out of the building,2026-12-24_205425_session/seg033_test.npz
+2026-12-24_205425_session,4,34,DW_A_long,walking,Room A,1,"walks between marks 1 and 3, with pauses",A3,,,open,,,0.0,120.2,1 2 3,0.5 to 3.7 m from the door board,2026-12-24_205425_session/seg034_teach.npz
+2026-12-24_205425_session,4,35,DW_A_short,walking,Room A,1,"walks between marks 1 and 2, with pauses",A2,,,open,,,0.0,120.1,1 2 3,0.5 to 1.75 m from the door board,2026-12-24_205425_session/seg035_teach.npz
+2026-12-24_205425_session,4,36,DW_C_long,walking,Room C,1,"walks between marks 1 and 3, with pauses",C3,,,open,,,0.0,120.0,1 2 3,0.5 to 3.7 m from the door board,2026-12-24_205425_session/seg036_teach.npz
+2026-12-24_205425_session,4,37,DW_C_short,walking,Room C,1,"walks between marks 1 and 2, with pauses",C2,,,open,,,0.0,120.1,1 2 3,0.5 to 1.75 m from the door board,2026-12-24_205425_session/seg037_teach.npz
+2026-12-24_205425_session,4,38,PM_sit,sitting,Room B,1,"sitting on the bed, a small movement every 20 s from 30 s on",,,,open,,,0.0,420.2,1 2 3,,2026-12-24_205425_session/seg038_teach.npz
+2026-12-24_205425_session,4,39,PM_lie,lying,Room B,1,"lying on the bed, a small movement every 20 s from 30 s on",,,,open,,,0.0,420.2,1 2 3,,2026-12-24_205425_session/seg039_teach.npz
+2026-12-24_205425_session,4,40,PM_E,empty,none,0,,,,,open,,,0.0,300.1,1 2 3,person out of the building,2026-12-24_205425_session/seg040_test.npz
+2026-12-27_084520_session,5,3,main 2,empty,none,0,,,,,open,,,0.0,600.0,3,person out of the building,2026-12-27_084520_session/seg003_baseline.npz
+2026-12-27_084520_session,5,4,SW_A,walking,Room A,1,"walks between marks 1 and 3, with pauses",A3,,,open,,,0.0,120.0,3,0.5 to 3.7 m from the door board,2026-12-27_084520_session/seg004_teach.npz
+2026-12-27_084520_session,5,5,BT_01,walking,Room A,1,side steps on the mark,A2,1.75,close,blind,1,1,0.0,120.0,3,,2026-12-27_084520_session/seg005_test.npz
+2026-12-27_084520_session,5,6,BT_02,standing,Room A,1,standing still on the mark,A2,1.75,close,blind,2,1,0.0,120.2,3,,2026-12-27_084520_session/seg006_test.npz
+2026-12-27_084520_session,5,7,BT_03,empty,none,0,,,,,blind,3,1,0.0,120.2,3,person out of the building,2026-12-27_084520_session/seg007_test.npz
+2026-12-27_084520_session,5,8,BT_04,lying,Room A,1,lying on the bed,,,,blind,4,1,0.0,120.0,3,,2026-12-27_084520_session/seg008_test.npz
+2026-12-27_084520_session,5,9,BT_05,walking,Room A,1,side steps on the mark,A3,3.7,far,blind,5,1,0.0,120.1,3,,2026-12-27_084520_session/seg009_test.npz
+2026-12-27_084520_session,5,10,BT_06,sitting,Room A,1,sitting on the bed,,,,blind,6,1,0.0,120.1,3,,2026-12-27_084520_session/seg010_test.npz
+2026-12-27_084520_session,5,12,BT_07,walking,Room A,1,side steps on the mark,A1,0.5,very close,blind,7,1,0.0,120.1,3,,2026-12-27_084520_session/seg012_test.npz
+2026-12-27_084520_session,5,13,BT_08,sitting,Room A,1,sitting on the bed,,,,blind,8,2,0.0,120.2,3,,2026-12-27_084520_session/seg013_test.npz
+2026-12-27_084520_session,5,14,BT_09,walking,Room A,1,side steps on the mark,A3,3.7,far,blind,9,2,0.0,120.0,3,,2026-12-27_084520_session/seg014_test.npz
+2026-12-27_084520_session,5,15,BT_10,lying,Room A,1,lying on the bed,,,,blind,10,2,0.0,120.2,3,,2026-12-27_084520_session/seg015_test.npz
+2026-12-27_084520_session,5,17,BT_11,walking,Room A,1,side steps on the mark,A1,0.5,very close,blind,11,2,0.0,120.0,3,,2026-12-27_084520_session/seg017_test.npz
+2026-12-27_084520_session,5,18,BT_12,standing,Room A,1,standing still on the mark,A2,1.75,close,blind,12,2,0.0,120.1,3,,2026-12-27_084520_session/seg018_test.npz
+2026-12-27_084520_session,5,20,BT_13,walking,Room A,1,side steps on the mark,A2,1.75,close,blind,13,2,0.0,120.2,3,,2026-12-27_084520_session/seg020_test.npz
+2026-12-27_084520_session,5,21,BT_14,empty,none,0,,,,,blind,14,2,0.0,120.0,3,person out of the building,2026-12-27_084520_session/seg021_test.npz
+2026-12-27_084520_session,5,23,BT_15,walking,Room A,1,side steps on the mark,A1,0.5,very close,blind,15,3,0.0,120.1,3,,2026-12-27_084520_session/seg023_test.npz
+2026-12-27_084520_session,5,24,BT_16,lying,Room A,1,lying on the bed,,,,blind,16,3,0.0,120.1,3,,2026-12-27_084520_session/seg024_test.npz
+2026-12-27_084520_session,5,25,BT_17,walking,Room A,1,side steps on the mark,A3,3.7,far,blind,17,3,0.0,120.1,3,,2026-12-27_084520_session/seg025_test.npz
+2026-12-27_084520_session,5,26,BT_18,walking,Room A,1,side steps on the mark,A2,1.75,close,blind,18,3,0.0,120.0,3,,2026-12-27_084520_session/seg026_test.npz
+2026-12-27_084520_session,5,27,BT_19,empty,none,0,,,,,blind,19,3,0.0,120.1,3,person out of the building,2026-12-27_084520_session/seg027_test.npz
+2026-12-27_084520_session,5,28,BT_20,standing,Room A,1,standing still on the mark,A2,1.75,close,blind,20,3,0.0,120.1,3,,2026-12-27_084520_session/seg028_test.npz
+2026-12-27_084520_session,5,29,BT_21,sitting,Room A,1,sitting on the bed,,,,blind,21,3,0.0,120.0,3,,2026-12-27_084520_session/seg029_test.npz
+2026-12-27_084520_session,5,30,BT_22,empty,none,0,,,,,blind,22,4,0.0,120.0,3,person out of the building,2026-12-27_084520_session/seg030_test.npz
+2026-12-27_084520_session,5,31,BT_23,walking,Room A,1,side steps on the mark,A3,3.7,far,blind,23,4,0.0,120.1,3,,2026-12-27_084520_session/seg031_test.npz
+2026-12-27_084520_session,5,32,BT_24,sitting,Room A,1,sitting on the bed,,,,blind,24,4,0.0,120.1,3,,2026-12-27_084520_session/seg032_test.npz
+2026-12-27_084520_session,5,33,BT_25,standing,Room A,1,standing still on the mark,A2,1.75,close,blind,25,4,0.0,120.1,3,,2026-12-27_084520_session/seg033_test.npz
+2026-12-27_084520_session,5,34,BT_26,walking,Room A,1,side steps on the mark,A2,1.75,close,blind,26,4,0.0,120.2,3,,2026-12-27_084520_session/seg034_test.npz
+2026-12-27_084520_session,5,35,BT_27,lying,Room A,1,lying on the bed,,,,blind,27,4,0.0,120.1,3,,2026-12-27_084520_session/seg035_test.npz
+2026-12-27_084520_session,5,36,BT_28,walking,Room A,1,side steps on the mark,A1,0.5,very close,blind,28,4,0.0,120.1,3,,2026-12-27_084520_session/seg036_test.npz
+2026-12-28_053714_session,6,1,main 2,empty,none,0,,,,,open,,,0.0,600.2,3,person out of the building,2026-12-28_053714_session/seg001_baseline.npz
+2026-12-28_053714_session,6,2,SW_A,walking,Room A,1,"walks between marks 1 and 3, with pauses",A3,,,open,,,0.0,120.0,3,0.5 to 3.7 m from the door board,2026-12-28_053714_session/seg002_teach.npz
+2026-12-28_053714_session,6,3,BT_01,standing,Room A,1,standing still on the mark,A2,1.75,close,blind,1,1,0.0,120.0,3,,2026-12-28_053714_session/seg003_test.npz
+2026-12-28_053714_session,6,4,BT_02,empty,none,0,,,,,blind,2,1,0.0,120.1,3,person out of the building,2026-12-28_053714_session/seg004_test.npz
+2026-12-28_053714_session,6,6,BT_03,sitting,Room A,1,sitting on the bed,,,,blind,3,1,0.0,120.1,3,,2026-12-28_053714_session/seg006_test.npz
+2026-12-28_053714_session,6,8,BT_04,walking,Room A,1,side steps on the mark,A2,1.75,close,blind,4,1,0.0,120.2,3,,2026-12-28_053714_session/seg008_test.npz
+2026-12-28_053714_session,6,9,BT_05,lying,Room A,1,lying on the bed,,,,blind,5,1,0.0,120.1,3,,2026-12-28_053714_session/seg009_test.npz
+2026-12-28_053714_session,6,11,BT_06,walking,Room A,1,side steps on the mark,A3,3.7,far,blind,6,1,0.0,120.1,3,,2026-12-28_053714_session/seg011_test.npz
+2026-12-28_053714_session,6,12,BT_07,walking,Room A,1,side steps on the mark,A1,0.5,very close,blind,7,1,0.0,120.0,3,,2026-12-28_053714_session/seg012_test.npz
+2026-12-28_053714_session,6,13,BT_08,standing,Room A,1,standing still on the mark,A2,1.75,close,blind,8,2,0.0,120.1,3,,2026-12-28_053714_session/seg013_test.npz
+2026-12-28_053714_session,6,14,BT_09,sitting,Room A,1,sitting on the bed,,,,blind,9,2,0.0,120.0,3,,2026-12-28_053714_session/seg014_test.npz
+2026-12-28_053714_session,6,16,BT_10,walking,Room A,1,side steps on the mark,A1,0.5,very close,blind,10,2,0.0,120.2,3,,2026-12-28_053714_session/seg016_test.npz
+2026-12-28_053714_session,6,17,BT_11,walking,Room A,1,side steps on the mark,A3,3.7,far,blind,11,2,0.0,120.1,3,,2026-12-28_053714_session/seg017_test.npz
+2026-12-28_053714_session,6,18,BT_12,empty,none,0,,,,,blind,12,2,0.0,120.2,3,person out of the building,2026-12-28_053714_session/seg018_test.npz
+2026-12-28_053714_session,6,19,BT_13,lying,Room A,1,lying on the bed,,,,blind,13,2,0.0,120.2,3,,2026-12-28_053714_session/seg019_test.npz
+2026-12-28_053714_session,6,20,BT_14,walking,Room A,1,side steps on the mark,A2,1.75,close,blind,14,2,0.0,120.2,3,,2026-12-28_053714_session/seg020_test.npz

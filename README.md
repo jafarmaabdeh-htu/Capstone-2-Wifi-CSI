@@ -5,6 +5,8 @@
 > - **Results:** [all tests in one table](docs/results/2026-12-27_all_tests_table.md) and the
 >   [session of 28 December](docs/results/2026-12-28_rc_results.md). The status table further down was last updated on
 >   20 December.
+> - **Data for models:** [model_data/](model_data/README.md) has every labelled step ready to load, with an example that
+>   trains and tests the project's models.
 > - **Recordings:** in the release [recordings-2026-12-28](https://github.com/jafarmaabdeh-htu/Capstone-2-Wifi-CSI/releases/tag/recordings-2026-12-28). [DATA.md](DATA.md) lists them, says how to unpack them, and links the
 >   public datasets used for comparison.
 > - **Running it elsewhere:** 12 analysis scripts of 20 and 22 December contain the path of the computer they were
